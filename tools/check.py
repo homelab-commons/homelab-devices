@@ -137,7 +137,8 @@ def check_private(deny):
     for f in sorted(build.ROOT.rglob("*")):
         skip = {".git", "__pycache__", "_site"} & set(f.parts) or f.suffix == ".woff2"
         if f.is_file() and not skip:
-            content = f.read_text()
+            # Numbers in an outline can look like an address.
+            content = re.sub(r'\sd="[^"]*"', "", f.read_text())
             for what, pattern in patterns.items():
                 if re.search(pattern, content, re.I) or re.search(pattern, str(f.relative_to(build.ROOT)), re.I):
                     yield f"{f.relative_to(build.ROOT)}: contains {what}"

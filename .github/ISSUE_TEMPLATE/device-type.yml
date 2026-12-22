@@ -1,0 +1,33 @@
+name: Suggest a new device type
+description: A kind of device that none of the existing types covers
+title: "Device type: "
+labels: ["device type"]
+body:
+  - type: markdown
+    attributes:
+      value: "Types are what the website filters by. There are: router, switch, access point, modem, computer, smart home, power distribution. To ask for a single device, use the form \"Request a device\"."
+  - type: input
+    id: type
+    attributes:
+      label: Name of the type
+      placeholder: Patch panel
+    validations:
+      required: true
+  - type: textarea
+    id: devices
+    attributes:
+      label: Devices of this type
+      description: At least one, with manufacturer and model. One per line.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why does no existing type fit?
+    validations:
+      required: true
+  - type: textarea
+    id: ports
+    attributes:
+      label: Typical ports and data
+      description: For example ports or values the records cannot describe yet.

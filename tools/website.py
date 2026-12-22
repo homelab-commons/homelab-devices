@@ -15,6 +15,7 @@ import os
 import shutil
 import subprocess
 import sys
+import urllib.request
 from html import escape
 from urllib.parse import urlencode
 
@@ -32,7 +33,7 @@ TEXT = {
     "en": {
         "title": "Homelab device drawings",
         "lead": "To-scale SVG drawings of network and home lab devices. Every port can be addressed on its own, for patch plans, diagrams and documentation.",
-        "request": "Request a device", "report": "Report an error", "contribute": "Contribute", "how": "How to use",
+        "request": "Request a device", "report": "Report an error", "new_type": "Suggest a new device type", "stars": "stars", "contribute": "Contribute", "how": "How to use",
         "search": "Search", "placeholder": "Manufacturer, model or port type …",
         "maker": "Manufacturer", "type": "Device type", "speed": "Fastest port", "status": "Status", "sort": "Sort by",
         "all": "All", "from": "{} or faster", "pse": "supplies PoE", "pd": "powered over PoE",
@@ -49,7 +50,7 @@ TEXT = {
     "de": {
         "title": "Homelab-Geräte als Zeichnung",
         "lead": "Maßstäbliche SVG-Zeichnungen von Netzwerk- und Homelab-Geräten. Jeder Port ist einzeln ansprechbar, für Patchpläne, Netzpläne und Dokumentation.",
-        "request": "Neues Gerät anfragen", "report": "Fehler melden", "contribute": "Mitmachen", "how": "Verwendung",
+        "request": "Neues Gerät anfragen", "report": "Fehler melden", "new_type": "Neuen Gerätetyp vorschlagen", "stars": "Sterne", "contribute": "Mitmachen", "how": "Verwendung",
         "search": "Suche", "placeholder": "Hersteller, Modell oder Portart …",
         "maker": "Hersteller", "type": "Gerätetyp", "speed": "Schnellster Port", "status": "Status", "sort": "Sortieren nach",
         "all": "Alle", "from": "ab {}", "pse": "liefert PoE", "pd": "wird per PoE versorgt",
@@ -98,6 +99,30 @@ class Language:
 
     def speed(self, mbps):
         return f"{self.number(mbps / 1000)} Gbit/s" if mbps >= 1000 else f"{self.number(mbps)} Mbit/s"
+
+
+def stars():
+    """The repository's stars, or None. Asked for here, so that visitors load nothing from GitHub."""
+    request = urllib.request.Request(f"https://api.github.com/repos/{REPO}")
+    if token := os.environ.get("GITHUB_TOKEN"):
+        request.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(request, timeout=10) as answer:
+            return json.load(answer)["stargazers_count"]
+    except (OSError, ValueError, KeyError) as error:
+        print(f"no star count: {error}", file=sys.stderr)
+        return None
+
+
+def badge(t, count):
+    """The usual GitHub star badge, drawn here."""
+    # GitHub's own icons (Octicons, MIT).
+    mark, star = ((SITE / "icons" / f"{name}.svg").read_text().strip() for name in ("mark-github", "star"))
+    number = ""
+    if count is not None:
+        short = f"{t.number(round(count / 1000, 1))}k" if count >= 1000 else str(count)
+        number = f'<span class="dl-stars" title="{count} {t["stars"]}">{star}{short}</span>'
+    return f'<a class="dl-button dl-badge" href="{GITHUB}"><span>{mark}GitHub</span>{number}</a>'
 
 
 def issue(template, **fields):
@@ -159,7 +184,7 @@ def select(t, key, options, first=None):
     return f'<label>{escape(label)}<select name="{key}"><option value="">{escape(first or t.text["all"])}</option>{rows}</select></label>'
 
 
-def gallery(t, records):
+def gallery(t, records, count):
     records = sorted(records, key=lambda r: build.name(r).lower())
     found = [facts(r) for r in records]
     speeds = sorted({f["speed"] for f in found if f["speed"]})
@@ -182,9 +207,10 @@ hide: [navigation, toc, path]
 <h1>{t["title"]}</h1>
 <p>{t["lead"]}</p>
 <a class="dl-button dl-button--main" href="{issue("device-request")}">{t["request"]}</a>
+<a class="dl-button" href="{issue("device-type")}">{t["new_type"]}</a>
 <a class="dl-button" href="{GITHUB}#using-the-drawings">{t["how"]}</a>
 <a class="dl-button" href="{GITHUB}/blob/main/CONTRIBUTING.md">{t["contribute"]}</a>
-<a class="dl-button" href="{GITHUB}">GitHub</a>
+{badge(t, count)}
 </div>
 <form class="dl-filters" role="search">
 <label class="dl-search">{t["search"]}<input type="search" name="q" autocomplete="off" placeholder="{t["placeholder"]}"></label>
@@ -282,6 +308,7 @@ hide: [navigation]
 
 def sources():
     records = [record for record, _ in build.load()]
+    count = stars()
     shutil.rmtree(OUT, ignore_errors=True)
     for lang in ("en", "de"):
         t, docs = Language(lang), OUT / lang
@@ -297,7 +324,10 @@ def sources():
             page = docs / "devices" / f"{slug}.md"
             page.parent.mkdir(exist_ok=True)
             page.write_text(device(t, record))
-        (docs / "index.md").write_text(gallery(t, records))
+        if count is not None and lang == "en":
+            # The workflow compares it to see whether a new build is due.
+            (docs / "assets" / "stars.txt").write_text(f"{count}\n")
+        (docs / "index.md").write_text(gallery(t, records, count))
         config = (SITE / f"zensical.{lang}.toml").read_text()
         for key, value in {"@URL@": URL, "@BASE@": BASE, "@REPO@": REPO}.items():
             config = config.replace(key, value)
