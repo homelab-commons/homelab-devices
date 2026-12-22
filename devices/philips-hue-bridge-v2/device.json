@@ -1,0 +1,55 @@
+{
+  "maker": "Philips",
+  "model": "Hue Bridge v2",
+  "size_mm": {
+    "width": 91,
+    "depth": 91,
+    "height": 25
+  },
+  "netbox": "philips-hue-bridge-2-1",
+  "views": {
+    "top": {
+      "title": "lid",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "estimated": [
+        "distances"
+      ]
+    },
+    "rear": {
+      "title": "port edge",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "lan"
+      ],
+      "basis": "photo, simplified",
+      "estimated": [
+        "distances and look of the edge"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Commons also has photos under CC BY-SA 4.0. Which photo the lid was first drawn after is not recorded; it was compared with the CC0 photo."
+  ],
+  "sources": [
+    {
+      "what": "Wikimedia Commons, photo by Harborsparrow (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philips_Hue_bridge_Gen_2.jpg",
+      "used_for": "lid; order of the ports",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Lowe's spec sheet",
+      "url": null,
+      "used_for": "size",
+      "note": "link not found again"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "maker": "Zyxel",
+  "model": "Multy M1 (WSM20)",
+  "size_mm": {
+    "width": 133,
+    "depth": 66,
+    "height": 192
+  },
+  "netbox": null,
+  "views": {
+    "front": {
+      "title": "front with LED strip",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "small product picture",
+      "estimated": [
+        "outline details and distances"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "product picture at an angle",
+      "estimated": [
+        "corner radius, WPS button and lettering"
+      ]
+    },
+    "rear": {
+      "title": "rear, port side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "lan1",
+        "lan2",
+        "lan3",
+        "wan",
+        "power"
+      ],
+      "basis": "maker's user guide drawing",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [],
+  "sources": [
+    {
+      "what": "Zyxel data sheet, dealer copy",
+      "url": "https://katalog.atcomp.cz/katalog/50100016318/Datasheet.pdf",
+      "used_for": "size, front, left; port order on the rear",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Zyxel Multy user's guide, dealer copy",
+      "url": "https://router.ru/upload/iblock/d8f/izw58gkk4lqj1mwy3ys7qk0qfacblu66.pdf",
+      "used_for": "rear",
+      "seen": "2026-12-22",
+      "note": "another edition: the rear was drawn after its figure 13, which shows something else here"
+    }
+  ]
+}

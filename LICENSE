@@ -1,0 +1,10 @@
+This repository has two licences:
+
+- The drawings and their data (every .svg file, every device.json, README.md
+  and CONTRIBUTING.md) are dedicated to the public domain under CC0 1.0
+  Universal, see LICENSE-CC0.txt.
+- The scripts (every .py file) are under the MIT licence, see LICENSE-MIT.txt.
+
+Product names, logos and trademarks belong to their owners. They are used only
+to identify the devices. This collection is not made, endorsed or checked by
+the makers of the devices. CC0 does not cover trademarks or patents.

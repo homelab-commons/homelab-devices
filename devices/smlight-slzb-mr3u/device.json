@@ -1,0 +1,66 @@
+{
+  "maker": "SMLIGHT",
+  "model": "SLZB-MR3U",
+  "size_mm": {
+    "width": 160,
+    "depth": 24,
+    "height": 28
+  },
+  "netbox": null,
+  "views": {
+    "front": {
+      "title": "long side",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "antenna1"
+      ],
+      "basis": "maker's render in perspective",
+      "estimated": [
+        "all distances",
+        "position of the antenna socket"
+      ]
+    },
+    "left": {
+      "title": "Ethernet end",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "lan"
+      ],
+      "basis": "maker's render in perspective",
+      "estimated": [
+        "all distances"
+      ]
+    }
+  },
+  "missing": [
+    "USB-C port: no source shows its position on this model",
+    "USB-A port: no source shows its position",
+    "rear with the second antenna socket"
+  ],
+  "notes": [],
+  "sources": [
+    {
+      "what": "SMLIGHT product page",
+      "url": "https://smlight.tech/products/slzb-mr3u",
+      "used_for": "size and list of ports",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "SMLIGHT render of the MR series",
+      "url": "https://smlight.tech/media/products/renders/adapter-mr.webp",
+      "used_for": "front, left",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "SmartHomeScene review of the SLZB-MR1",
+      "url": "https://smarthomescene.com/reviews/smlight-slzb-mr1-multi-radio-coordinator-setup-and-review/",
+      "used_for": "position of the antenna sockets (sister model)",
+      "seen": "2026-12-22"
+    }
+  ]
+}

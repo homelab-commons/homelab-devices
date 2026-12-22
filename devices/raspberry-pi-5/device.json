@@ -1,0 +1,75 @@
+{
+  "maker": "Raspberry Pi",
+  "model": "5",
+  "size_mm": {
+    "width": 85,
+    "depth": 56,
+    "height": null
+  },
+  "netbox": "raspberry-pi-rpi5",
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "gpio",
+        "pcie",
+        "cam-disp-left",
+        "cam-disp-right",
+        "fan",
+        "poe",
+        "uart",
+        "battery"
+      ],
+      "basis": "maker's mechanical drawing",
+      "estimated": []
+    },
+    "front": {
+      "title": "power and HDMI side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c",
+        "hdmi0",
+        "hdmi1"
+      ],
+      "basis": "maker's mechanical drawing",
+      "estimated": [
+        "heights of the parts behind the board edge"
+      ]
+    },
+    "right": {
+      "title": "Ethernet and USB side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "lan",
+        "usb3-a",
+        "usb3-b",
+        "usb2-a",
+        "usb2-b"
+      ],
+      "basis": "maker's mechanical drawing",
+      "estimated": [
+        "heights and socket details"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The drawing does not label the board connectors; their names here come from general knowledge of the board."
+  ],
+  "sources": [
+    {
+      "what": "Raspberry Pi mechanical drawing",
+      "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-mechanical-drawing.pdf",
+      "used_for": "all views",
+      "seen": "2026-12-22"
+    }
+  ]
+}

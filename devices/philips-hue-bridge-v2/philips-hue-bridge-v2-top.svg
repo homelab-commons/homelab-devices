@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 371 371" width="92.75mm" height="92.75mm" role="img" aria-label="Philips Hue Bridge v2, lid">
+<title>Philips Hue Bridge v2, lid</title>
+<defs><linearGradient id="philips-hue-bridge-v2-top-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8eaed"/></linearGradient></defs>
+<rect x="0" y="0" width="363" height="363" rx="72" id="philips-hue-bridge-v2-top-case" fill="url(#philips-hue-bridge-v2-top-lid)" stroke="#aeb3b9" stroke-width="1.5"/>
+<circle cx="181.5" cy="190" r="70" fill="none" stroke="#2f7bff" stroke-width="5" id="philips-hue-bridge-v2-top-button"/>
+<text x="181.5" y="197" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" fill="#b4b8bd" text-anchor="middle" font-weight="bold">PHILIPS</text>
+<g id="philips-hue-bridge-v2-top-leds"><circle cx="118" cy="64" r="6" fill="#2f7bff"/><circle cx="118" cy="42" r="7" fill="none" stroke="#c3c7cc" stroke-width="1.5"/><circle cx="181.5" cy="64" r="6" fill="#2f7bff"/><circle cx="181.5" cy="42" r="7" fill="none" stroke="#c3c7cc" stroke-width="1.5"/><circle cx="245" cy="64" r="6" fill="#2f7bff"/><circle cx="245" cy="42" r="7" fill="none" stroke="#c3c7cc" stroke-width="1.5"/></g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 272 776" width="68mm" height="194mm" role="img" aria-label="Zyxel Multy M1 (WSM20), front with LED strip">
+<title>Zyxel Multy M1 (WSM20), front with LED strip</title>
+<defs><linearGradient id="zyxel-multy-m1-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e6ea"/></linearGradient></defs>
+<path d="M0 754 Q132 716 264 754 V768 H0 Z" fill="#e3e6ea" stroke="#9aa0a6" stroke-width="1.5"/>
+<path d="M74 0 H190 C220 30 228 130 228 230 V520 C228 640 212 720 186 732 H78 C52 720 36 640 36 520 V230 C36 130 44 30 74 0 Z" id="zyxel-multy-m1-front-case" fill="url(#zyxel-multy-m1-front-body)" stroke="#9aa0a6" stroke-width="1.5"/>
+<path d="M82 2 C70 160 70 580 84 730 M182 2 C194 160 194 580 180 730" fill="none" stroke="#c9ced4" stroke-width="1.5"/>
+<rect x="127" y="190" width="10" height="330" rx="5" fill="#3ecf6e" stroke="#2ba455" id="zyxel-multy-m1-front-led"/>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "maker": "Telekom",
+  "model": "Glasfaser-Modem 2",
+  "size_mm": {
+    "width": 115,
+    "depth": 115,
+    "height": 30
+  },
+  "netbox": null,
+  "views": {
+    "top": {
+      "title": "lid",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's manual and product photo",
+      "estimated": [
+        "corner curve"
+      ]
+    },
+    "rear": {
+      "title": "rear, port side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "link",
+        "fiber"
+      ],
+      "basis": "maker's manual drawing",
+      "estimated": [
+        "colour of the port panel"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [],
+  "sources": [
+    {
+      "what": "Telekom manual",
+      "url": "https://www.telekom.de/hilfe/downloads/bedienungsanleitungen-glasfaser-modem-2",
+      "used_for": "size, top and rear",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Telekom product picture",
+      "url": "https://dtdl-static-natco.eshop.yo-digital.com/assets/de/1188082345806119_telekom-glasfaser-modem-2-01.webp",
+      "used_for": "top, colour",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Product sheet at a distributor",
+      "url": "https://www.also.com/pub/assets/603a94cb-78ec-4a0a-a16a-3197ada45a23.pdf",
+      "used_for": "colour (black)",
+      "seen": "2026-12-22"
+    }
+  ]
+}

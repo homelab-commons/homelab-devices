@@ -1,0 +1,123 @@
+{
+  "maker": "GL.iNet",
+  "model": "Flint 4 (GL-BE14000)",
+  "size_mm": null,
+  "netbox": null,
+  "views": {
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "dc",
+        "sfp",
+        "wan",
+        "lan2",
+        "lan3",
+        "lan4",
+        "lan5",
+        "lan6",
+        "lan7",
+        "lan8",
+        "lan9"
+      ],
+      "basis": "maker's drawing, followed closely",
+      "estimated": [
+        "scale: from an assumed 14 mm jack pitch"
+      ]
+    },
+    "rear-antennas": {
+      "title": "rear with antennas",
+      "roles": [
+        "variant"
+      ],
+      "ports": [
+        "dc",
+        "sfp",
+        "wan",
+        "lan2",
+        "lan3",
+        "lan4",
+        "lan5",
+        "lan6",
+        "lan7",
+        "lan8",
+        "lan9"
+      ],
+      "basis": "maker's drawing, followed closely",
+      "estimated": [
+        "scale: from an assumed 14 mm jack pitch"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c",
+        "usb-a"
+      ],
+      "basis": "maker's perspective drawing",
+      "estimated": [
+        "everything: outline, distances and scale"
+      ]
+    },
+    "wall": {
+      "title": "on the wall, seen from the front",
+      "roles": [
+        "face",
+        "mount"
+      ],
+      "ports": [
+        "dc",
+        "sfp",
+        "wan",
+        "lan2",
+        "lan3",
+        "lan4",
+        "lan5",
+        "lan6",
+        "lan7",
+        "lan8",
+        "lan9"
+      ],
+      "basis": "photo and the rear view",
+      "estimated": [
+        "depth: 170 mm",
+        "port names on the lid's edge are not printed on the device"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "TechInfoDepot is said to give 266 x 160 x 60 mm (seen in a search result only); the drawn case is 239 mm wide. Measure the device before relying on the scale."
+  ],
+  "sources": [
+    {
+      "what": "GL.iNet user guide, cabling drawing",
+      "url": "https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_ethernet.png",
+      "used_for": "rear",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "GL.iNet user guide, interface drawing",
+      "url": "https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/hardware/be14000_interfaces.png",
+      "used_for": "left; port names and speeds",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "GL.iNet user guide, photo of the ports",
+      "url": "https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_10g-sfp.png",
+      "used_for": "colours of the speed bar",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Photo of the lid",
+      "url": null,
+      "used_for": "wall",
+      "note": "source not recorded"
+    }
+  ]
+}

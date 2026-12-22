@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 540 776" width="135mm" height="194mm" role="img" aria-label="Zyxel Multy M1 (WSM20), left side">
+<title>Zyxel Multy M1 (WSM20), left side</title>
+<defs><linearGradient id="zyxel-multy-m1-left-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e6ea"/></linearGradient></defs>
+<path d="M60 754 Q266.0 724 472 754 V768 H60 Z" fill="#e3e6ea" stroke="#9aa0a6" stroke-width="1.5"/>
+<rect x="0" y="0" width="532" height="732" rx="92" id="zyxel-multy-m1-left-case" fill="url(#zyxel-multy-m1-left-body)" stroke="#9aa0a6" stroke-width="1.5"/>
+<rect x="14" y="10" width="504" height="712" rx="82" fill="none" stroke="#d5d8dc" stroke-width="1.5"/>
+<rect x="58" y="600" width="40" height="40" rx="12" fill="#f4f5f7" stroke="#c3c7cc" stroke-width="1.5" id="zyxel-multy-m1-left-wps"/><circle cx="78" cy="620" r="8" fill="none" stroke="#b4b8bd" stroke-width="1.5"/>
+<text x="472" y="634" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="32" fill="#b4b8bd" text-anchor="end" font-weight="bold">ZYXEL</text>
+</svg>

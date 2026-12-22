@@ -1,0 +1,69 @@
+{
+  "maker": "Teltonika",
+  "model": "RUTX50",
+  "size_mm": {
+    "width": 132,
+    "depth": 95.1,
+    "height": 44.2
+  },
+  "netbox": "teltonika-rutx50",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "power",
+        "lan1",
+        "lan2",
+        "lan3",
+        "lan4",
+        "wan"
+      ],
+      "basis": "maker's drawing, followed closely",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear, antenna side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "mobile1",
+        "mobile2",
+        "gps",
+        "mobile3",
+        "mobile4",
+        "wifi1",
+        "wifi2",
+        "usb"
+      ],
+      "basis": "maker's drawing, followed closely",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [],
+  "sources": [
+    {
+      "what": "Teltonika quick start guide",
+      "url": "https://wiki.teltonika-networks.com/view/QSG_RUTX50",
+      "used_for": "size and port names",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Front drawing",
+      "url": "https://wiki.teltonika-networks.com/images/0/05/RUTX50_Front_view_Schematics.png",
+      "used_for": "front",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Back drawing",
+      "url": "https://wiki.teltonika-networks.com/images/f/f8/RUTX50_Back_view_Schematics.png",
+      "used_for": "rear",
+      "seen": "2026-12-22"
+    }
+  ]
+}

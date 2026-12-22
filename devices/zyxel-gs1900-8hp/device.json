@@ -1,0 +1,60 @@
+{
+  "maker": "Zyxel",
+  "model": "GS1900-8HP",
+  "size_mm": {
+    "width": 250,
+    "depth": 104,
+    "height": 27
+  },
+  "netbox": "zyxel-gs1900-8hp",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "lan1",
+        "lan2",
+        "lan3",
+        "lan4",
+        "lan5",
+        "lan6",
+        "lan7",
+        "lan8"
+      ],
+      "basis": "maker's product photo",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear, power side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power"
+      ],
+      "basis": "maker's product photo",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [],
+  "sources": [
+    {
+      "what": "SmallNetBuilder review",
+      "url": "https://www.smallnetbuilder.com/lanwan/lanwan-reviews/zyxel-gs1900-8hp-8-port-gbe-smart-managed-poe-switch-reviewed/",
+      "used_for": "front and rear",
+      "seen": "2026-12-22",
+      "note": "the front and rear photos were not found in the page any more"
+    },
+    {
+      "what": "Zyxel data sheet, dealer copy",
+      "url": "https://www.eshop-alliance.com/media/fiches_techniques/ds_gs1900_series_5-100-01014001_140123.pdf",
+      "used_for": "size",
+      "seen": "2026-12-22",
+      "note": "read in a search result, not opened"
+    }
+  ]
+}

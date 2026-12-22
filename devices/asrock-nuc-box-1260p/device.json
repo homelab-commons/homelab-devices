@@ -1,0 +1,78 @@
+{
+  "maker": "ASRock Industrial",
+  "model": "NUC BOX-1260P",
+  "size_mm": {
+    "width": 117.5,
+    "depth": null,
+    "height": 47.9
+  },
+  "netbox": null,
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "audio",
+        "usb-c-left",
+        "usb-c-right",
+        "usb-a"
+      ],
+      "basis": "photo",
+      "estimated": [
+        "distances: read from a photo with slight perspective"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "dc",
+        "usb1",
+        "usb2",
+        "hdmi",
+        "dp",
+        "lan-left",
+        "lan-right"
+      ],
+      "basis": "photo",
+      "estimated": [
+        "distances: read from a photo with slight perspective"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Reviews disagree on the front USB-C ports; AnandTech lists one of them as Thunderbolt 4."
+  ],
+  "sources": [
+    {
+      "what": "ServeTheHome, photo of the front",
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/12/ASRock-Industrial-NUC-BOX-1260P-Front-Ports.jpg",
+      "used_for": "front",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "ServeTheHome, photo of the rear",
+      "url": "https://www.servethehome.com/wp-content/uploads/2022/12/ASRock-Industrial-NUC-BOX-1260P-Rear-Ports.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "ServeTheHome review",
+      "url": "https://www.servethehome.com/asrock-nuc-box-1260p-an-intel-core-i7-nuc-alternative/",
+      "used_for": "port types",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Size",
+      "url": null,
+      "used_for": "scale",
+      "note": "source not recorded"
+    }
+  ]
+}

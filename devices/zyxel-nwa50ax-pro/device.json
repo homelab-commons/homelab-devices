@@ -1,0 +1,60 @@
+{
+  "maker": "Zyxel",
+  "model": "NWA50AX Pro",
+  "size_mm": {
+    "width": 140,
+    "depth": 140,
+    "height": null
+  },
+  "netbox": null,
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "estimated": [
+        "distances: the picture cuts off the right edge"
+      ]
+    },
+    "bottom": {
+      "title": "underside",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "dc",
+        "uplink",
+        "console"
+      ],
+      "basis": "photo taken at an angle",
+      "estimated": [
+        "all distances"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [],
+  "sources": [
+    {
+      "what": "Zyxel product picture",
+      "url": "https://www.zyxel.com/sites/zyxel/files/library/assets/products/nwa50ax-pro/00_banner_NWA50AX_PRO_1200x628.jpg",
+      "used_for": "top",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Zyxel data sheet",
+      "url": null,
+      "used_for": "size",
+      "note": "link not found again"
+    },
+    {
+      "what": "Studerus, photo of the underside",
+      "url": null,
+      "used_for": "bottom",
+      "note": "link not found again"
+    }
+  ]
+}

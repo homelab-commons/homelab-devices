@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 468 468" width="117mm" height="117mm" role="img" aria-label="Telekom Glasfaser-Modem 2, lid">
+<title>Telekom Glasfaser-Modem 2, lid</title>
+<defs><linearGradient id="telekom-glasfaser-modem-2-top-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4145"/><stop offset="1" stop-color="#2a2b2e"/></linearGradient></defs>
+<path d="M96 3 C186 -1 274 -1 364 3 C430 6 454 30 457 96 C461 186 461 274 457 364 C454 430 430 454 364 457 C274 461 186 461 96 457 C30 454 6 430 3 364 C-1 274 -1 186 3 96 C6 30 30 6 96 3 Z" id="telekom-glasfaser-modem-2-top-case" fill="url(#telekom-glasfaser-modem-2-top-lid)" stroke="#17181a" stroke-width="1.5"/>
+<circle cx="230" cy="58" r="3.5" fill="#5dd46a" stroke="#0b0c0e" stroke-width="0.6" id="telekom-glasfaser-modem-2-top-led"/>
+</svg>

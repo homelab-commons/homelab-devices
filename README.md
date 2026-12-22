@@ -1,0 +1,47 @@
+# homelab-device-library
+
+To-scale SVG drawings of network and home lab devices, with ports you can address one by one. Made for patch plans, network diagrams and documentation.
+
+![All devices at the same scale](preview.svg)
+
+## Devices
+
+<!-- devices:start -->
+| Device | Views | Status |
+|---|---|---|
+| [Apple Mac mini (M6)](devices/apple-mac-mini-m6/device.json) | [front](devices/apple-mac-mini-m6/apple-mac-mini-m6-front.svg), [rear](devices/apple-mac-mini-m6/apple-mac-mini-m6-rear.svg), [sheet](devices/apple-mac-mini-m6/apple-mac-mini-m6-sheet.svg) | complete |
+| [ASRock Industrial NUC BOX-1260P](devices/asrock-nuc-box-1260p/device.json) | [front](devices/asrock-nuc-box-1260p/asrock-nuc-box-1260p-front.svg), [rear](devices/asrock-nuc-box-1260p/asrock-nuc-box-1260p-rear.svg), [sheet](devices/asrock-nuc-box-1260p/asrock-nuc-box-1260p-sheet.svg) | complete |
+| [GL.iNet Flint 4 (GL-BE14000)](devices/glinet-flint-4/device.json) | [rear](devices/glinet-flint-4/glinet-flint-4-rear.svg), [rear-antennas](devices/glinet-flint-4/glinet-flint-4-rear-antennas.svg), [left](devices/glinet-flint-4/glinet-flint-4-left.svg), [wall](devices/glinet-flint-4/glinet-flint-4-wall.svg), [sheet](devices/glinet-flint-4/glinet-flint-4-sheet.svg) | complete |
+| [Philips Hue Bridge v2](devices/philips-hue-bridge-v2/device.json) | [top](devices/philips-hue-bridge-v2/philips-hue-bridge-v2-top.svg), [rear](devices/philips-hue-bridge-v2/philips-hue-bridge-v2-rear.svg), [sheet](devices/philips-hue-bridge-v2/philips-hue-bridge-v2-sheet.svg) | complete |
+| [Raspberry Pi 5](devices/raspberry-pi-5/device.json) | [top](devices/raspberry-pi-5/raspberry-pi-5-top.svg), [front](devices/raspberry-pi-5/raspberry-pi-5-front.svg), [right](devices/raspberry-pi-5/raspberry-pi-5-right.svg), [sheet](devices/raspberry-pi-5/raspberry-pi-5-sheet.svg) | complete |
+| [Shelly Power Strip 4 Gen4](devices/shelly-power-strip-4-gen4/device.json) | [top](devices/shelly-power-strip-4-gen4/shelly-power-strip-4-gen4-top.svg), [top-black](devices/shelly-power-strip-4-gen4/shelly-power-strip-4-gen4-top-black.svg), [sheet](devices/shelly-power-strip-4-gen4/shelly-power-strip-4-gen4-sheet.svg) | complete |
+| [SMLIGHT SLZB-MR3U](devices/smlight-slzb-mr3u/device.json) | [front](devices/smlight-slzb-mr3u/smlight-slzb-mr3u-front.svg), [left](devices/smlight-slzb-mr3u/smlight-slzb-mr3u-left.svg), [sheet](devices/smlight-slzb-mr3u/smlight-slzb-mr3u-sheet.svg) | incomplete |
+| [Telekom Glasfaser-Modem 2](devices/telekom-glasfaser-modem-2/device.json) | [top](devices/telekom-glasfaser-modem-2/telekom-glasfaser-modem-2-top.svg), [rear](devices/telekom-glasfaser-modem-2/telekom-glasfaser-modem-2-rear.svg), [sheet](devices/telekom-glasfaser-modem-2/telekom-glasfaser-modem-2-sheet.svg) | complete |
+| [Teltonika RUTX50](devices/teltonika-rutx50/device.json) | [front](devices/teltonika-rutx50/teltonika-rutx50-front.svg), [rear](devices/teltonika-rutx50/teltonika-rutx50-rear.svg), [sheet](devices/teltonika-rutx50/teltonika-rutx50-sheet.svg) | complete |
+| [Zyxel GS1900-8HP](devices/zyxel-gs1900-8hp/device.json) | [front](devices/zyxel-gs1900-8hp/zyxel-gs1900-8hp-front.svg), [rear](devices/zyxel-gs1900-8hp/zyxel-gs1900-8hp-rear.svg), [sheet](devices/zyxel-gs1900-8hp/zyxel-gs1900-8hp-sheet.svg) | complete |
+| [Zyxel Multy M1 (WSM20)](devices/zyxel-multy-m1/device.json) | [front](devices/zyxel-multy-m1/zyxel-multy-m1-front.svg), [left](devices/zyxel-multy-m1/zyxel-multy-m1-left.svg), [rear](devices/zyxel-multy-m1/zyxel-multy-m1-rear.svg), [sheet](devices/zyxel-multy-m1/zyxel-multy-m1-sheet.svg) | complete |
+| [Zyxel NWA50AX Pro](devices/zyxel-nwa50ax-pro/device.json) | [top](devices/zyxel-nwa50ax-pro/zyxel-nwa50ax-pro-top.svg), [bottom](devices/zyxel-nwa50ax-pro/zyxel-nwa50ax-pro-bottom.svg), [sheet](devices/zyxel-nwa50ax-pro/zyxel-nwa50ax-pro-sheet.svg) | complete |
+<!-- devices:end -->
+
+Status: `complete` has every side with ports and a face; `basic` has every side with ports but no face; `incomplete` lacks a port or a side, listed under `missing` in the device's `device.json`.
+
+## Using the drawings
+
+- **Scale:** 4 units = 1 mm in every file, and `width` and `height` are the real size in mm. Devices keep their relative size in one plan. Where a scale or distance is an estimate, `device.json` says so.
+- **Ports:** each port is a group with the id `<device>-<view>-port-<name>`, for example `zyxel-gs1900-8hp-front-port-lan1`, with `data-port` (the name) and `data-speed` (speed or kind).
+- **Colour a port:** set `stroke` on `<port id>-mark`, an invisible frame around the port:
+
+  ```css
+  #zyxel-gs1900-8hp-front-port-lan1-mark { stroke: #1fb0ec; }
+  ```
+
+- **Several drawings in one SVG:** every id starts with the file name, so different files never clash. For two copies of the same file, embed them as images or change the prefix.
+- **NetBox:** `netbox` in `device.json` is the slug of the matching type in the [NetBox Device Type Library](https://github.com/netbox-community/devicetype-library), if there is one. Port names are not mapped.
+
+New devices and views: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Sources and licence
+
+No image files are embedded; everything is drawn by script. Each `device.json` lists what a drawing is based on, what is estimated and which sources could not be found again. The GL.iNet Flint 4 and the Teltonika RUTX50 follow their makers' drawings closely; the others are drawn after photos, manuals and data sheets.
+
+The drawings and their data are [CC0 1.0](LICENSE-CC0.txt), the scripts [MIT](LICENSE-MIT.txt); see [LICENSE](LICENSE). Product names and trademarks belong to their owners. The makers have not endorsed or checked these drawings.

@@ -1,0 +1,64 @@
+{
+  "maker": "Apple",
+  "model": "Mac mini (M6)",
+  "size_mm": {
+    "width": 127,
+    "depth": 127,
+    "height": 50
+  },
+  "netbox": null,
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "usb-c-left",
+        "usb-c-right",
+        "audio"
+      ],
+      "basis": "maker's product picture",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "lan",
+        "hdmi",
+        "tb1",
+        "tb2",
+        "tb3"
+      ],
+      "basis": "maker's product picture",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [],
+  "sources": [
+    {
+      "what": "Apple technical specifications",
+      "url": "https://support.apple.com/en-gb/128108",
+      "used_for": "size and port types",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Apple specifications page, front picture",
+      "url": "https://www.apple.com/v/mac-mini/specs/b/images/specs/ports_front_mx__f1flwkuhwdm6_large_2x.jpg",
+      "used_for": "front",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Apple specifications page, rear picture",
+      "url": "https://www.apple.com/v/mac-mini/specs/b/images/specs/ports_back_mx__gg8s1vtcv926_large.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-22"
+    }
+  ]
+}
