@@ -2,7 +2,7 @@
 """Draw every device from devices/<slug>/draw.py and device.json.
 
 Writes devices/<slug>/<slug>-<view>.svg, one <slug>-sheet.svg per device,
-preview.svg and the device table in README.md.
+preview.svg, preview-dark.svg and the device table in README.md.
 
 Usage: python3 tools/build.py          write the files
        python3 tools/build.py --check  only report files that are out of date
@@ -83,10 +83,10 @@ def document(title, box, content):
     return "\n".join([head, f"<title>{title}</title>", *content, "</svg>"]) + "\n"
 
 
-def nested(view, x, y):
+def nested(view, x, y, scale=1):
     """A view as an inner SVG. Its ids start with the file name, so they stay unique."""
     bx, by, w, h = view.box
-    return el("svg", el("defs", "".join(view.defs)) + "".join(view.body), x=x, y=y, width=w, height=h,
+    return el("svg", el("defs", "".join(view.defs)) + "".join(view.body), x=x, y=y, width=w * scale, height=h * scale,
               viewBox=f"{n(bx)} {n(by)} {n(w)} {n(h)}")
 
 
@@ -109,19 +109,32 @@ def sheet(record, views):
     return document(f"{name(record)}, all views", (-10, -10, w + 20, h + 20), content)
 
 
-def preview(devices, width=3000):
-    """Every device at the same scale, without variants."""
-    out, x, y, line = [], 0, 0, 0
-    for record, views in devices:
-        views = {k: v for k, v in views.items() if set(record["views"][k]["roles"]) & {"ports", "face"}}
-        _, w, h = row(record, views)
-        if x and x + w > width:
-            x, y, line = 0, y + line + GAP, 0
-        out.append(text(x, y + 24, name(record), 22, "#24292f", "start", font_weight="bold"))
-        out += row(record, views, x, y + 44)[0]
-        x, line = x + w + 2.5 * GAP, max(line, h + 60)
-    box = (-30, -20, width + 60, y + line + 40)
-    return document("Preview of all devices, same scale", box, [rect(*box, fill="#f6f8fa"), *out])
+def face(record):
+    """The view people recognise the device by."""
+    views = record["views"]
+    return next((v for v in views if "face" in views[v]["roles"]), next(iter(views)))
+
+
+def preview(devices, dark=False, columns=4):
+    """One view of every device in equal tiles, for the README."""
+    card, line, ink, soft = ("#6f7884", "#8b949e", "#f0f3f6", "#dde2e8") if dark else ("#f3f5f8", "#d9dee5", "#24292f", INK)
+    width, height, gap, pad = 480, 390, 24, 34
+    out = []
+    for i, (record, views) in enumerate(devices):
+        x, y = i % columns * (width + gap), i // columns * (height + gap)
+        view = views[face(record)]
+        w, h = view.box[2:]
+        # A model such as "5" says nothing on its own.
+        title = record["model"] if len(record["model"]) > 2 else name(record)
+        # Drawings fill the tile, so the scale differs from tile to tile.
+        room = (width - 2 * pad, height - 2 * pad - 80)
+        scale = min(room[0] / w, room[1] / h)
+        out.append(rect(x + 1, y + 1, width - 2, height - 2, fill=card, rx=20, stroke=line, stroke_width=2))
+        out.append(nested(view, x + (width - w * scale) / 2, y + pad + (room[1] - h * scale) / 2, scale))
+        out.append(text(x + width / 2, y + height - 58, record["manufacturer"], 21, soft))
+        out.append(text(x + width / 2, y + height - 27, title, 27, ink, font_weight="bold"))
+    rows = -(-len(devices) // columns)
+    return document("One view of every device", (0, 0, columns * (width + gap) - gap, rows * (height + gap) - gap), out)
 
 
 def status(record):
@@ -152,7 +165,7 @@ def table(devices):
 
 def outputs():
     devices = list(load())
-    files = {ROOT / "preview.svg": preview(devices)}
+    files = {ROOT / "preview.svg": preview(devices), ROOT / "preview-dark.svg": preview(devices, dark=True)}
     for record, views in devices:
         slug = record["slug"]
         folder = ROOT / "devices" / slug

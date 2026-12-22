@@ -4,7 +4,12 @@ To-scale SVG drawings of network and home lab devices, with ports you can addres
 
 **[Browse the devices](https://homelab-commons.github.io/homelab-devices/)** by manufacturer, type, port speed and PoE, in English and [German](https://homelab-commons.github.io/homelab-devices/de/).
 
-![All devices at the same scale](preview.svg)
+<a href="https://homelab-commons.github.io/homelab-devices/">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="preview-dark.svg">
+<img src="preview.svg" alt="One view of every device in the library" width="100%">
+</picture>
+</a>
 
 ## Devices
 

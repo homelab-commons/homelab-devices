@@ -10,8 +10,10 @@ SVGs next to them. German versions of texts in the records are in
 site/de.json; without one, the English text is shown.
 """
 
+import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -183,8 +185,6 @@ def facts(record):
 def card(t, record):
     slug, f = record["slug"], facts(record)
     name = build.name(record)
-    views = record["views"]
-    face = next((v for v in views if "face" in views[v]["roles"]), next(iter(views)))
     specs = build.port_specs(record).values()
     words = [name, slug, record.get("part_number", ""), CATEGORY[t.lang][record["category"]],
              *(p["type"] for p in specs), *(p.get("label", "") for p in specs)]
@@ -198,7 +198,7 @@ def card(t, record):
     return f'''<article class="dl-card" {attributes}>
 <h2><a href="devices/{slug}/">{escape(name)}</a></h2>
 <p>{escape(CATEGORY[t.lang][record["category"]])}</p>
-<div class="dl-stage"><img src="assets/devices/{slug}/{slug}-{face}.svg" alt="" loading="lazy"></div>
+<div class="dl-stage"><img src="assets/devices/{slug}/{slug}-{build.face(record)}.svg" alt="" loading="lazy"></div>
 <div class="dl-tags">{"".join(f'<span class="dl-tag">{tag}</span>' for tag in tags)}</div>
 <div class="dl-links"><a href="assets/devices/{slug}/{slug}-sheet.svg" download>SVG</a><a href="assets/devices/{slug}/device.json" download>JSON</a><a href="{report(record)}">{t["report"]}</a></div>
 </article>'''
@@ -377,6 +377,10 @@ hide: [navigation]
     return "\n".join(parts)
 
 
+def version(file):
+    return hashlib.sha256(file.read_bytes()).hexdigest()[:8]
+
+
 def sources():
     records = [record for record, _ in build.load()]
     count = stars()
@@ -401,6 +405,8 @@ def sources():
         (docs / "index.md").write_text(gallery(t, records, count))
         (docs / "overview.md").write_text(overview(t, records))
         config = (SITE / f"zensical.{lang}.toml").read_text()
+        # Browsers keep these files for a while: a new version needs a new address.
+        config = re.sub(r"assets/[\w/]+\.(?:css|js)", lambda m: f"{m[0]}?v={version(SITE / m[0].removeprefix('assets/'))}", config)
         for key, value in {"@URL@": URL, "@BASE@": BASE, "@REPO@": REPO}.items():
             config = config.replace(key, value)
         (OUT / f"zensical.{lang}.toml").write_text(config)
