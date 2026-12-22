@@ -1,6 +1,7 @@
 {
   "manufacturer": "ASRock Industrial",
   "model": "NUC BOX-1260P",
+  "category": "computer",
   "netbox": null,
   "size_mm": {
     "width": 117.5,

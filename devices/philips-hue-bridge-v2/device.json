@@ -1,6 +1,7 @@
 {
   "manufacturer": "Philips",
   "model": "Hue Bridge v2",
+  "category": "smart-home",
   "part_number": "3241312018A",
   "netbox": "philips-hue-bridge-2-1",
   "size_mm": {

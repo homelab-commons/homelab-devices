@@ -1,6 +1,7 @@
 {
   "manufacturer": "Apple",
   "model": "Mac mini (M6)",
+  "category": "computer",
   "netbox": null,
   "size_mm": {
     "width": 127,

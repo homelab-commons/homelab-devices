@@ -1,6 +1,7 @@
 {
   "manufacturer": "Telekom",
   "model": "Glasfaser-Modem 2",
+  "category": "modem",
   "netbox": null,
   "size_mm": {
     "width": 115,

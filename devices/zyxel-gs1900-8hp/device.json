@@ -1,6 +1,7 @@
 {
   "manufacturer": "Zyxel",
   "model": "GS1900-8HP",
+  "category": "switch",
   "part_number": "GS1900-8HP",
   "netbox": "zyxel-gs1900-8hp",
   "size_mm": {

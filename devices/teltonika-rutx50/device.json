@@ -1,6 +1,7 @@
 {
   "manufacturer": "Teltonika",
   "model": "RUTX50",
+  "category": "router",
   "netbox": "teltonika-rutx50",
   "size_mm": {
     "width": 132,

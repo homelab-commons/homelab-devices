@@ -36,6 +36,7 @@ One side per file, seen straight on. `sheet` (all views of a device) is built au
 | Field | Content |
 |---|---|
 | `manufacturer`, `model`, `part_number` | As the maker writes them |
+| `category` | `router`, `switch`, `access-point`, `modem`, `computer`, `smart-home` or `power` |
 | `size_mm` | `width`, `depth`, `height`; `null` where unknown |
 | `weight`, `weight_unit` | Without the power adapter; unit `g`, `kg`, `lb` or `oz` |
 | `poe_budget_w` | PoE power for all ports together, in W |
@@ -64,6 +65,12 @@ The first four lists and their `name`, `label`, `type`, `description`, `poe_mode
 - `maximum_draw` is the device's highest draw in W, not the adapter's rating. Put the rating into `description`.
 - The attributes in the SVGs come from these lists. Never write a speed or voltage into `draw.py`.
 - Leave out what no source gives. If sources disagree, use the better one and say so in `notes`.
+
+## The website
+
+`tools/website.py` writes a gallery and a page per device from the records and builds them with [Zensical](https://zensical.org); every push to `main` publishes the result. A new device needs nothing extra. For the German pages, add translations of new titles, notes and descriptions to `site/de.json`; without one, the English text is shown.
+
+To see it locally, run `uv tool run --from zensical==0.0.62 python tools/website.py` and serve `_site/out` as `/homelab-device-library/`.
 
 ## Sources
 

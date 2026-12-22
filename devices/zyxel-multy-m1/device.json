@@ -1,6 +1,7 @@
 {
   "manufacturer": "Zyxel",
   "model": "Multy M1 (WSM20)",
+  "category": "access-point",
   "part_number": "WSM20",
   "netbox": null,
   "size_mm": {

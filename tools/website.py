@@ -1,0 +1,316 @@
+#!/usr/bin/env python3
+"""Write the sources of the website and build it with Zensical.
+
+Usage: python3 tools/website.py [--sources]
+
+Result: _site/out, English at the root and German under de/. Zensical has to
+be installed (see .github/workflows/site.yml for the version); --sources
+only writes the pages. Everything comes from devices/*/device.json and the
+SVGs next to them. German versions of texts in the records are in
+site/de.json; without one, the English text is shown.
+"""
+
+import json
+import os
+import shutil
+import subprocess
+import sys
+from html import escape
+from urllib.parse import urlencode
+
+import build
+
+REPO = os.environ.get("GITHUB_REPOSITORY", "tioan/homelab-device-library")
+OWNER, _, PROJECT = REPO.partition("/")
+BASE = f"/{PROJECT}/"
+URL = f"https://{OWNER}.github.io{BASE}"
+GITHUB = f"https://github.com/{REPO}"
+SITE = build.ROOT / "site"
+OUT = build.ROOT / "_site"
+
+TEXT = {
+    "en": {
+        "title": "Homelab device drawings",
+        "lead": "To-scale SVG drawings of network and home lab devices. Every port can be addressed on its own, for patch plans, diagrams and documentation.",
+        "request": "Request a device", "report": "Report an error", "contribute": "Contribute", "how": "How to use",
+        "search": "Search", "placeholder": "Manufacturer, model or port type …",
+        "maker": "Manufacturer", "type": "Device type", "speed": "Fastest port", "status": "Status", "sort": "Sort by",
+        "all": "All", "from": "{} or faster", "pse": "supplies PoE", "pd": "powered over PoE",
+        "sort_model": "Model", "sort_speed": "Fastest port", "reset": "Reset filters",
+        "one": "% device", "many": "% devices", "none": "No device matches.",
+        "sheet": "All views (SVG)", "data": "Data (JSON)", "back": "All devices", "views": "Views", "ports": "Ports",
+        "facts": "Data", "size": "Size (W × D × H)", "weight": "Weight", "part": "Part number", "budget": "PoE budget",
+        "power": "Maximum power", "netbox": "NetBox slug", "download": "Download SVG", "report_view": "Report an error in this view",
+        "port": "Port", "label": "Label", "kind": "Type", "rate": "Speed", "supply": "Voltage", "poe": "PoE", "note": "Notes",
+        "hint": "Point at a port or a row to see where it is.", "open": "Open points", "missing": "Not drawn yet",
+        "estimated": "Estimated", "sources": "Sources", "basis": "Drawn after", "not_drawn": "not drawn",
+        "supplies": "supplies", "powered": "powered", "passive": "passive", "nolink": "no link",
+    },
+    "de": {
+        "title": "Homelab-Geräte als Zeichnung",
+        "lead": "Maßstäbliche SVG-Zeichnungen von Netzwerk- und Homelab-Geräten. Jeder Port ist einzeln ansprechbar, für Patchpläne, Netzpläne und Dokumentation.",
+        "request": "Neues Gerät anfragen", "report": "Fehler melden", "contribute": "Mitmachen", "how": "Verwendung",
+        "search": "Suche", "placeholder": "Hersteller, Modell oder Portart …",
+        "maker": "Hersteller", "type": "Gerätetyp", "speed": "Schnellster Port", "status": "Status", "sort": "Sortieren nach",
+        "all": "Alle", "from": "ab {}", "pse": "liefert PoE", "pd": "wird per PoE versorgt",
+        "sort_model": "Modell", "sort_speed": "Schnellster Port", "reset": "Filter zurücksetzen",
+        "one": "% Gerät", "many": "% Geräte", "none": "Kein Gerät passt zu den Filtern.",
+        "sheet": "Alle Ansichten (SVG)", "data": "Daten (JSON)", "back": "Alle Geräte", "views": "Ansichten", "ports": "Ports",
+        "facts": "Daten", "size": "Größe (B × T × H)", "weight": "Gewicht", "part": "Teilenummer", "budget": "PoE-Budget",
+        "power": "Maximale Leistung", "netbox": "NetBox-Slug", "download": "SVG laden", "report_view": "Fehler in dieser Ansicht melden",
+        "port": "Port", "label": "Aufdruck", "kind": "Art", "rate": "Speed", "supply": "Spannung", "poe": "PoE", "note": "Hinweise",
+        "hint": "Zeig auf einen Port oder eine Zeile, um die Stelle zu sehen.", "open": "Offene Punkte", "missing": "Noch nicht gezeichnet",
+        "estimated": "Geschätzt", "sources": "Quellen", "basis": "Gezeichnet nach", "not_drawn": "nicht gezeichnet",
+        "supplies": "liefert", "powered": "wird versorgt", "passive": "passiv", "nolink": "kein Link",
+    },
+}
+CATEGORY = {
+    "en": {"router": "Router", "switch": "Switch", "access-point": "Access point", "modem": "Modem",
+           "computer": "Computer", "smart-home": "Smart home", "power": "Power distribution"},
+    "de": {"router": "Router", "switch": "Switch", "access-point": "Access Point", "modem": "Modem",
+           "computer": "Computer", "smart-home": "Smart Home", "power": "Stromverteilung"},
+}
+STATUS = {
+    "en": {"complete": "Complete", "basic": "Ports only", "incomplete": "Incomplete"},
+    "de": {"complete": "Vollständig", "basic": "Nur Ports", "incomplete": "Unvollständig"},
+}
+GERMAN = json.loads((SITE / "de.json").read_text())
+
+
+class Language:
+    """Texts and numbers in one language."""
+
+    def __init__(self, lang):
+        self.lang, self.text = lang, TEXT[lang]
+
+    def __getitem__(self, key):
+        return escape(self.text[key])
+
+    def record(self, text):
+        """A text from a record, as HTML."""
+        if self.lang == "en":
+            return escape(text)
+        return escape(GERMAN[text]) if text in GERMAN else f'<span lang="en">{escape(text)}</span>'
+
+    def number(self, value):
+        text = f"{value:g}"
+        return text.replace(".", ",") if self.lang == "de" else text
+
+    def speed(self, mbps):
+        return f"{self.number(mbps / 1000)} Gbit/s" if mbps >= 1000 else f"{self.number(mbps)} Mbit/s"
+
+
+def issue(template, **fields):
+    """The address of an issue form with fields filled in."""
+    return escape(f"{GITHUB}/issues/new?{urlencode({'template': f'{template}.yml', **fields})}")
+
+
+def report(record, view=None):
+    name = build.name(record)
+    return issue("correction", title=f"Correction: {name}", device=name, **({"place": view} if view else {}))
+
+
+def poe(t, spec):
+    """How a port takes part in PoE, or an empty text."""
+    if "poe_mode" not in spec:
+        return ""
+    standard = spec["poe_type"].split("-")[-1].replace("ieee", "IEEE ") if "poe_type" in spec else t["passive"]
+    watts = f", {t.number(spec['poe_draw_w'])} W" if "poe_draw_w" in spec else ""
+    return f"{t['supplies' if spec['poe_mode'] == 'pse' else 'powered']} ({standard}{watts})"
+
+
+def facts(record):
+    """What the gallery filters by."""
+    specs = build.port_specs(record).values()
+    return {
+        "speed": max((p.get("speed_mbps", 0) for p in record.get("interfaces", [])), default=0),
+        "poe": sorted({p["poe_mode"] for p in specs if "poe_mode" in p}),
+        "status": build.status(record),
+    }
+
+
+def card(t, record):
+    slug, f = record["slug"], facts(record)
+    name = build.name(record)
+    views = record["views"]
+    face = next((v for v in views if "face" in views[v]["roles"]), next(iter(views)))
+    specs = build.port_specs(record).values()
+    words = [name, slug, record.get("part_number", ""), CATEGORY[t.lang][record["category"]],
+             *(p["type"] for p in specs), *(p.get("label", "") for p in specs)]
+    tags = [t.speed(f["speed"])] if f["speed"] else []
+    tags += [t[mode] for mode in f["poe"]]
+    if f["status"] != "complete":
+        tags.append(STATUS[t.lang][f["status"]])
+    data = {"maker": record["manufacturer"], "model": record["model"], "type": record["category"],
+            "speed": f["speed"], "poe": " ".join(f["poe"]), "status": f["status"], "search": " ".join(words).lower()}
+    attributes = " ".join(f'data-{k}="{escape(str(v))}"' for k, v in data.items())
+    return f'''<article class="dl-card" {attributes}>
+<h2><a href="devices/{slug}/">{escape(name)}</a></h2>
+<p>{escape(CATEGORY[t.lang][record["category"]])}</p>
+<div class="dl-stage"><img src="assets/devices/{slug}/{slug}-{face}.svg" alt="" loading="lazy"></div>
+<div class="dl-tags">{"".join(f'<span class="dl-tag">{tag}</span>' for tag in tags)}</div>
+<div class="dl-links"><a href="assets/devices/{slug}/{slug}-sheet.svg" download>SVG</a><a href="assets/devices/{slug}/device.json" download>JSON</a><a href="{report(record)}">{t["report"]}</a></div>
+</article>'''
+
+
+def select(t, key, options, first=None):
+    rows = "".join(f'<option value="{escape(str(v))}">{escape(label)}</option>' for v, label in options)
+    label = {"poe": "PoE"}.get(key, t.text.get(key, key))
+    return f'<label>{escape(label)}<select name="{key}"><option value="">{escape(first or t.text["all"])}</option>{rows}</select></label>'
+
+
+def gallery(t, records):
+    records = sorted(records, key=lambda r: build.name(r).lower())
+    found = [facts(r) for r in records]
+    speeds = sorted({f["speed"] for f in found if f["speed"]})
+    used = {r["category"] for r in records}
+    filters = "".join([
+        select(t, "maker", [(m, m) for m in sorted({r["manufacturer"] for r in records}, key=str.lower)]),
+        select(t, "type", [(k, v) for k, v in CATEGORY[t.lang].items() if k in used]),
+        select(t, "speed", [(s, t.text["from"].format(t.speed(s))) for s in speeds]),
+        select(t, "poe", [(m, t.text[m]) for m in ("pse", "pd") if any(m in f["poe"] for f in found)]),
+        select(t, "status", [(s, v) for s, v in STATUS[t.lang].items() if any(f["status"] == s for f in found)]),
+        select(t, "sort", [("model", t.text["sort_model"]), ("speed", t.text["sort_speed"])], t.text["maker"]),
+    ])
+    cards = "\n".join(card(t, r) for r in records)
+    return f'''---
+title: {t.text["title"]}
+hide: [navigation, toc, path]
+---
+
+<div class="dl-hero">
+<h1>{t["title"]}</h1>
+<p>{t["lead"]}</p>
+<a class="dl-button dl-button--main" href="{issue("device-request")}">{t["request"]}</a>
+<a class="dl-button" href="{GITHUB}#using-the-drawings">{t["how"]}</a>
+<a class="dl-button" href="{GITHUB}/blob/main/CONTRIBUTING.md">{t["contribute"]}</a>
+<a class="dl-button" href="{GITHUB}">GitHub</a>
+</div>
+<form class="dl-filters" role="search">
+<label class="dl-search">{t["search"]}<input type="search" name="q" autocomplete="off" placeholder="{t["placeholder"]}"></label>
+{filters}
+</form>
+<div class="dl-bar"><span class="dl-count" role="status" data-one="{t["one"]}" data-many="{t["many"]}">{t["many"].replace("%", str(len(records)))}</span><button type="button" class="dl-reset" hidden>{t["reset"]}</button></div>
+<div class="dl-grid">
+{cards}
+</div>
+<div class="dl-empty" hidden><p>{t["none"]}</p><a class="dl-button dl-button--main" href="{issue("device-request")}">{t["request"]}</a></div>
+'''
+
+
+def figure(t, record, view):
+    slug, info = record["slug"], record["views"][view]
+    file = f"{slug}-{view}.svg"
+    svg = (build.ROOT / "devices" / slug / file).read_text()
+    svg = " ".join(svg[svg.index("<svg"):].split("\n")).strip()
+    title = t.record(info["title"])
+    return f'''<figure class="dl-view">
+<div class="dl-stage">{svg}</div>
+<figcaption><strong>{title}</strong><span>{t["basis"]}: {t.record(info["basis"])}</span><a href="../../assets/devices/{slug}/{file}" download>{t["download"]}</a><a href="{report(record, view)}">{t["report_view"]}</a></figcaption>
+</figure>'''
+
+
+def ports(t, record):
+    rows = []
+    for spec in build.port_specs(record).values():
+        volts = build.voltage(spec) if "voltage_min" in spec else ""
+        if "amperage" in spec:
+            volts += f", {t.number(spec['amperage'])} A"
+        notes = [t.record(spec["description"])] if "description" in spec else []
+        if spec.get("drawn") is False:
+            notes.append(t["not_drawn"])
+        kind = spec["type"] + (f", {spec['connector']}" if "connector" in spec else "")
+        cells = [f"<code>{escape(spec['name'])}</code>", escape(spec.get("label", "")), escape(kind),
+                 t.speed(spec["speed_mbps"]) if "speed_mbps" in spec else "", escape(volts), poe(t, spec), "; ".join(notes)]
+        rows.append(f'<tr data-port="{escape(spec["name"])}">{"".join(f"<td>{c}</td>" for c in cells)}</tr>')
+    head = "".join(f"<th>{t[k]}</th>" for k in ("port", "label", "kind", "rate", "supply", "poe", "note"))
+    return f"<table><thead><tr>{head}</tr></thead><tbody>\n" + "\n".join(rows) + "\n</tbody></table>"
+
+
+def listing(items):
+    return "<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>"
+
+
+def device(t, record):
+    slug, size = record["slug"], record["size_mm"]
+    draw = max((p.get("maximum_draw", 0) for p in record.get("power-ports", [])), default=0)
+    data = [
+        (t["type"], escape(CATEGORY[t.lang][record["category"]])),
+        (t["part"], escape(record.get("part_number", ""))),
+        (t["size"], " × ".join(t.number(size[k]) if size[k] else "?" for k in ("width", "depth", "height")) + " mm"),
+        (t["weight"], f"{t.number(record['weight'])} {record['weight_unit']}" if "weight" in record else ""),
+        (t["power"], f"{t.number(draw)} W" if draw else ""),
+        (t["budget"], f"{t.number(record['poe_budget_w'])} W" if "poe_budget_w" in record else ""),
+        (t["netbox"], f"<code>{escape(record['netbox'])}</code>" if record["netbox"] else ""),
+        (t["status"], STATUS[t.lang][build.status(record)]),
+    ]
+    rows = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in data if v)
+    parts = [f'''---
+title: "{build.name(record)}"
+hide: [navigation]
+---
+
+<p><a href="../../">← {t["back"]}</a></p>
+
+# {build.name(record)}
+
+<p>
+<a class="dl-button dl-button--main" href="../../assets/devices/{slug}/{slug}-sheet.svg" download>{t["sheet"]}</a>
+<a class="dl-button" href="../../assets/devices/{slug}/device.json" download>{t["data"]}</a>
+<a class="dl-button" href="{report(record)}">{t["report"]}</a>
+</p>
+
+## {t["views"]}
+
+<p>{t["hint"]}</p>
+''']
+    parts += [figure(t, record, v) + "\n" for v in record["views"]]
+    parts.append(f'## {t["ports"]}\n\n{ports(t, record)}\n\n## {t["facts"]}\n\n<table><tbody>{rows}</tbody></table>\n')
+    estimated = [f"{t.record(v['title'])}: {', '.join(map(t.record, v['estimated']))}" for v in record["views"].values() if v["estimated"]]
+    points = [(t["missing"], [t.record(x) for x in record["missing"]]), (t["note"], [t.record(x) for x in record["notes"]]), (t["estimated"], estimated)]
+    if any(items for _, items in points):
+        parts.append(f'## {t["open"]}\n')
+        parts += [f"<p><strong>{head}</strong></p>\n{listing(items)}\n" for head, items in points if items]
+    sources = []
+    for s in record["sources"]:
+        what = f'<a href="{escape(s["url"])}" lang="en">{escape(s["what"])}</a>' if s["url"] else f'<span lang="en">{escape(s["what"])}</span>'
+        note = f" ({t.record(s['note'])})" if s.get("note") else ""
+        sources.append(f"{what}: {t.record(s['used_for'])}{note}")
+    parts.append(f'## {t["sources"]}\n\n{listing(sources)}\n')
+    return "\n".join(parts)
+
+
+def sources():
+    records = [record for record, _ in build.load()]
+    shutil.rmtree(OUT, ignore_errors=True)
+    for lang in ("en", "de"):
+        t, docs = Language(lang), OUT / lang
+        for part in ("fonts", "stylesheets", "javascripts"):
+            shutil.copytree(SITE / part, docs / "assets" / part)
+        for record in records:
+            slug = record["slug"]
+            target = docs / "assets" / "devices" / slug
+            target.mkdir(parents=True)
+            for file in (build.ROOT / "devices" / slug).iterdir():
+                if file.suffix in (".svg", ".json"):
+                    shutil.copy(file, target)
+            page = docs / "devices" / f"{slug}.md"
+            page.parent.mkdir(exist_ok=True)
+            page.write_text(device(t, record))
+        (docs / "index.md").write_text(gallery(t, records))
+        config = (SITE / f"zensical.{lang}.toml").read_text()
+        for key, value in {"@URL@": URL, "@BASE@": BASE, "@REPO@": REPO}.items():
+            config = config.replace(key, value)
+        (OUT / f"zensical.{lang}.toml").write_text(config)
+
+
+def main():
+    sources()
+    if "--sources" not in sys.argv:
+        # English owns the root, so it is built first.
+        for lang in ("en", "de"):
+            subprocess.run(["zensical", "build", "--clean", "--strict", "-f", f"zensical.{lang}.toml"], cwd=OUT, check=True)
+
+
+if __name__ == "__main__":
+    main()

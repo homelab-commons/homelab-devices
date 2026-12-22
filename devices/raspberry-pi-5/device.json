@@ -1,6 +1,7 @@
 {
   "manufacturer": "Raspberry Pi",
   "model": "5",
+  "category": "computer",
   "netbox": "raspberry-pi-rpi5",
   "size_mm": {
     "width": 85,
@@ -13,7 +14,6 @@
       "type": "1000base-t",
       "speed_mbps": 1000,
       "connector": "rj45",
-      "poe_mode": "pd",
       "description": "PoE+ only with a separate HAT"
     },
     {

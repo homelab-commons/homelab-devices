@@ -1,6 +1,7 @@
 {
   "manufacturer": "Zyxel",
   "model": "NWA50AX Pro",
+  "category": "access-point",
   "netbox": null,
   "size_mm": {
     "width": 140,

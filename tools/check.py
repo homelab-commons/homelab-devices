@@ -17,6 +17,7 @@ from pathlib import Path
 import build
 
 ROLES = {"ports", "face", "side", "mount", "variant", "icon"}
+CATEGORIES = {"router", "switch", "access-point", "modem", "computer", "smart-home", "power"}
 SIDES = {"front", "rear", "left", "right", "top", "bottom"}
 # The type lists of the NetBox Device Type Library.
 NETBOX = json.loads((Path(__file__).parent / "netbox-types.json").read_text())
@@ -32,10 +33,12 @@ PRIVATE = {
 
 
 def check_record(record):
-    for key in ("manufacturer", "model", "size_mm", "netbox", "views", "missing", "notes", "sources"):
+    for key in ("manufacturer", "model", "category", "size_mm", "netbox", "views", "missing", "notes", "sources"):
         if key not in record:
             yield f"field {key} is missing"
             return
+    if record["category"] not in CATEGORIES:
+        yield f"unknown category {record['category']}"
     for view, info in record["views"].items():
         roles = set(info["roles"])
         if not roles or roles - ROLES:
@@ -132,7 +135,8 @@ def check_ports(content, prefix, names):
 def check_private(deny):
     patterns = PRIVATE | {f"the denied word {w!r}": rf"(?<![a-z0-9]){re.escape(w)}(?![a-z0-9])" for w in deny}
     for f in sorted(build.ROOT.rglob("*")):
-        if f.is_file() and ".git" not in f.parts and "__pycache__" not in f.parts:
+        skip = {".git", "__pycache__", "_site"} & set(f.parts) or f.suffix == ".woff2"
+        if f.is_file() and not skip:
             content = f.read_text()
             for what, pattern in patterns.items():
                 if re.search(pattern, content, re.I) or re.search(pattern, str(f.relative_to(build.ROOT)), re.I):

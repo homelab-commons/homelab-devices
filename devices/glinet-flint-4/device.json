@@ -1,6 +1,7 @@
 {
   "manufacturer": "GL.iNet",
   "model": "Flint 4 (GL-BE14000)",
+  "category": "router",
   "part_number": "GL-BE14000",
   "netbox": null,
   "size_mm": {

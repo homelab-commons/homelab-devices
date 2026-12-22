@@ -1,6 +1,7 @@
 {
   "manufacturer": "Shelly",
   "model": "Power Strip 4 Gen4",
+  "category": "power",
   "part_number": "S4PL-00416EU",
   "netbox": "shelly-power-strip-4-gen4",
   "size_mm": {

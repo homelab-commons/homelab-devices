@@ -1,6 +1,7 @@
 {
   "manufacturer": "SMLIGHT",
   "model": "SLZB-MR3U",
+  "category": "smart-home",
   "netbox": null,
   "size_mm": {
     "width": 160,
