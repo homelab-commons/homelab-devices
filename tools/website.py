@@ -77,11 +77,11 @@ CATEGORY = {
     "en": {"router": "Router", "switch": "Switch", "access-point": "Access point", "modem": "Modem",
            "computer": "Computer", "single-board-computer": "Single-board computer (SBC)", "kvm": "KVM over IP",
            "smart-home": "Smart home", "audio-video": "Audio and video", "camera": "Camera",
-           "printer-scanner": "Printer and scanner", "power": "Power distribution", "other": "Other"},
+           "printer-scanner": "Printer and scanner", "3d-printer": "3D printer", "power": "Power distribution", "other": "Other"},
     "de": {"router": "Router", "switch": "Switch", "access-point": "Access Point", "modem": "Modem",
            "computer": "Computer", "single-board-computer": "Einplatinencomputer (SBC)", "kvm": "KVM over IP",
            "smart-home": "Smart Home", "audio-video": "Audio und Video", "camera": "Kamera",
-           "printer-scanner": "Drucker und Scanner", "power": "Stromverteilung", "other": "Sonstiges"},
+           "printer-scanner": "Drucker und Scanner", "3d-printer": "3D-Drucker", "power": "Stromverteilung", "other": "Sonstiges"},
 }
 STATUS = {
     "en": {"complete": "Complete", "basic": "Ports only", "incomplete": "Incomplete"},
