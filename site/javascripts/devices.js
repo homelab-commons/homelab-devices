@@ -1,13 +1,13 @@
-/* Gallery filters and the link between port table and drawing. The filters
-   live in the address, so a filtered gallery can be linked. */
+/* Filters of the gallery and the accuracy table, and the link between port table and drawing. The filters
+   live in the address, so a filtered page can be linked. */
 (() => {
-  const KEYS = ["q", "maker", "type", "speed", "poe", "status", "sort"];
-
-  function gallery() {
+  function filters() {
     const form = document.querySelector(".dl-filters");
     if (!form || form.dataset.ready) return;
     form.dataset.ready = "1";
-    const grid = document.querySelector(".dl-grid");
+    // A page has the filters it has fields for.
+    const KEYS = ["q", "maker", "type", "speed", "poe", "status", "side", "accuracy", "sort"].filter((key) => form.elements[key]);
+    const grid = document.querySelector(".dl-grid, .dl-overview tbody");
     const cards = [...grid.children];
     const count = document.querySelector(".dl-count");
     const reset = document.querySelector(".dl-reset");
@@ -32,7 +32,14 @@
       let shown = 0;
       for (const card of cards) {
         const d = card.dataset;
-        const hit = words.every((w) => d.search.includes(w)) &&
+        // Side and accuracy have to fit the same view; the others step back.
+        let views = !v.side && !v.accuracy;
+        for (const view of card.querySelectorAll("[data-side]")) {
+          const fits = (!v.side || view.dataset.side === v.side) && (!v.accuracy || view.dataset.accuracy === v.accuracy);
+          view.classList.toggle("dl-dim", !fits);
+          views ||= fits;
+        }
+        const hit = views && words.every((w) => d.search.includes(w)) &&
           (!v.maker || d.maker === v.maker) && (!v.type || d.type === v.type) &&
           (!v.speed || Number(d.speed) >= Number(v.speed)) &&
           (!v.poe || d.poe.split(" ").includes(v.poe)) && (!v.status || d.status === v.status);
@@ -93,7 +100,7 @@
     e.stopImmediatePropagation();
   }, true);
 
-  const start = () => { gallery(); ports(); };
+  const start = () => { filters(); ports(); };
   if (typeof document$ !== "undefined" && document$.subscribe) document$.subscribe(start);
   else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();

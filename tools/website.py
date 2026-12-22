@@ -48,7 +48,7 @@ TEXT = {
         "hint": "Point at a port or a row to see where it is.", "open": "Open points", "missing": "Not drawn yet",
         "estimated": "Estimated", "sources": "Sources", "basis": "Drawn after", "not_drawn": "not drawn",
         "overview": "Accuracy of all views", "over_lead": "Which sides of each device are drawn, and how far the drawings can be trusted. Select a mark to see the view.",
-        "accuracy": "Accuracy", "device": "Device", "other": "Other", "side_missing": "missing",
+        "accuracy": "Accuracy", "side": "Side", "device": "Device", "other": "Other", "side_missing": "missing",
         "empty": "Empty: this side is not drawn.",
         "supplies": "supplies", "powered": "powered", "passive": "passive", "nolink": "no link",
     },
@@ -68,7 +68,7 @@ TEXT = {
         "hint": "Zeig auf einen Port oder eine Zeile, um die Stelle zu sehen.", "open": "Offene Punkte", "missing": "Noch nicht gezeichnet",
         "estimated": "Geschätzt", "sources": "Quellen", "basis": "Gezeichnet nach", "not_drawn": "nicht gezeichnet",
         "overview": "Genauigkeit aller Ansichten", "over_lead": "Welche Seiten jedes Geräts gezeichnet sind und wie genau die Zeichnungen sind. Ein Klick auf das Zeichen öffnet die Ansicht.",
-        "accuracy": "Genauigkeit", "device": "Gerät", "other": "Weitere", "side_missing": "fehlt",
+        "accuracy": "Genauigkeit", "side": "Seite", "device": "Gerät", "other": "Weitere", "side_missing": "fehlt",
         "empty": "Leer: Diese Seite ist nicht gezeichnet.",
         "supplies": "liefert", "powered": "wird versorgt", "passive": "passiv", "nolink": "kein Link",
     },
@@ -182,20 +182,27 @@ def facts(record):
     }
 
 
+def words(t, record):
+    """What the search looks in."""
+    specs = build.port_specs(record).values()
+    return " ".join([build.name(record), record["slug"], record.get("part_number", ""), CATEGORY[t.lang][record["category"]],
+                     *(p["type"] for p in specs), *(p.get("label", "") for p in specs)]).lower()
+
+
+def attributes(data):
+    return " ".join(f'data-{k}="{escape(str(v))}"' for k, v in data.items())
+
+
 def card(t, record):
     slug, f = record["slug"], facts(record)
     name = build.name(record)
-    specs = build.port_specs(record).values()
-    words = [name, slug, record.get("part_number", ""), CATEGORY[t.lang][record["category"]],
-             *(p["type"] for p in specs), *(p.get("label", "") for p in specs)]
     tags = [t.speed(f["speed"])] if f["speed"] else []
     tags += [t["pd_passive" if mode == "pd" and f["passive"] else mode] for mode in f["poe"]]
     if f["status"] != "complete":
         tags.append(STATUS[t.lang][f["status"]])
     data = {"maker": record["manufacturer"], "model": record["model"], "type": record["category"],
-            "speed": f["speed"], "poe": " ".join(f["poe"]), "status": f["status"], "search": " ".join(words).lower()}
-    attributes = " ".join(f'data-{k}="{escape(str(v))}"' for k, v in data.items())
-    return f'''<article class="dl-card" {attributes}>
+            "speed": f["speed"], "poe": " ".join(f["poe"]), "status": f["status"], "search": words(t, record)}
+    return f'''<article class="dl-card" {attributes(data)}>
 <h2><a href="devices/{slug}/">{escape(name)}</a></h2>
 <p>{escape(CATEGORY[t.lang][record["category"]])}</p>
 <div class="dl-stage"><img src="assets/devices/{slug}/{slug}-{build.face(record)}.svg" alt="" loading="lazy"></div>
@@ -210,19 +217,42 @@ def select(t, key, options, first=None):
     return f'<label>{escape(label)}<select name="{key}"><option value="">{escape(first or t.text["all"])}</option>{rows}</select></label>'
 
 
+def filters(t, selects):
+    return f'''<form class="dl-filters" role="search">
+<label class="dl-search">{t["search"]}<input type="search" name="q" autocomplete="off" placeholder="{t["placeholder"]}"></label>
+{"".join(selects)}
+</form>'''
+
+
+def bar(t, records):
+    return f'<div class="dl-bar"><span class="dl-count" role="status" data-one="{t["one"]}" data-many="{t["many"]}">{t["many"].replace("%", str(len(records)))}</span><button type="button" class="dl-reset" hidden>{t["reset"]}</button></div>'
+
+
+def empty(t):
+    return f'<div class="dl-empty" hidden><p>{t["none"]}</p><a class="dl-button dl-button--main" href="{issue("device-request")}">{t["request"]}</a></div>'
+
+
+def select_maker(t, records):
+    return select(t, "maker", [(m, m) for m in sorted({r["manufacturer"] for r in records}, key=str.lower)])
+
+
+def select_type(t, records):
+    used = {r["category"] for r in records}
+    return select(t, "type", [(k, v) for k, v in CATEGORY[t.lang].items() if k in used])
+
+
 def gallery(t, records, count):
     records = sorted(records, key=lambda r: build.name(r).lower())
     found = [facts(r) for r in records]
     speeds = sorted({f["speed"] for f in found if f["speed"]})
-    used = {r["category"] for r in records}
-    filters = "".join([
-        select(t, "maker", [(m, m) for m in sorted({r["manufacturer"] for r in records}, key=str.lower)]),
-        select(t, "type", [(k, v) for k, v in CATEGORY[t.lang].items() if k in used]),
+    selects = [
+        select_maker(t, records),
+        select_type(t, records),
         select(t, "speed", [(s, t.text["from"].format(t.speed(s))) for s in speeds]),
         select(t, "poe", [(m, t.text[m]) for m in ("pse", "pd") if any(m in f["poe"] for f in found)]),
         select(t, "status", [(s, v) for s, v in STATUS[t.lang].items() if any(f["status"] == s for f in found)]),
         select(t, "sort", [("model", t.text["sort_model"]), ("speed", t.text["sort_speed"])], t.text["maker"]),
-    ])
+    ]
     cards = "\n".join(card(t, r) for r in records)
     return f'''---
 title: {t.text["title"]}
@@ -239,15 +269,12 @@ hide: [navigation, toc, path]
 <a class="dl-button" href="{GITHUB}/blob/main/CONTRIBUTING.md">{t["contribute"]}</a>
 {badge(t, count)}
 </div>
-<form class="dl-filters" role="search">
-<label class="dl-search">{t["search"]}<input type="search" name="q" autocomplete="off" placeholder="{t["placeholder"]}"></label>
-{filters}
-</form>
-<div class="dl-bar"><span class="dl-count" role="status" data-one="{t["one"]}" data-many="{t["many"]}">{t["many"].replace("%", str(len(records)))}</span><button type="button" class="dl-reset" hidden>{t["reset"]}</button></div>
+{filters(t, selects)}
+{bar(t, records)}
 <div class="dl-grid">
 {cards}
 </div>
-<div class="dl-empty" hidden><p>{t["none"]}</p><a class="dl-button dl-button--main" href="{issue("device-request")}">{t["request"]}</a></div>
+{empty(t)}
 '''
 
 
@@ -266,13 +293,21 @@ def overview(t, records):
         def link(view, text=""):
             level = views[view]["accuracy"]
             label = f"{t.record(views[view]['title'])}: {texts[level][0]}"
-            return f'<a href="{page}#view-{view}" title="{label}" aria-label="{label}">{mark(level)}{text}</a>'
+            side = view if view in sides else "other"
+            return f'<a href="{page}#view-{view}" data-side="{side}" data-accuracy="{level}" title="{label}" aria-label="{label}">{mark(level)}{text}</a>'
 
-        cells = [link(s) if s in views else f'<em>{t["side_missing"]}</em>' if s in record.get("missing_sides", []) else "" for s in sides]
+        cells = [link(s) if s in views else f'<em data-side="{s}" data-accuracy="missing">{t["side_missing"]}</em>' if s in record.get("missing_sides", []) else "" for s in sides]
         cells.append("<br>".join(link(v, " " + t.record(views[v]["title"])) for v in build.others(record)))
-        rows.append(f'<tr><th scope="row"><a href="{page}">{escape(build.name(record))}</a></th>{"".join(f"<td>{c}</td>" for c in cells)}</tr>')
+        data = {"maker": record["manufacturer"], "type": record["category"], "search": words(t, record)}
+        rows.append(f'<tr {attributes(data)}><th scope="row"><a href="{page}">{escape(build.name(record))}</a></th>{"".join(f"<td>{c}</td>" for c in cells)}</tr>')
     levels = [v["accuracy"] for r in records for v in r["views"].values()] + ["missing" for r in records for _ in r.get("missing_sides", [])]
     legend = "".join(f"<li>{mark(k)} <strong>{name}</strong> ({levels.count(k)}): {text}</li>" for k, (name, text) in texts.items())
+    selects = [
+        select_maker(t, records),
+        select_type(t, records),
+        select(t, "side", [*sides.items(), ("other", t.text["other"])]),
+        select(t, "accuracy", [(k, name) for k, (name, _) in texts.items() if k in levels]),
+    ]
     head = "".join(f'<th scope="col">{escape(h)}</th>' for h in (t.text["device"], *sides.values(), t.text["other"]))
     return f'''---
 title: "{t.text["overview"]}"
@@ -288,9 +323,12 @@ hide: [navigation, toc]
 <ul class="dl-legend">{legend}</ul>
 <p>{t["empty"]}</p>
 
+{filters(t, selects)}
+{bar(t, records)}
 <div class="dl-scroll"><table class="dl-overview"><thead><tr>{head}</tr></thead><tbody>
 {chr(10).join(rows)}
 </tbody></table></div>
+{empty(t)}
 '''
 
 

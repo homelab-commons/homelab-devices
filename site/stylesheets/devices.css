@@ -6,12 +6,13 @@
 .md-typeset .dl-button, .md-typeset .dl-card a { text-decoration: none; }
 .md-typeset .dl-links a:hover { text-decoration: underline; }
 /* The theme's logo is only a stand-in: device pages show the name as the link
-   home instead, and the gallery nothing, since its heading comes right below. */
+   home instead, and the gallery nothing, since its heading comes right below.
+   Pages with filters have a search of their own. */
 .md-header .md-logo { display: block; font-size: .9rem; font-weight: 700; white-space: nowrap; }
 .md-header .md-logo::before { content: attr(title); }
 .md-header .md-logo svg, body:has(.dl-grid) .md-header .md-logo { display: none; }
 .md-header .md-header__title { visibility: hidden; }
-body:has(.dl-grid) .md-search, body:has(.dl-grid) .md-header [for="__search"], body:has(.dl-grid) .md-header [for="__drawer"] { display: none; }
+body:has(.dl-filters) .md-search, body:has(.dl-filters) .md-header [for="__search"], body:has(.dl-grid) .md-header [for="__drawer"] { display: none; }
 .dl-hero { text-align: center; margin: 1rem 0 1.6rem; }
 .md-typeset .dl-hero h1 { font-size: 2.1rem; font-weight: 800; letter-spacing: -.03em; margin: 0 0 .4rem; color: var(--md-default-fg-color); }
 .md-typeset .dl-hero p { margin: 0 auto 1rem; max-width: 34rem; }
@@ -74,5 +75,7 @@ body:has(.dl-grid) .md-search, body:has(.dl-grid) .md-header [for="__search"], b
 .md-typeset table.dl-overview { width: 100%; border-collapse: collapse; font-size: .7rem; }
 .dl-overview th, .dl-overview td { padding: .45rem .5rem; border-bottom: 1px solid var(--dl-line); text-align: center; white-space: nowrap; }
 .dl-overview th:first-child, .dl-overview th:last-child, .dl-overview td:last-child { text-align: left; }
+.dl-overview tr[hidden] { display: none; }
+.dl-overview .dl-dim { opacity: .4; }
 .dl-overview td a { display: inline-block; padding: .1rem .25rem; }
 .dl-overview tbody tr:hover { background: var(--dl-stage-soft); }
