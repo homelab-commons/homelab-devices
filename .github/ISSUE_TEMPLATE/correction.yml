@@ -1,0 +1,71 @@
+name: Report wrong data or a wrong drawing
+description: Something in a device's data or drawing does not match the real device
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: Zyxel GS1900-8HP
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      multiple: true
+      options:
+        - Technical data (speed, voltage, PoE, weight …)
+        - Drawing (shape, colour, label, position)
+        - Size or scale
+        - A port or a side is missing
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: View and port
+      description: If it is about one view or one port.
+      placeholder: rear, lan1
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says or shows now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct
+    validations:
+      required: true
+  - type: dropdown
+    id: basis
+    attributes:
+      label: How do you know?
+      description: Every value in the library needs a source, so this speeds up the correction.
+      multiple: true
+      options:
+        - Measured on the device
+        - Photo of the device
+        - Printed on the device
+        - Manual or data sheet
+        - Other
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Link, photo or measurement
+      description: Drag photos into the field.
+  - type: input
+    id: revision
+    attributes:
+      label: Hardware revision or region
+      description: If the device exists in more than one version.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: Any photos are my own and may be used as a basis for a CC0 drawing. No serial number, MAC address, password or host name is visible.
+          required: true

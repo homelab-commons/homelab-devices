@@ -48,7 +48,7 @@ Status: `complete` has every side with ports and a face; `basic` has every side 
 - **Several drawings in one SVG:** every id starts with the file name, so different files never clash. For two copies of the same file, embed them as images or change the prefix.
 - **NetBox:** `netbox` in `device.json` is the slug of the matching type in the [NetBox Device Type Library](https://github.com/netbox-community/devicetype-library), if there is one. The port lists in `device.json` use NetBox's names and types; [CONTRIBUTING.md](CONTRIBUTING.md) names the additions. The ports' names follow the print on the device and can differ from NetBox's.
 
-New devices and views: see [CONTRIBUTING.md](CONTRIBUTING.md).
+Missing a device? [Request it](../../issues/new?template=device-request.yml). Found a mistake? [Report it](../../issues/new?template=correction.yml). To add devices and views yourself, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Sources and licence
 

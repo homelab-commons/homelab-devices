@@ -1,0 +1,70 @@
+name: Request a device
+description: Ask for a device that is not in the library yet
+title: "Device request: "
+labels: ["device request"]
+body:
+  - type: markdown
+    attributes:
+      value: The more photos and measurements, the sooner and the more exact the drawing. Fields without a star can stay empty.
+  - type: input
+    id: device
+    attributes:
+      label: Manufacturer and model
+      description: As printed on the device, with the hardware revision if there is one.
+      placeholder: Zyxel GS1900-8HP, rev. B1
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Product page, manual or data sheet
+      description: One link per line.
+    validations:
+      required: true
+  - type: dropdown
+    id: sides
+    attributes:
+      label: Sides with ports
+      description: As seen when the device stands in front of you. USB, antennas, audio, console and power count as ports.
+      multiple: true
+      options: [front, rear, left, right, top, bottom]
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Best one photo per side, taken straight on from some distance. Drag the files into the field.
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Measurements in mm
+      description: Width, depth and height, and the distance of the ports from an edge if you can measure them.
+  - type: textarea
+    id: data
+    attributes:
+      label: Technical data
+      description: Port speeds, supply voltage, power, PoE. Say where each value comes from.
+  - type: input
+    id: netbox
+    attributes:
+      label: NetBox slug
+      description: If the [NetBox Device Type Library](https://github.com/netbox-community/devicetype-library) has the device.
+      placeholder: zyxel-gs1900-8hp
+  - type: checkboxes
+    id: help
+    attributes:
+      label: I can help with
+      options:
+        - label: more photos
+        - label: measuring
+        - label: a pull request
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The device is not in the list in the README and has no open request.
+          required: true
+        - label: Any photos are my own and may be used as a basis for a CC0 drawing. No serial number, MAC address, password or host name is visible.
+          required: true
