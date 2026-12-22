@@ -2,7 +2,7 @@
 # @BASE@ and @REPO@. Zensical knows one language per project: English is built
 # at the root, German under de/.
 [project]
-site_name = "homelab-device-library"
+site_name = "homelab-devices"
 site_description = "To-scale SVG drawings of network and home lab devices, with addressable ports"
 site_url = "@URL@"
 copyright = "Drawings and data: CC0 1.0 · scripts: MIT · trademarks belong to their owners"

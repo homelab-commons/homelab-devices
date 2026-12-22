@@ -70,7 +70,7 @@ The first four lists and their `name`, `label`, `type`, `description`, `poe_mode
 
 `tools/website.py` writes a gallery and a page per device from the records and builds them with [Zensical](https://zensical.org); every push to `main` publishes the result. A new device needs nothing extra. For the German pages, add translations of new titles, notes and descriptions to `site/de.json`; without one, the English text is shown.
 
-To see it locally, run `uv tool run --from zensical==0.0.62 python tools/website.py` and serve `_site/out` as `/homelab-device-library/`.
+To see it locally, run `uv tool run --from zensical==0.0.62 python tools/website.py` and serve `_site/out` as `/homelab-devices/`.
 
 ## Sources
 

@@ -21,7 +21,7 @@ from urllib.parse import urlencode
 
 import build
 
-REPO = os.environ.get("GITHUB_REPOSITORY", "tioan/homelab-device-library")
+REPO = os.environ.get("GITHUB_REPOSITORY", "homelab-commons/homelab-devices")
 OWNER, _, PROJECT = REPO.partition("/")
 BASE = f"/{PROJECT}/"
 URL = f"https://{OWNER}.github.io{BASE}"

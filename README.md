@@ -1,8 +1,8 @@
-# homelab-device-library
+# homelab-devices
 
 To-scale SVG drawings of network and home lab devices, with ports you can address one by one. Made for patch plans, network diagrams and documentation.
 
-**[Browse the devices](https://tioan.github.io/homelab-device-library/)** by manufacturer, type, port speed and PoE, in English and [German](https://tioan.github.io/homelab-device-library/de/).
+**[Browse the devices](https://homelab-commons.github.io/homelab-devices/)** by manufacturer, type, port speed and PoE, in English and [German](https://homelab-commons.github.io/homelab-devices/de/).
 
 ![All devices at the same scale](preview.svg)
 
