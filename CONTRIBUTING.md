@@ -36,7 +36,7 @@ One side per file, seen straight on. `sheet` (all views of a device) is built au
 | Field | Content |
 |---|---|
 | `manufacturer`, `model`, `part_number` | As the maker writes them |
-| `category` | `router`, `switch`, `access-point`, `modem`, `computer`, `smart-home` or `power` |
+| `category` | `router`, `switch`, `access-point`, `modem`, `computer`, `single-board-computer`, `kvm` (KVM over IP), `smart-home`, `audio-video`, `camera`, `printer-scanner`, `power` or `other` |
 | `size_mm` | `width`, `depth`, `height`; `null` where unknown |
 | `weight`, `weight_unit` | Without the power adapter; unit `g`, `kg`, `lb` or `oz` |
 | `poe_budget_w` | PoE power for all ports together, in W |

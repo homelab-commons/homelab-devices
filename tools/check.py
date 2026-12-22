@@ -17,7 +17,8 @@ from pathlib import Path
 import build
 
 ROLES = {"ports", "face", "side", "mount", "variant", "icon"}
-CATEGORIES = {"router", "switch", "access-point", "modem", "computer", "smart-home", "power"}
+CATEGORIES = {"router", "switch", "access-point", "modem", "computer", "single-board-computer", "kvm", "smart-home",
+              "audio-video", "camera", "printer-scanner", "power", "other"}
 SIDES = {"front", "rear", "left", "right", "top", "bottom"}
 # The type lists of the NetBox Device Type Library.
 NETBOX = json.loads((Path(__file__).parent / "netbox-types.json").read_text())

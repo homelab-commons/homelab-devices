@@ -5,7 +5,7 @@ labels: ["device type"]
 body:
   - type: markdown
     attributes:
-      value: "Types are what the website filters by. There are: router, switch, access point, modem, computer, smart home, power distribution. To ask for a single device, use the form \"Request a device\"."
+      value: "Types are what the website filters by. There are: router, switch, access point, modem, computer, single-board computer (SBC), KVM over IP, smart home, audio and video, camera, printer and scanner, power distribution, other. To ask for a single device, use the form \"Request a device\"."
   - type: input
     id: type
     attributes:

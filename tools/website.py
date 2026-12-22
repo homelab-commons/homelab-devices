@@ -36,7 +36,7 @@ TEXT = {
         "request": "Request a device", "report": "Report an error", "new_type": "Suggest a new device type", "stars": "stars", "contribute": "Contribute", "how": "How to use",
         "search": "Search", "placeholder": "Manufacturer, model or port type …",
         "maker": "Manufacturer", "type": "Device type", "speed": "Fastest port", "status": "Status", "sort": "Sort by",
-        "all": "All", "from": "{} or faster", "pse": "supplies PoE", "pd": "powered over PoE",
+        "all": "All", "from": "{} or faster", "pse": "supplies PoE", "pd": "powered over PoE", "pd_passive": "powered over passive PoE",
         "sort_model": "Model", "sort_speed": "Fastest port", "reset": "Reset filters",
         "one": "% device", "many": "% devices", "none": "No device matches.",
         "sheet": "All views (SVG)", "data": "Data (JSON)", "back": "All devices", "views": "Views", "ports": "Ports",
@@ -53,7 +53,7 @@ TEXT = {
         "request": "Neues Gerät anfragen", "report": "Fehler melden", "new_type": "Neuen Gerätetyp vorschlagen", "stars": "Sterne", "contribute": "Mitmachen", "how": "Verwendung",
         "search": "Suche", "placeholder": "Hersteller, Modell oder Portart …",
         "maker": "Hersteller", "type": "Gerätetyp", "speed": "Schnellster Port", "status": "Status", "sort": "Sortieren nach",
-        "all": "Alle", "from": "ab {}", "pse": "liefert PoE", "pd": "wird per PoE versorgt",
+        "all": "Alle", "from": "ab {}", "pse": "liefert PoE", "pd": "wird per PoE versorgt", "pd_passive": "wird per passivem PoE versorgt",
         "sort_model": "Modell", "sort_speed": "Schnellster Port", "reset": "Filter zurücksetzen",
         "one": "% Gerät", "many": "% Geräte", "none": "Kein Gerät passt zu den Filtern.",
         "sheet": "Alle Ansichten (SVG)", "data": "Daten (JSON)", "back": "Alle Geräte", "views": "Ansichten", "ports": "Ports",
@@ -67,9 +67,13 @@ TEXT = {
 }
 CATEGORY = {
     "en": {"router": "Router", "switch": "Switch", "access-point": "Access point", "modem": "Modem",
-           "computer": "Computer", "smart-home": "Smart home", "power": "Power distribution"},
+           "computer": "Computer", "single-board-computer": "Single-board computer (SBC)", "kvm": "KVM over IP",
+           "smart-home": "Smart home", "audio-video": "Audio and video", "camera": "Camera",
+           "printer-scanner": "Printer and scanner", "power": "Power distribution", "other": "Other"},
     "de": {"router": "Router", "switch": "Switch", "access-point": "Access Point", "modem": "Modem",
-           "computer": "Computer", "smart-home": "Smart Home", "power": "Stromverteilung"},
+           "computer": "Computer", "single-board-computer": "Einplatinencomputer (SBC)", "kvm": "KVM over IP",
+           "smart-home": "Smart Home", "audio-video": "Audio und Video", "camera": "Kamera",
+           "printer-scanner": "Drucker und Scanner", "power": "Stromverteilung", "other": "Sonstiges"},
 }
 STATUS = {
     "en": {"complete": "Complete", "basic": "Ports only", "incomplete": "Incomplete"},
@@ -150,6 +154,8 @@ def facts(record):
     return {
         "speed": max((p.get("speed_mbps", 0) for p in record.get("interfaces", [])), default=0),
         "poe": sorted({p["poe_mode"] for p in specs if "poe_mode" in p}),
+        # Without a standard the input is passive, and a standard PoE switch does not fit.
+        "passive": any(p.get("poe_mode") == "pd" and "poe_type" not in p for p in specs),
         "status": build.status(record),
     }
 
@@ -163,7 +169,7 @@ def card(t, record):
     words = [name, slug, record.get("part_number", ""), CATEGORY[t.lang][record["category"]],
              *(p["type"] for p in specs), *(p.get("label", "") for p in specs)]
     tags = [t.speed(f["speed"])] if f["speed"] else []
-    tags += [t[mode] for mode in f["poe"]]
+    tags += [t["pd_passive" if mode == "pd" and f["passive"] else mode] for mode in f["poe"]]
     if f["status"] != "complete":
         tags.append(STATUS[t.lang][f["status"]])
     data = {"maker": record["manufacturer"], "model": record["model"], "type": record["category"],

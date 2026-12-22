@@ -1,7 +1,7 @@
 {
   "manufacturer": "Raspberry Pi",
   "model": "5",
-  "category": "computer",
+  "category": "single-board-computer",
   "netbox": "raspberry-pi-rpi5",
   "size_mm": {
     "width": 85,
