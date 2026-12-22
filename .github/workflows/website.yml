@@ -6,7 +6,11 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
-  # For the star count; publishes only when it has changed.
+  # For the star count; both publish only when it has changed. GitHub names the
+  # event of a new star "watch". A removed star has none, so it waits for the
+  # schedule, which GitHub starts far less often than asked for.
+  watch:
+    types: [started]
   schedule:
     - cron: "2-59/5 * * * *"
 
@@ -24,7 +28,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           build=true
-          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+          if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$GITHUB_EVENT_NAME" = watch ]; then
             now=$(gh api "repos/$GITHUB_REPOSITORY" --jq .stargazers_count)
             url="https://$GITHUB_REPOSITORY_OWNER.github.io/${GITHUB_REPOSITORY#*/}/assets/stars.txt"
             shown=$(curl -fsS -m 20 "$url?$GITHUB_RUN_ID" || echo none)
