@@ -19,7 +19,7 @@ import build
 ROLES = {"ports", "face", "side", "mount", "variant", "icon"}
 CATEGORIES = {"router", "switch", "access-point", "modem", "computer", "single-board-computer", "kvm", "smart-home",
               "audio-video", "camera", "printer-scanner", "power", "other"}
-SIDES = {"front", "rear", "left", "right", "top", "bottom"}
+SIDES = set(build.SIDES)
 # The type lists of the NetBox Device Type Library.
 NETBOX = json.loads((Path(__file__).parent / "netbox-types.json").read_text())
 OTHER_TYPES = {"usb-a", "usb-b", "usb-c", "hdmi", "micro-hdmi", "displayport", "audio-3.5mm",
@@ -52,6 +52,13 @@ def check_record(record):
             yield f"{view}: has the role 'ports' but none listed"
         if not info["basis"]:
             yield f"{view}: basis is empty"
+        if info.get("accuracy") not in build.ACCURACY:
+            yield f"{view}: accuracy must be one of {', '.join(build.ACCURACY)}"
+        elif info["accuracy"] != "exact" and not info["estimated"]:
+            yield f"{view}: accuracy is {info['accuracy']}, but estimated does not say why"
+    for side in record.get("missing_sides", []):
+        if side not in SIDES or side in record["views"]:
+            yield f"missing_sides: {side} is no side or is drawn"
     yield from check_specs(record)
     if not record["sources"]:
         yield "no sources"

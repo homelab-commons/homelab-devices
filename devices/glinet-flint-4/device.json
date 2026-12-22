@@ -136,6 +136,7 @@
         "lan9"
       ],
       "basis": "maker's drawing, followed closely",
+      "accuracy": "partial",
       "estimated": [
         "scale: the case width is set to 266 mm"
       ]
@@ -159,6 +160,7 @@
         "lan9"
       ],
       "basis": "maker's drawing, followed closely",
+      "accuracy": "partial",
       "estimated": [
         "scale: the case width is set to 266 mm"
       ]
@@ -173,6 +175,7 @@
         "usb-a"
       ],
       "basis": "maker's perspective drawing",
+      "accuracy": "approximate",
       "estimated": [
         "everything but the depth"
       ]
@@ -197,6 +200,7 @@
         "lan9"
       ],
       "basis": "photo and the rear view",
+      "accuracy": "partial",
       "estimated": [
         "details of the lid",
         "port names on the lid's edge are not printed on the device"

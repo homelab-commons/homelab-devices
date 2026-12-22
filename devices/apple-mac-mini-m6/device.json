@@ -90,6 +90,7 @@
         "audio"
       ],
       "basis": "maker's product picture",
+      "accuracy": "exact",
       "estimated": []
     },
     "rear": {
@@ -106,6 +107,7 @@
         "tb3"
       ],
       "basis": "maker's product picture",
+      "accuracy": "exact",
       "estimated": []
     }
   },

@@ -45,6 +45,9 @@ TEXT = {
         "port": "Port", "label": "Label", "kind": "Type", "rate": "Speed", "supply": "Voltage", "poe": "PoE", "note": "Notes",
         "hint": "Point at a port or a row to see where it is.", "open": "Open points", "missing": "Not drawn yet",
         "estimated": "Estimated", "sources": "Sources", "basis": "Drawn after", "not_drawn": "not drawn",
+        "overview": "Accuracy of all views", "over_lead": "Which sides of each device are drawn, and how far the drawings can be trusted. Select a mark to see the view.",
+        "accuracy": "Accuracy", "device": "Device", "other": "Other", "side_missing": "missing",
+        "empty": "Empty: this side is not drawn.",
         "supplies": "supplies", "powered": "powered", "passive": "passive", "nolink": "no link",
     },
     "de": {
@@ -62,6 +65,9 @@ TEXT = {
         "port": "Port", "label": "Aufdruck", "kind": "Art", "rate": "Speed", "supply": "Spannung", "poe": "PoE", "note": "Hinweise",
         "hint": "Zeig auf einen Port oder eine Zeile, um die Stelle zu sehen.", "open": "Offene Punkte", "missing": "Noch nicht gezeichnet",
         "estimated": "Geschätzt", "sources": "Quellen", "basis": "Gezeichnet nach", "not_drawn": "nicht gezeichnet",
+        "overview": "Genauigkeit aller Ansichten", "over_lead": "Welche Seiten jedes Geräts gezeichnet sind und wie genau die Zeichnungen sind. Ein Klick auf das Zeichen öffnet die Ansicht.",
+        "accuracy": "Genauigkeit", "device": "Gerät", "other": "Weitere", "side_missing": "fehlt",
+        "empty": "Leer: Diese Seite ist nicht gezeichnet.",
         "supplies": "liefert", "powered": "wird versorgt", "passive": "passiv", "nolink": "kein Link",
     },
 }
@@ -78,6 +84,20 @@ CATEGORY = {
 STATUS = {
     "en": {"complete": "Complete", "basic": "Ports only", "incomplete": "Incomplete"},
     "de": {"complete": "Vollständig", "basic": "Nur Ports", "incomplete": "Unvollständig"},
+}
+ACCURACY = {
+    "en": {"exact": ("To scale", "Outline and ports follow measurements or a straight-on original."),
+           "partial": ("Partly estimated", "Single measures or distances are uncertain."),
+           "approximate": ("Approximate", "The distances are estimated."),
+           "missing": ("Missing", "A side with ports that is not drawn yet.")},
+    "de": {"exact": ("Maßstäblich", "Umriss und Ports folgen Maßen oder einer geraden Vorlage."),
+           "partial": ("Teils geschätzt", "Einzelne Maße oder Abstände sind unsicher."),
+           "approximate": ("Angenähert", "Die Abstände sind geschätzt."),
+           "missing": ("Fehlt", "Eine Seite mit Ports ist noch nicht gezeichnet.")},
+}
+SIDES = {
+    "en": dict(zip(build.SIDES, ("Front", "Rear", "Left", "Right", "Top", "Bottom"))),
+    "de": dict(zip(build.SIDES, ("Vorne", "Hinten", "Links", "Rechts", "Oben", "Unten"))),
 }
 GERMAN = json.loads((SITE / "de.json").read_text())
 
@@ -214,6 +234,7 @@ hide: [navigation, toc, path]
 <p>{t["lead"]}</p>
 <a class="dl-button dl-button--main" href="{issue("device-request")}">{t["request"]}</a>
 <a class="dl-button" href="{issue("device-type")}">{t["new_type"]}</a>
+<a class="dl-button" href="overview/">{t["accuracy"]}</a>
 <a class="dl-button" href="{GITHUB}#using-the-drawings">{t["how"]}</a>
 <a class="dl-button" href="{GITHUB}/blob/main/CONTRIBUTING.md">{t["contribute"]}</a>
 {badge(t, count)}
@@ -230,15 +251,59 @@ hide: [navigation, toc, path]
 '''
 
 
+def mark(level):
+    return f'<span class="dl-mark dl-mark--{level}" aria-hidden="true"></span>'
+
+
+# Zensical rewrites links: they start from the Markdown file, not from the page.
+def overview(t, records):
+    """Every device with its sides and how accurate each is drawn."""
+    texts, sides = ACCURACY[t.lang], SIDES[t.lang]
+    rows = []
+    for record in sorted(records, key=lambda r: build.name(r).lower()):
+        page, views = f"devices/{record['slug']}/", record["views"]
+
+        def link(view, text=""):
+            level = views[view]["accuracy"]
+            label = f"{t.record(views[view]['title'])}: {texts[level][0]}"
+            return f'<a href="{page}#view-{view}" title="{label}" aria-label="{label}">{mark(level)}{text}</a>'
+
+        cells = [link(s) if s in views else f'<em>{t["side_missing"]}</em>' if s in record.get("missing_sides", []) else "" for s in sides]
+        cells.append("<br>".join(link(v, " " + t.record(views[v]["title"])) for v in build.others(record)))
+        rows.append(f'<tr><th scope="row"><a href="{page}">{escape(build.name(record))}</a></th>{"".join(f"<td>{c}</td>" for c in cells)}</tr>')
+    levels = [v["accuracy"] for r in records for v in r["views"].values()] + ["missing" for r in records for _ in r.get("missing_sides", [])]
+    legend = "".join(f"<li>{mark(k)} <strong>{name}</strong> ({levels.count(k)}): {text}</li>" for k, (name, text) in texts.items())
+    head = "".join(f'<th scope="col">{escape(h)}</th>' for h in (t.text["device"], *sides.values(), t.text["other"]))
+    return f'''---
+title: "{t.text["overview"]}"
+hide: [navigation, toc]
+---
+
+<p><a href="./">← {t["back"]}</a></p>
+
+# {t["overview"]}
+
+<p>{t["over_lead"]}</p>
+
+<ul class="dl-legend">{legend}</ul>
+<p>{t["empty"]}</p>
+
+<div class="dl-scroll"><table class="dl-overview"><thead><tr>{head}</tr></thead><tbody>
+{chr(10).join(rows)}
+</tbody></table></div>
+'''
+
+
 def figure(t, record, view):
     slug, info = record["slug"], record["views"][view]
     file = f"{slug}-{view}.svg"
     svg = (build.ROOT / "devices" / slug / file).read_text()
     svg = " ".join(svg[svg.index("<svg"):].split("\n")).strip()
     title = t.record(info["title"])
-    return f'''<figure class="dl-view">
+    level = info["accuracy"]
+    return f'''<figure class="dl-view" id="view-{view}">
 <div class="dl-stage">{svg}</div>
-<figcaption><strong>{title}</strong><span>{t["basis"]}: {t.record(info["basis"])}</span><a href="../../assets/devices/{slug}/{file}" download>{t["download"]}</a><a href="{report(record, view)}">{t["report_view"]}</a></figcaption>
+<figcaption><strong>{title}</strong><span>{t["basis"]}: {t.record(info["basis"])}</span><a href="../overview/" title="{t["accuracy"]}: {ACCURACY[t.lang][level][1]}">{mark(level)} {ACCURACY[t.lang][level][0]}</a><a href="../assets/devices/{slug}/{file}" download>{t["download"]}</a><a href="{report(record, view)}">{t["report_view"]}</a></figcaption>
 </figure>'''
 
 
@@ -282,13 +347,13 @@ title: "{build.name(record)}"
 hide: [navigation]
 ---
 
-<p><a href="../../">← {t["back"]}</a></p>
+<p><a href="../">← {t["back"]}</a></p>
 
 # {build.name(record)}
 
 <p>
-<a class="dl-button dl-button--main" href="../../assets/devices/{slug}/{slug}-sheet.svg" download>{t["sheet"]}</a>
-<a class="dl-button" href="../../assets/devices/{slug}/device.json" download>{t["data"]}</a>
+<a class="dl-button dl-button--main" href="../assets/devices/{slug}/{slug}-sheet.svg" download>{t["sheet"]}</a>
+<a class="dl-button" href="../assets/devices/{slug}/device.json" download>{t["data"]}</a>
 <a class="dl-button" href="{report(record)}">{t["report"]}</a>
 </p>
 
@@ -334,6 +399,7 @@ def sources():
             # The workflow compares it to see whether a new build is due.
             (docs / "assets" / "stars.txt").write_text(f"{count}\n")
         (docs / "index.md").write_text(gallery(t, records, count))
+        (docs / "overview.md").write_text(overview(t, records))
         config = (SITE / f"zensical.{lang}.toml").read_text()
         for key, value in {"@URL@": URL, "@BASE@": BASE, "@REPO@": REPO}.items():
             config = config.replace(key, value)

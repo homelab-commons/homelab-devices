@@ -87,6 +87,7 @@
         "output3"
       ],
       "basis": "product photo at an angle",
+      "accuracy": "approximate",
       "estimated": [
         "all distances"
       ]
@@ -103,6 +104,7 @@
         "output3"
       ],
       "basis": "product photo at an angle",
+      "accuracy": "approximate",
       "estimated": [
         "all distances"
       ]

@@ -47,6 +47,7 @@
       ],
       "ports": [],
       "basis": "maker's manual and product photo",
+      "accuracy": "exact",
       "estimated": [
         "corner curve"
       ]
@@ -62,6 +63,7 @@
         "fiber"
       ],
       "basis": "maker's manual drawing",
+      "accuracy": "exact",
       "estimated": [
         "colour of the port panel"
       ]

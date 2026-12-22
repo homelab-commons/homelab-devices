@@ -56,6 +56,7 @@
       ],
       "ports": [],
       "basis": "maker's product picture",
+      "accuracy": "partial",
       "estimated": [
         "distances: the picture cuts off the right edge"
       ]
@@ -71,6 +72,7 @@
         "console"
       ],
       "basis": "photo taken at an angle",
+      "accuracy": "approximate",
       "estimated": [
         "all distances"
       ]

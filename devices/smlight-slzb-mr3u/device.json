@@ -61,6 +61,7 @@
         "antenna1"
       ],
       "basis": "maker's render in perspective",
+      "accuracy": "approximate",
       "estimated": [
         "all distances",
         "position of the antenna socket"
@@ -75,6 +76,7 @@
         "lan"
       ],
       "basis": "maker's render in perspective",
+      "accuracy": "approximate",
       "estimated": [
         "all distances"
       ]
@@ -84,6 +86,9 @@
     "USB-C port: no source shows its position on this model",
     "USB-A port: no source shows its position",
     "rear with the second antenna socket"
+  ],
+  "missing_sides": [
+    "rear"
   ],
   "notes": [],
   "sources": [

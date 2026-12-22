@@ -107,6 +107,7 @@
         "usb-a"
       ],
       "basis": "photo",
+      "accuracy": "partial",
       "estimated": [
         "distances: read from a photo with slight perspective"
       ]
@@ -126,6 +127,7 @@
         "lan-right"
       ],
       "basis": "photo",
+      "accuracy": "partial",
       "estimated": [
         "distances: read from a photo with slight perspective"
       ]

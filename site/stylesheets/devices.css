@@ -62,3 +62,17 @@ body:has(.dl-grid) .md-search, body:has(.dl-grid) .md-header [for="__search"], b
 @media (max-width: 44.9em) { .dl-filters { grid-template-columns: 1fr 1fr; } }
 @media print { .dl-filters, .dl-bar { display: none; } }
 .md-typeset table:not([class]) th { border-top: .05rem solid var(--md-typeset-table-color); }
+
+/* Accuracy: a full, half or empty circle, so it does not depend on colour. */
+.dl-mark { display: inline-block; box-sizing: border-box; width: .7rem; height: .7rem; border: .1rem solid currentcolor; border-radius: 50%; vertical-align: -.08rem; }
+.dl-mark--exact { background: currentcolor; }
+.dl-mark--partial { background: linear-gradient(90deg, currentcolor 50%, transparent 50%); }
+.dl-mark--missing { border-style: dashed; }
+.md-typeset ul.dl-legend { list-style: none; margin-left: 0; }
+.md-typeset ul.dl-legend li { margin-left: 0; }
+.dl-scroll { overflow-x: auto; }
+.md-typeset table.dl-overview { width: 100%; border-collapse: collapse; font-size: .7rem; }
+.dl-overview th, .dl-overview td { padding: .45rem .5rem; border-bottom: 1px solid var(--dl-line); text-align: center; white-space: nowrap; }
+.dl-overview th:first-child, .dl-overview th:last-child, .dl-overview td:last-child { text-align: left; }
+.dl-overview td a { display: inline-block; padding: .1rem .25rem; }
+.dl-overview tbody tr:hover { background: var(--dl-stage-soft); }

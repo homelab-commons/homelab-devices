@@ -68,6 +68,7 @@
       ],
       "ports": [],
       "basis": "small product picture",
+      "accuracy": "approximate",
       "estimated": [
         "outline details and distances"
       ]
@@ -79,6 +80,7 @@
       ],
       "ports": [],
       "basis": "product picture at an angle",
+      "accuracy": "partial",
       "estimated": [
         "corner radius, WPS button and lettering"
       ]
@@ -96,6 +98,7 @@
         "power"
       ],
       "basis": "maker's user guide drawing",
+      "accuracy": "exact",
       "estimated": []
     }
   },

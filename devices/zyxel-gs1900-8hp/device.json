@@ -116,6 +116,7 @@
         "lan8"
       ],
       "basis": "maker's product photo",
+      "accuracy": "exact",
       "estimated": []
     },
     "rear": {
@@ -127,6 +128,7 @@
         "power"
       ],
       "basis": "maker's product photo",
+      "accuracy": "exact",
       "estimated": []
     }
   },

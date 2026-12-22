@@ -127,6 +127,7 @@
         "battery"
       ],
       "basis": "maker's mechanical drawing",
+      "accuracy": "exact",
       "estimated": []
     },
     "front": {
@@ -140,6 +141,7 @@
         "hdmi1"
       ],
       "basis": "maker's mechanical drawing",
+      "accuracy": "partial",
       "estimated": [
         "heights of the parts behind the board edge"
       ]
@@ -157,6 +159,7 @@
         "usb2-b"
       ],
       "basis": "maker's mechanical drawing",
+      "accuracy": "partial",
       "estimated": [
         "heights and socket details"
       ]

@@ -42,10 +42,19 @@ One side per file, seen straight on. `sheet` (all views of a device) is built au
 | `poe_budget_w` | PoE power for all ports together, in W |
 | `interfaces`, `power-ports`, `power-outlets`, `console-ports`, `other-ports` | The ports, see below |
 | `netbox` | Slug in the NetBox Device Type Library, or `null` |
-| `views` | Per view: `title`, `roles`, `ports` in drawing order, `basis` (what it is drawn after), `estimated` (list) |
+| `views` | Per view: `title`, `roles`, `ports` in drawing order, `basis` (what it is drawn after), `accuracy` (see below), `estimated` (list) |
 | `missing` | Ports or sides that no source shows. Do not guess them |
+| `missing_sides` | Optional: the sides with ports among them that are not drawn at all, for example `["rear"]` |
 | `notes` | Contradictions and open questions |
 | `sources` | Per source: `what`, `url` (`null` with a `note` if there is none), `used_for`, `seen` (date) |
+
+### Accuracy
+
+| `accuracy` | Use it when |
+|---|---|
+| `exact` | Outline and ports follow measurements, the maker's drawing or a straight-on picture. Colours or a corner curve may be estimated |
+| `partial` | Single measures or distances are uncertain; `estimated` says which |
+| `approximate` | The distances are estimated, for example after a photo taken at an angle; `estimated` says so |
 
 ### Ports
 

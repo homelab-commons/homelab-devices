@@ -23,6 +23,9 @@ GAP = 40
 INK = "#59636e"
 # The first four are NetBox's lists; NetBox has none for USB, HDMI, antennas and so on.
 PORT_LISTS = ("interfaces", "power-ports", "power-outlets", "console-ports", "other-ports")
+SIDES = ("front", "rear", "left", "right", "top", "bottom")
+# How far a view can be trusted, with its mark in the README.
+ACCURACY = {"exact": "●", "partial": "◐", "approximate": "○"}
 
 
 def port_specs(record):
@@ -128,12 +131,22 @@ def status(record):
     return "complete" if any("face" in v["roles"] for v in record["views"].values()) else "basic"
 
 
+def others(record):
+    """Views that are no plain side: variants and mounted views."""
+    return [v for v in record["views"] if v not in SIDES]
+
+
 def table(devices):
-    lines = ["| Device | Views | Status |", "|---|---|---|"]
+    head = ["Device", *SIDES, "other", "all", "Status"]
+    lines = [f"| {' | '.join(head)} |", f"|---|{':-:|' * len(SIDES)}---|---|---|"]
     for record, _ in devices:
-        slug = record["slug"]
-        links = ", ".join(f"[{v}](devices/{slug}/{slug}-{v}.svg)" for v in [*record["views"], "sheet"])
-        lines.append(f"| [{name(record)}](devices/{slug}/device.json) | {links} | {status(record)} |")
+        slug, views = record["slug"], record["views"]
+        link = lambda v, text: f"[{text}](devices/{slug}/{slug}-{v}.svg)"
+        mark = lambda v: ACCURACY[views[v]["accuracy"]]
+        sides = [link(s, mark(s)) if s in views else "missing" if s in record.get("missing_sides", []) else "" for s in SIDES]
+        extra = ", ".join(link(v, f"{mark(v)} {v}") for v in others(record))
+        cells = [f"[{name(record)}](devices/{slug}/device.json)", *sides, extra, link("sheet", "sheet"), status(record)]
+        lines.append(f"| {' | '.join(cells)} |")
     return "\n".join(lines)
 
 

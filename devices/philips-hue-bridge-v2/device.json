@@ -38,6 +38,7 @@
       ],
       "ports": [],
       "basis": "photo",
+      "accuracy": "approximate",
       "estimated": [
         "distances"
       ]
@@ -52,6 +53,7 @@
         "lan"
       ],
       "basis": "photo, simplified",
+      "accuracy": "approximate",
       "estimated": [
         "distances and look of the edge"
       ]

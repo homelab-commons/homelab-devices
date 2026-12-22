@@ -143,6 +143,7 @@
         "wan"
       ],
       "basis": "maker's drawing, followed closely",
+      "accuracy": "exact",
       "estimated": []
     },
     "rear": {
@@ -161,6 +162,7 @@
         "usb"
       ],
       "basis": "maker's drawing, followed closely",
+      "accuracy": "exact",
       "estimated": []
     }
   },
