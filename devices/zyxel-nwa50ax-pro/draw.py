@@ -25,13 +25,13 @@ def bottom(dev):
     out.append(poly([(158, 372), (402, 372), (416, 548), (144, 548)], fill="#f4f5f7", stroke="#c9ced4", stroke_linejoin="round"))
     out.append(rect(474, 212, 42, 34, fill="#fafbfc") + circle(495, 238, 4, fill="#59636e", id=f"{dev}-reset") + text(495, 226, "RESET", 9, "#59636e"))
     dc = (181, 392, 44, 42)
-    out.append(port(dev, "dc", "12 V DC", dc, [rect(*dc, rx=2, fill="#17181a", stroke=line), circle(203, 413, 15, fill="#0b0c0e", stroke="#6b7076"),
+    out.append(port(dev, "dc", dc, [rect(*dc, rx=2, fill="#17181a", stroke=line), circle(203, 413, 15, fill="#0b0c0e", stroke="#6b7076"),
                                                 circle(203, 413, 3.5, fill="#c9ccd1")]))
     up = (242, 386, 68, 56)
-    out.append(port(dev, "uplink", "2.5G PoE+", up, [rect(*up, fill="#d9b25a", stroke="#8a6a1f"), *jack(276, 397, "up", ("#e0a43a", "#5dd46a"))]))
+    out.append(port(dev, "uplink", up, [rect(*up, fill="#d9b25a", stroke="#8a6a1f"), *jack(276, 397, "up", ("#e0a43a", "#5dd46a"))]))
     # The console header sits behind a cover.
     con = (328, 388, 74, 46)
-    out.append(port(dev, "console", "serial console, covered", con, [rect(*con, rx=8, fill="#ffffff", stroke=line)]))
+    out.append(port(dev, "console", con, [rect(*con, rx=8, fill="#ffffff", stroke=line)]))
     for x, label in ((203, "DC 12V"), (276, "UPLINK"), (365, "CONSOLE")):
         out.append(text(x, 466, label, 11.5, "#59636e"))
     return View((-4, -4, w + 8, w + 8), defs, out)

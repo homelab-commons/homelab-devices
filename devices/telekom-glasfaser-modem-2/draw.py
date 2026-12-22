@@ -29,14 +29,14 @@ def rear(dev):
     for label, x in (("Power", 561), ("Reset", 606), ("Link", 664), ("Fiber", 742)):
         out.append(text(X(x), Y(816), label, 10, "#c9ccd1"))
     px, py = X(543), Y(821)
-    out.append(port(dev, "power", "12 V DC", (px, py, 36, 44),
+    out.append(port(dev, "power", (px, py, 36, 44),
                     [rect(px, py, 36, 44, fill="#17181a", stroke=line), circle(px + 18, py + 25, 13, fill="#0b0c0e", stroke="#6b7076"),
                      circle(px + 18, py + 25, 3, fill="#c9ccd1")]))
     out.append(circle(X(606), Y(838), 9, fill="#3a3c40", stroke=line, id=f"{dev}-reset") + circle(X(606), Y(838), 3.5, fill="#0b0c0e"))
     shell = (X(634), Y(821), 61 * k, 47 * k)
-    out.append(port(dev, "link", "2.5G", shell, [rect(*shell, fill="#7396cf", stroke="#4a6594"), *jack(X(664.5), Y(824.5), "down")]))
+    out.append(port(dev, "link", shell, [rect(*shell, fill="#7396cf", stroke="#4a6594"), *jack(X(664.5), Y(824.5), "down")]))
     fx, fy = X(715), Y(824)
-    out.append(port(dev, "fiber", "LC/APC fibre", (fx, fy, 53, 46),
+    out.append(port(dev, "fiber", (fx, fy, 53, 46),
                     [rect(fx, fy, 53, 46, rx=1.5, fill="#3d8b4d", stroke="#2a6236"), rect(fx + 13, fy + 13, 30, 20, fill="#17181a"),
                      circle(fx + 27, fy + 23, 4.5, fill="#e8eaed")]))
     out += [rect(X(500), Y(900), 30, 4, fill=line), rect(X(795), Y(900), 30, 4, fill=line)]

@@ -28,7 +28,17 @@ Status: `complete` has every side with ports and a face; `basic` has every side 
 ## Using the drawings
 
 - **Scale:** 4 units = 1 mm in every file, and `width` and `height` are the real size in mm. Devices keep their relative size in one plan. Where a scale or distance is an estimate, `device.json` says so.
-- **Ports:** each port is a group with the id `<device>-<view>-port-<name>`, for example `zyxel-gs1900-8hp-front-port-lan1`, with `data-port` (the name) and `data-speed` (speed or kind).
+- **Ports:** each port is a group with the id `<device>-<view>-port-<name>`, for example `zyxel-gs1900-8hp-front-port-lan1`, with these attributes, where they apply:
+
+  | Attribute | Example |
+  |---|---|
+  | `data-port` | `lan1` |
+  | `data-label` (printed on the device) | `WAN/LAN 1` |
+  | `data-type` | `2.5gbase-t`, `usb-c` |
+  | `data-speed` | `2.5G` |
+  | `data-voltage` | `12 V DC`, `9-50 V DC` |
+  | `data-poe` | `pse 802.3at` (supplies), `pd 802.3af` (is supplied) |
+- **Technical data:** size, weight, port speeds, supply voltage, power and PoE are in each `device.json`. A value that no source gives is left out.
 - **Colour a port:** set `stroke` on `<port id>-mark`, an invisible frame around the port:
 
   ```css
@@ -36,7 +46,7 @@ Status: `complete` has every side with ports and a face; `basic` has every side 
   ```
 
 - **Several drawings in one SVG:** every id starts with the file name, so different files never clash. For two copies of the same file, embed them as images or change the prefix.
-- **NetBox:** `netbox` in `device.json` is the slug of the matching type in the [NetBox Device Type Library](https://github.com/netbox-community/devicetype-library), if there is one. Port names are not mapped.
+- **NetBox:** `netbox` in `device.json` is the slug of the matching type in the [NetBox Device Type Library](https://github.com/netbox-community/devicetype-library), if there is one. The port lists in `device.json` use NetBox's names and types; [CONTRIBUTING.md](CONTRIBUTING.md) names the additions. The ports' names follow the print on the device and can differ from NetBox's.
 
 New devices and views: see [CONTRIBUTING.md](CONTRIBUTING.md).
 

@@ -7,6 +7,7 @@ Usage: python3 tools/check.py [--deny FILE]
 the host names of your own network. Keep that file outside the repository.
 """
 
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -17,6 +18,13 @@ import build
 
 ROLES = {"ports", "face", "side", "mount", "variant", "icon"}
 SIDES = {"front", "rear", "left", "right", "top", "bottom"}
+# The type lists of the NetBox Device Type Library.
+NETBOX = json.loads((Path(__file__).parent / "netbox-types.json").read_text())
+OTHER_TYPES = {"usb-a", "usb-b", "usb-c", "hdmi", "micro-hdmi", "displayport", "audio-3.5mm",
+               "sma", "rp-sma", "header", "ffc", "other"}
+SPEC_FIELDS = {"name", "label", "type", "connector", "description", "drawn", "speed_mbps", "supply",
+               "voltage_min", "voltage_max", "amperage", "maximum_draw", "power_port",
+               "poe_mode", "poe_type", "poe_draw_w"}
 PRIVATE = {
     "an IPv4 address": r"\b(?:\d{1,3}\.){3}\d{1,3}\b",
     "a MAC address": r"\b(?:[0-9a-f]{2}[:-]){5}[0-9a-f]{2}\b",
@@ -24,7 +32,7 @@ PRIVATE = {
 
 
 def check_record(record):
-    for key in ("maker", "model", "size_mm", "netbox", "views", "missing", "notes", "sources"):
+    for key in ("manufacturer", "model", "size_mm", "netbox", "views", "missing", "notes", "sources"):
         if key not in record:
             yield f"field {key} is missing"
             return
@@ -40,11 +48,48 @@ def check_record(record):
             yield f"{view}: has the role 'ports' but none listed"
         if not info["basis"]:
             yield f"{view}: basis is empty"
+    yield from check_specs(record)
     if not record["sources"]:
         yield "no sources"
     for source in record["sources"]:
         if not source.get("url") and not source.get("note"):
             yield f"source without url or note: {source['what']}"
+
+
+def check_specs(record):
+    """Problems in the port data."""
+    names = [p.get("name") for key in build.PORT_LISTS for p in record.get(key, [])]
+    yield from (f"port {n} is listed {c} times" for n, c in Counter(names).items() if c > 1)
+    drawn = {p for info in record["views"].values() for p in info["ports"]}
+    yield from (f"port {n} is drawn but has no data" for n in sorted(drawn - set(names)))
+    if ("weight" in record) != (record.get("weight_unit") in {"kg", "g", "lb", "oz"}):
+        yield "weight and weight_unit belong together"
+    for key in build.PORT_LISTS:
+        allowed = NETBOX.get(key, OTHER_TYPES)
+        for spec in record.get(key, []):
+            where = f"{key}/{spec.get('name')}"
+            if spec.get("type") not in allowed:
+                yield f"{where}: unknown type {spec.get('type')}"
+            if set(spec) - SPEC_FIELDS:
+                yield f"{where}: unknown fields {sorted(set(spec) - SPEC_FIELDS)}"
+            if (spec.get("name") in drawn) == (spec.get("drawn") is False):
+                yield f"{where}: 'drawn' does not match the views"
+            for field in ("speed_mbps", "voltage_min", "voltage_max", "amperage", "maximum_draw", "poe_draw_w"):
+                if field in spec and not (type(spec[field]) in (int, float) and spec[field] > 0):
+                    yield f"{where}: {field} is not a positive number"
+                    return
+            volts = {"supply", "voltage_min", "voltage_max"} & set(spec)
+            if volts and (len(volts) < 3 or spec["supply"] not in ("ac", "dc") or spec["voltage_min"] > spec["voltage_max"]):
+                yield f"{where}: needs supply (ac or dc) and voltage_min <= voltage_max"
+            if key in ("power-ports", "power-outlets") and not volts:
+                yield f"{where}: has no voltage"
+            for field in ("poe_mode", "poe_type"):
+                if field in spec and spec[field] not in NETBOX[field]:
+                    yield f"{where}: unknown {field} {spec[field]}"
+            if "poe_type" in spec and "poe_mode" not in spec:
+                yield f"{where}: poe_type without poe_mode"
+            if "power_port" in spec and spec["power_port"] not in [p["name"] for p in record.get("power-ports", [])]:
+                yield f"{where}: power_port {spec['power_port']} does not exist"
 
 
 def check_svg(content, prefixes):
@@ -77,8 +122,8 @@ def check_ports(content, prefix, names):
         pid = f"{prefix}-port-{e.get('data-port')}"
         if e.get("id") != pid:
             yield f"port id {e.get('id')} should be {pid}"
-        if not e.get("data-speed"):
-            yield f"{pid} has no data-speed"
+        if not e.get("data-type"):
+            yield f"{pid} has no data-type"
         mark = ids.get(f"{pid}-mark")
         if mark is None or mark.get("stroke") != "none" or mark.get("fill") != "none":
             yield f"{pid} has no invisible mark"

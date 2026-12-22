@@ -1,12 +1,131 @@
 {
-  "maker": "Teltonika",
+  "manufacturer": "Teltonika",
   "model": "RUTX50",
+  "netbox": "teltonika-rutx50",
   "size_mm": {
     "width": 132,
     "depth": 95.1,
     "height": 44.2
   },
-  "netbox": "teltonika-rutx50",
+  "weight": 532,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "lan1",
+      "label": "LAN1",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pd",
+      "voltage_min": 9,
+      "voltage_max": 50,
+      "supply": "dc",
+      "description": "passive PoE input, not IEEE 802.3af/at: such a supply damages the device"
+    },
+    {
+      "name": "lan2",
+      "label": "LAN2",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan3",
+      "label": "LAN3",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan4",
+      "label": "LAN4",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wan",
+      "label": "WAN",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wlan0",
+      "type": "ieee802.11n",
+      "drawn": false,
+      "description": "2.4 GHz"
+    },
+    {
+      "name": "wlan1",
+      "type": "ieee802.11ac",
+      "drawn": false,
+      "description": "5 GHz"
+    },
+    {
+      "name": "mobile",
+      "type": "5g",
+      "drawn": false,
+      "description": "two SIM slots"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "label": "PWR",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 9,
+      "voltage_max": 50,
+      "maximum_draw": 18,
+      "connector": "4-pin",
+      "description": "supplied adapter: 12 V, 1.5 A"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "mobile1",
+      "label": "MOBILE",
+      "type": "sma"
+    },
+    {
+      "name": "mobile2",
+      "label": "MOBILE",
+      "type": "sma"
+    },
+    {
+      "name": "mobile3",
+      "label": "MOBILE",
+      "type": "sma"
+    },
+    {
+      "name": "mobile4",
+      "label": "MOBILE",
+      "type": "sma"
+    },
+    {
+      "name": "gps",
+      "label": "GPS",
+      "type": "sma"
+    },
+    {
+      "name": "wifi1",
+      "label": "WiFi",
+      "type": "rp-sma"
+    },
+    {
+      "name": "wifi2",
+      "label": "WiFi",
+      "type": "rp-sma"
+    },
+    {
+      "name": "usb",
+      "label": "USB",
+      "type": "usb-a",
+      "speed_mbps": 480,
+      "description": "USB 2.0"
+    }
+  ],
   "views": {
     "front": {
       "title": "front",
@@ -63,6 +182,18 @@
       "what": "Back drawing",
       "url": "https://wiki.teltonika-networks.com/images/f/f8/RUTX50_Back_view_Schematics.png",
       "used_for": "rear",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Teltonika, RUTX50 powering options",
+      "url": "https://wiki.teltonika-networks.com/view/RUTX50_Powering_Options",
+      "used_for": "supply voltage, passive PoE on LAN1",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "NetBox Device Type Library (CC0)",
+      "url": "https://github.com/netbox-community/devicetype-library/blob/master/device-types/Teltonika/RUTX50.yaml",
+      "used_for": "weight, part number, types of the ports",
       "seen": "2026-12-22"
     }
   ]

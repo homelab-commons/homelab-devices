@@ -1,12 +1,64 @@
 {
-  "maker": "Zyxel",
+  "manufacturer": "Zyxel",
   "model": "Multy M1 (WSM20)",
+  "part_number": "WSM20",
+  "netbox": null,
   "size_mm": {
     "width": 133,
     "depth": 66,
     "height": 192
   },
-  "netbox": null,
+  "weight": 254,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "lan1",
+      "label": "LAN1",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan2",
+      "label": "LAN2",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan3",
+      "label": "LAN3",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wan",
+      "label": "WAN/LAN4",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11ax",
+      "drawn": false,
+      "description": "dual-band, AX1800"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "label": "POWER",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 1.5,
+      "maximum_draw": 15,
+      "connector": "barrel"
+    }
+  ],
   "views": {
     "front": {
       "title": "front with LED strip",

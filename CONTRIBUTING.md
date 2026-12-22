@@ -35,13 +35,35 @@ One side per file, seen straight on. `sheet` (all views of a device) is built au
 
 | Field | Content |
 |---|---|
-| `maker`, `model` | As the maker writes them |
+| `manufacturer`, `model`, `part_number` | As the maker writes them |
 | `size_mm` | `width`, `depth`, `height`; `null` where unknown |
+| `weight`, `weight_unit` | Without the power adapter; unit `g`, `kg`, `lb` or `oz` |
+| `poe_budget_w` | PoE power for all ports together, in W |
+| `interfaces`, `power-ports`, `power-outlets`, `console-ports`, `other-ports` | The ports, see below |
 | `netbox` | Slug in the NetBox Device Type Library, or `null` |
 | `views` | Per view: `title`, `roles`, `ports` in drawing order, `basis` (what it is drawn after), `estimated` (list) |
 | `missing` | Ports or sides that no source shows. Do not guess them |
 | `notes` | Contradictions and open questions |
 | `sources` | Per source: `what`, `url` (`null` with a `note` if there is none), `used_for`, `seen` (date) |
+
+### Ports
+
+The first four lists and their `name`, `label`, `type`, `description`, `poe_mode`, `poe_type`, `maximum_draw` and `power_port` are those of the [NetBox Device Type Library](https://github.com/netbox-community/devicetype-library); its types are in `tools/netbox-types.json`. NetBox has no list for USB, HDMI, audio, antennas and board headers and no field for speed or voltage, so these are additions:
+
+| Field | Content |
+|---|---|
+| `other-ports` | Everything without a NetBox list. Types: `usb-a`, `usb-b`, `usb-c`, `hdmi`, `micro-hdmi`, `displayport`, `audio-3.5mm`, `sma`, `rp-sma`, `header`, `ffc`, `other` |
+| `speed_mbps` | Highest speed in Mbit/s |
+| `supply`, `voltage_min`, `voltage_max` | `ac` or `dc` and the range in V; the same value twice for a fixed voltage. Required for power ports and outlets |
+| `amperage` | In A: what the supplied adapter delivers or the socket allows |
+| `poe_draw_w` | Highest PoE draw in W |
+| `connector` | The plug, where the type does not say it: `rj45`, `sfp+`, `lc-apc`, `barrel`, `4-pin` |
+| `drawn` | `false` for what no view shows, such as Wi-Fi, a fixed cord or a port under `missing` |
+
+- `name` is the port's name in the drawing. Each port is in exactly one list; a USB-C socket that powers the device is a power port.
+- `maximum_draw` is the device's highest draw in W, not the adapter's rating. Put the rating into `description`.
+- The attributes in the SVGs come from these lists. Never write a speed or voltage into `draw.py`.
+- Leave out what no source gives. If sources disagree, use the better one and say so in `notes`.
 
 ## Sources
 

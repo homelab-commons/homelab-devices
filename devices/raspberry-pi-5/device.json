@@ -1,12 +1,114 @@
 {
-  "maker": "Raspberry Pi",
+  "manufacturer": "Raspberry Pi",
   "model": "5",
+  "netbox": "raspberry-pi-rpi5",
   "size_mm": {
     "width": 85,
     "depth": 56,
     "height": null
   },
-  "netbox": "raspberry-pi-rpi5",
+  "interfaces": [
+    {
+      "name": "lan",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pd",
+      "description": "PoE+ only with a separate HAT"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11ac",
+      "drawn": false,
+      "description": "dual-band"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 5
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "hdmi0",
+      "type": "micro-hdmi",
+      "description": "4K at 60 Hz"
+    },
+    {
+      "name": "hdmi1",
+      "type": "micro-hdmi",
+      "description": "4K at 60 Hz"
+    },
+    {
+      "name": "usb3-a",
+      "type": "usb-a",
+      "speed_mbps": 5000,
+      "description": "USB 3.0"
+    },
+    {
+      "name": "usb3-b",
+      "type": "usb-a",
+      "speed_mbps": 5000,
+      "description": "USB 3.0"
+    },
+    {
+      "name": "usb2-a",
+      "type": "usb-a",
+      "speed_mbps": 480,
+      "description": "USB 2.0"
+    },
+    {
+      "name": "usb2-b",
+      "type": "usb-a",
+      "speed_mbps": 480,
+      "description": "USB 2.0"
+    },
+    {
+      "name": "gpio",
+      "type": "header",
+      "description": "40-pin GPIO"
+    },
+    {
+      "name": "pcie",
+      "type": "ffc",
+      "description": "PCIe 2.0 x1"
+    },
+    {
+      "name": "cam-disp-left",
+      "type": "ffc",
+      "description": "4-lane MIPI, camera or display"
+    },
+    {
+      "name": "cam-disp-right",
+      "type": "ffc",
+      "description": "4-lane MIPI, camera or display"
+    },
+    {
+      "name": "fan",
+      "type": "header",
+      "description": "4-pin fan"
+    },
+    {
+      "name": "poe",
+      "type": "header",
+      "description": "4-pin, to a PoE HAT"
+    },
+    {
+      "name": "uart",
+      "type": "header",
+      "description": "3-pin debug UART"
+    },
+    {
+      "name": "battery",
+      "type": "header",
+      "description": "RTC battery"
+    }
+  ],
   "views": {
     "top": {
       "title": "top",
@@ -69,6 +171,12 @@
       "what": "Raspberry Pi mechanical drawing",
       "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-mechanical-drawing.pdf",
       "used_for": "all views",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "Raspberry Pi 5 product brief",
+      "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf",
+      "used_for": "port types, speeds and power",
       "seen": "2026-12-22"
     }
   ]

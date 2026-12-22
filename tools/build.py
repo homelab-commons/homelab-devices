@@ -16,10 +16,43 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
+import shapes  # noqa: E402
 from shapes import MM, el, n, rect, text  # noqa: E402
 
 GAP = 40
 INK = "#59636e"
+# The first four are NetBox's lists; NetBox has none for USB, HDMI, antennas and so on.
+PORT_LISTS = ("interfaces", "power-ports", "power-outlets", "console-ports", "other-ports")
+
+
+def port_specs(record):
+    """Every port of a device by name, in the order of the lists."""
+    return {p["name"]: p for key in PORT_LISTS for p in record.get(key, [])}
+
+
+def speed(mbps):
+    return f"{mbps / 1000:g}G" if mbps >= 1000 else f"{mbps:g}M"
+
+
+def voltage(spec):
+    low, high = spec["voltage_min"], spec["voltage_max"]
+    return f"{low:g}{f'-{high:g}' if high != low else ''} V {spec['supply'].upper()}"
+
+
+def port_data(spec):
+    """The data-* attributes of a port."""
+    data = {}
+    if "label" in spec:
+        data["label"] = spec["label"]
+    data["type"] = spec.get("type")
+    if "speed_mbps" in spec:
+        data["speed"] = speed(spec["speed_mbps"])
+    if {"supply", "voltage_min", "voltage_max"} <= set(spec):
+        data["voltage"] = voltage(spec)
+    if "poe_mode" in spec:
+        kind = spec["poe_type"].split("-")[-1].removeprefix("ieee") if "poe_type" in spec else "other"
+        data["poe"] = f"{spec['poe_mode']} {kind}"
+    return data
 
 
 def load():
@@ -30,11 +63,13 @@ def load():
         draw = runpy.run_path(str(file.parent / "draw.py"))["VIEWS"]
         if set(draw) != set(record["views"]):
             sys.exit(f"{slug}: device.json has {sorted(record['views'])}, draw.py has {sorted(draw)}")
+        shapes.PORTS.clear()
+        shapes.PORTS.update({name: port_data(spec) for name, spec in port_specs(record).items()})
         yield record, {view: draw[view](f"{slug}-{view}") for view in record["views"]}
 
 
 def name(record):
-    return f"{record['maker']} {record['model']}"
+    return f"{record['manufacturer']} {record['model']}"
 
 
 def document(title, box, content):

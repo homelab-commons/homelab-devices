@@ -1,12 +1,77 @@
 {
-  "maker": "Shelly",
+  "manufacturer": "Shelly",
   "model": "Power Strip 4 Gen4",
+  "part_number": "S4PL-00416EU",
+  "netbox": "shelly-power-strip-4-gen4",
   "size_mm": {
     "width": 237,
     "depth": 56,
     "height": 43
   },
-  "netbox": "shelly-power-strip-4-gen4",
+  "weight": 560,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "type": "ieee802.11n",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "input",
+      "type": "ita-ef",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240,
+      "amperage": 16,
+      "maximum_draw": 3680,
+      "drawn": false,
+      "description": "fixed 1.5 m cord"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "output0",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240,
+      "amperage": 12,
+      "power_port": "input",
+      "description": "16 A for all outputs together"
+    },
+    {
+      "name": "output1",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240,
+      "amperage": 12,
+      "power_port": "input",
+      "description": "16 A for all outputs together"
+    },
+    {
+      "name": "output2",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240,
+      "amperage": 12,
+      "power_port": "input",
+      "description": "16 A for all outputs together"
+    },
+    {
+      "name": "output3",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240,
+      "amperage": 12,
+      "power_port": "input",
+      "description": "16 A for all outputs together"
+    }
+  ],
   "views": {
     "top": {
       "title": "top, white",
@@ -57,6 +122,12 @@
       "used_for": "layout",
       "seen": "2026-12-22",
       "note": "page could not be opened by script"
+    },
+    {
+      "what": "NetBox Device Type Library (CC0)",
+      "url": "https://github.com/netbox-community/devicetype-library/blob/master/device-types/Shelly/Power-Strip-4-Gen4.yaml",
+      "used_for": "weight, part number, types of the ports",
+      "seen": "2026-12-22"
     }
   ]
 }

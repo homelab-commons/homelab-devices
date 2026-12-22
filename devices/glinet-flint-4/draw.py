@@ -1,16 +1,15 @@
 """GL.iNet Flint 4 (GL-BE14000).
 
-The rear follows GL.iNet's cabling drawing; an assumed 14 mm jack pitch gives
-the scale. The wall view has the rear's port order mirrored; its depth (170 mm)
-is an estimate, and the port names on the lid's edge are not printed on the
-device. The left side is estimated from a perspective drawing.
+The rear follows GL.iNet's cabling drawing, scaled to the case width of 266 mm.
+The wall view has the rear's port order mirrored; the port names on the lid's
+edge are not printed on the device. The left side is estimated from a perspective drawing.
 """
 
 from shapes import *
 
 
 def rear(dev, antennas=False):
-    k = 14 * MM / 49.2
+    k = 266 * MM / 839
 
     def X(px):
         return (px - 878) * k
@@ -63,25 +62,25 @@ def rear(dev, antennas=False):
     out.append(el("g", circle(X(964), Y(786), 26, fill="#25272a", stroke=dark)
                   + circle(X(964), Y(786), 16, fill="#55585d", stroke="#17181a")
                   + text(X(962), ty, "OFF/ON"), id=f"{dev}-power-button"))
-    out.append(port(dev, "dc", "12 V DC", (X(1027) - 21, Y(785) - 21, 42, 42),
+    out.append(port(dev, "dc", (X(1027) - 21, Y(785) - 21, 42, 42),
                     [circle(X(1027), Y(785), 20, fill="#25272a", stroke=dark),
                      circle(X(1027), Y(785), 12, fill="#0b0c0e"),
                      circle(X(1027), Y(785), 3.6, fill="#c9ccd1"), text(X(1027), ty, "DC")]))
     sx, sy, sw, sh = X(1067), Y(774), 49 * k, 32 * k
-    out.append(port(dev, "sfp", "10G SFP+", (sx, sy, sw, sh),
+    out.append(port(dev, "sfp", (sx, sy, sw, sh),
                     [rect(sx, sy, sw, sh, rx=1.5, fill="#aeb3b9", stroke=dark),
                      rect(sx + 3.5, sy + 3.5, sw - 7, sh - 7, fill="#0b0c0e"),
                      rect(sx + 12, sy + sh - 13, sw - 24, 3.5, fill=GOLD),
                      rect(sx + sw / 2 - 7, sy + sh - 3, 14, 5, fill="#0b0c0e"),
                      text(X(1091), ty, "SFP+")]))
-    jacks = [("wan", 1161, "10G", "WAN/LAN 1"), ("lan2", 1221, "2.5G", "WAN/LAN 2")]
-    jacks += [(f"lan{i}", x, "2.5G", f"LAN {i}") for i, x in ((3, 1270.2), (4, 1319.4), (5, 1368.6))]
-    jacks += [(f"lan{i}", x, "1G", f"LAN {i}") for i, x in ((6, 1429), (7, 1478.2), (8, 1527.4), (9, 1576.6))]
+    jacks = [("wan", 1161, "WAN/LAN 1"), ("lan2", 1221, "WAN/LAN 2")]
+    jacks += [(f"lan{i}", x, f"LAN {i}") for i, x in ((3, 1270.2), (4, 1319.4), (5, 1368.6))]
+    jacks += [(f"lan{i}", x, f"LAN {i}") for i, x in ((6, 1429), (7, 1478.2), (8, 1527.4), (9, 1576.6))]
     for a, b in ((1135, 1187), (1195, 1395), (1403, 1603)):
         out.append(rect(X(a), Y(763), (b - a) * k, 43 * k, fill=f"url(#{dev}-shell)", stroke=dark))
-    for name, x, speed, label in jacks:
-        out.append(port(dev, name, speed, (X(x) - 27, Y(763) + 1, 54, 43 * k - 2),
-                        jack(X(x), Y(763) + 5.5, "up") + [text(X(x), ty, label, size=8)], label=label))
+    for name, x, label in jacks:
+        out.append(port(dev, name, (X(x) - 27, Y(763) + 1, 54, 43 * k - 2),
+                        jack(X(x), Y(763) + 5.5, "up") + [text(X(x), ty, label, size=8)]))
     # Speed bar, colours as printed on the device.
     bar = []
     for a, b, colour, label, ink in ((1135, 1187, "#1fb0ec", "10GE", "#10222c"), (1187, 1245, "#1fb0ec", "2.5GE", "#10222c"),
@@ -100,8 +99,8 @@ def rear(dev, antennas=False):
 
 
 def wall(dev):
-    k = 14 * MM / 49.2
-    w, h, dark = 839 * k, 680, "#1d1f22"
+    k = 266 * MM / 839
+    w, h, dark = 839 * k, 640, "#1d1f22"
     mid = w / 2
 
     def X(px):
@@ -115,20 +114,20 @@ def wall(dev):
     out.append(path(f"M0 {n(h * 0.52)} L{n(mid - 185)} {n(h * 0.62)} L{n(mid - 120)} {n(h - 2)} "
                     f"M{n(w)} {n(h * 0.52)} L{n(mid + 185)} {n(h * 0.62)} L{n(mid + 120)} {n(h - 2)}",
                     fill="none", stroke="#2c2f33", stroke_width=2))
-    out.append(poly([(mid - 250, 50), (mid + 250, 50), (mid + 150, 500), (mid - 150, 500)], fill="#474b50"))
+    out.append(poly([(mid - 250, 50), (mid + 250, 50), (mid + 150, 465), (mid - 150, 465)], fill="#474b50"))
     slots = ""
     for i in range(-15, 16):
-        slots += f"M{n(mid + i * 15.5)} 62 L{n(mid + i * 9.4)} 488 "
+        slots += f"M{n(mid + i * 15.5)} 62 L{n(mid + i * 9.4)} 453 "
     out.append(path(slots, fill="none", stroke="#1f2124", stroke_width=5, id=f"{dev}-grille"))
     out.append(poly([(mid - 95, 50), (mid + 95, 50), (mid + 90, 165), (mid, 205), (mid - 90, 165)], fill="#2a2d31")
                + text(mid, 125, "GL.iNet", 30, "#fff", font_weight="bold"))
-    out.append(rect(mid - 125, 520, 250, 135, rx=6, fill="#0b0c0e", stroke="#5a5e64", id=f"{dev}-touchscreen"))
-    ports = [("dc", 1027, "12 V DC", "DC"), ("sfp", 1091, "10G SFP+", "SFP+"), ("wan", 1161, "10G", "WAN 1"),
-             ("lan2", 1221, "2.5G", "WAN 2")]
-    ports += [(f"lan{i}", x, "2.5G", f"LAN {i}") for i, x in ((3, 1270.2), (4, 1319.4), (5, 1368.6))]
-    ports += [(f"lan{i}", x, "1G", f"LAN {i}") for i, x in ((6, 1429), (7, 1478.2), (8, 1527.4), (9, 1576.6))]
-    for name, x, speed, label in ports:
-        out.append(port(dev, name, speed, (X(x) - 26, 4, 52, 24),
+    out.append(rect(mid - 125, 482, 250, 135, rx=6, fill="#0b0c0e", stroke="#5a5e64", id=f"{dev}-touchscreen"))
+    ports = [("dc", 1027, "DC"), ("sfp", 1091, "SFP+"), ("wan", 1161, "WAN 1"),
+             ("lan2", 1221, "WAN 2")]
+    ports += [(f"lan{i}", x, f"LAN {i}") for i, x in ((3, 1270.2), (4, 1319.4), (5, 1368.6))]
+    ports += [(f"lan{i}", x, f"LAN {i}") for i, x in ((6, 1429), (7, 1478.2), (8, 1527.4), (9, 1576.6))]
+    for name, x, label in ports:
+        out.append(port(dev, name, (X(x) - 26, 4, 52, 24),
                         [rect(X(x) - 26, 4, 52, 24, rx=2.5, fill="#17181a"), text(X(x), 21, label, 13, font_weight="bold")]))
     ants = []
     for c in (1005, 1200, 1396, 1590):
@@ -144,13 +143,13 @@ def left(dev):
     """The USB side; the rear with the ports is at the viewer's left."""
     dark = "#1d1f22"
     defs = [gradient(f"{dev}-body", "#4b4e53", "#33363a")]
-    out = [poly([(0, 0), (14, -6), (672, 22), (680, 34), (668, 150), (610, 158), (580, 136), (120, 136), (84, 168), (0, 168)],
+    out = [poly([(0, 0), (14, -7), (632, 25), (640, 38), (628, 168), (574, 177), (546, 152), (113, 152), (79, 188), (0, 188)],
                 id=f"{dev}-case", fill=f"url(#{dev}-body)", stroke=dark, stroke_width=1.5, stroke_linejoin="round")]
-    slots = "".join(f"M{x} 30 V104 " for x in range(64, 190, 14))
+    slots = "".join(f"M{x} 34 V116 " for x in range(60, 180, 14))
     out.append(path(slots, stroke="#141517", stroke_width=6, fill="none", id=f"{dev}-vents"))
-    out.append(text(300, 52, "USB-C") + usb_c(dev, "usb-c", "5G USB-C", 300, 76))
-    out.append(text(450, 52, "USB-A") + usb_a(dev, "usb-a", "5G USB-A", 424, 64))
-    return View((-4, -10, 688, 182), defs, out)
+    out.append(text(284, 58, "USB-C") + usb_c(dev, "usb-c", 284, 82))
+    out.append(text(424, 58, "USB-A") + usb_a(dev, "usb-a", 398, 70))
+    return View((-4, -11, 648, 203), defs, out)
 
 
 VIEWS = {"rear": rear, "rear-antennas": lambda dev: rear(dev, antennas=True), "left": left, "wall": wall}

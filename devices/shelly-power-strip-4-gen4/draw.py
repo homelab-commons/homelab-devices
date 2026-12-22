@@ -20,7 +20,7 @@ def top(dev, black=False):
     for i in range(4):
         cx, cy = 230 + i * 196, h / 2 - 10
         clip = rect(cx - 9, cy - 80, 18, 24, rx=2, fill="#8d9298", stroke="#5a5e64") + rect(cx - 9, cy + 56, 18, 24, rx=2, fill="#8d9298", stroke="#5a5e64")
-        out.append(port(dev, f"output{i}", "230 V AC, 12 A", (cx - 92, cy - 92, 184, 184),
+        out.append(port(dev, f"output{i}", (cx - 92, cy - 92, 184, 184),
                         [circle(cx, cy, 92, fill="#f4f8fb" if not black else "#3a3d41", stroke=edge, stroke_width=1.5),
                          circle(cx, cy, 80, fill=well, stroke=edge), circle(cx, cy, 68, fill=floor), clip,
                          circle(cx - 38, cy, 10, fill="#17181a", stroke=ink), circle(cx + 38, cy, 10, fill="#17181a", stroke=ink),

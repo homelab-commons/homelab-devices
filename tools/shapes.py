@@ -50,16 +50,19 @@ def gradient(id_, top, bottom):
     return el("linearGradient", stops, id=id_, x1="0", y1="0", x2="0", y2="1")
 
 
-def port(dev, name, speed, box, body, **data):
+# Port data of the device being drawn, by port name; build.py fills it from device.json.
+PORTS = {}
+
+
+def port(dev, name, box, body):
+    """A port with its invisible frame. Its data comes from device.json."""
     x, y, w, h = box
     pid = f"{dev}-port-{name}"
-    extra = {f"data_{k}": v for k, v in data.items()}
+    data = PORTS.get(name, {})  # tools/check.py reports a port without data
     mark = rect(x, y, w, h, rx=2.5, id=f"{pid}-mark", fill="none", stroke="none", stroke_width=3)
-    label = f"{name} ({speed})"
-    return el(
-        "g", el("title", label) + "".join(body) + mark,
-        id=pid, class_="port", data_port=name, data_speed=speed, **extra,
-    )
+    title = ", ".join([name, *(v for k, v in data.items() if k != "label")])
+    return el("g", el("title", title) + "".join(body) + mark,
+              id=pid, class_="port", data_port=name, **{f"data_{k}": v for k, v in data.items()})
 
 
 def jack(cx, top, tab, leds=None):
@@ -92,37 +95,37 @@ def led(x, y, colour="#5dd46a", id_=None, r=2.4):
     return circle(x, y, r, fill=colour, stroke="#0b0c0e", stroke_width=0.6, **kw)
 
 
-def usb_a(dev, name, speed, x, y, w=52, h=24, tongue="#2f6fd6"):
+def usb_a(dev, name, x, y, w=52, h=24, tongue="#2f6fd6"):
     """A USB-A socket."""
     inner = rect(x + 4, y + 3, w - 8, h - 12, fill=tongue)
-    return port(dev, name, speed, (x, y, w, h),
+    return port(dev, name, (x, y, w, h),
                 [rect(x, y, w, h, rx=1.5, fill="#0b0c0e", stroke="#b4b8bd", stroke_width=2.5), inner])
 
 
-def barrel(dev, name, speed, cx, cy, r=12):
-    return port(dev, name, speed, (cx - r - 2, cy - r - 2, 2 * r + 4, 2 * r + 4),
+def barrel(dev, name, cx, cy, r=12):
+    return port(dev, name, (cx - r - 2, cy - r - 2, 2 * r + 4, 2 * r + 4),
                 [circle(cx, cy, r, fill="#8d9298", stroke="#17181a"), circle(cx, cy, r * 0.7, fill="#0b0c0e"),
                  circle(cx, cy, r * 0.22, fill=GOLD)])
 
 
-def usb_c(dev, name, speed, cx, cy, w=36, h=13, upright=False):
+def usb_c(dev, name, cx, cy, w=36, h=13, upright=False):
     """A USB-C socket, centred on cx, cy."""
     if upright:
         w, h = h, w
     x, y = cx - w / 2, cy - h / 2
     tongue = rect(cx - 1.3, y + 8, 2.6, h - 16, fill="#8d9298") if upright else rect(x + 8, cy - 1.3, w - 16, 2.6, fill="#8d9298")
-    return port(dev, name, speed, (x - 1, y - 1, w + 2, h + 2),
+    return port(dev, name, (x - 1, y - 1, w + 2, h + 2),
                 [rect(x, y, w, h, rx=min(w, h) / 2, fill="#0b0c0e", stroke="#8d9298", stroke_width=1.5), tongue])
 
 
 def audio(dev, name, cx, cy, r=8):
-    return port(dev, name, "3.5 mm audio", (cx - r - 2, cy - r - 2, 2 * r + 4, 2 * r + 4),
+    return port(dev, name, (cx - r - 2, cy - r - 2, 2 * r + 4, 2 * r + 4),
                 [circle(cx, cy, r, fill="#17181a", stroke="#6b7076"), circle(cx, cy, r * 0.6, fill="#0b0c0e")])
 
 
-def sma(dev, name, cx, cy, kind="SMA"):
+def sma(dev, name, cx, cy):
     """An antenna socket seen head-on."""
-    return port(dev, name, kind, (cx - 16, cy - 16, 32, 32),
+    return port(dev, name, (cx - 16, cy - 16, 32, 32),
                 [circle(cx, cy, 14, fill=GOLD, stroke="#7d6427"), circle(cx, cy, 9, fill="#b8923d", stroke="#7d6427"),
                  circle(cx, cy, 5.5, fill="#f0ead9"), circle(cx, cy, 1.6, fill="#6b5420")])
 

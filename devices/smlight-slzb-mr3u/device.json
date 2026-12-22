@@ -1,12 +1,54 @@
 {
-  "maker": "SMLIGHT",
+  "manufacturer": "SMLIGHT",
   "model": "SLZB-MR3U",
+  "netbox": null,
   "size_mm": {
     "width": 160,
     "depth": 24,
     "height": 28
   },
-  "netbox": null,
+  "weight": 86,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "lan",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45",
+      "poe_mode": "pd",
+      "poe_type": "type1-ieee802.3af"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "drawn": false,
+      "description": "also carries USB data"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "antenna1",
+      "type": "rp-sma",
+      "description": "connector type estimated"
+    },
+    {
+      "name": "antenna2",
+      "type": "rp-sma",
+      "drawn": false,
+      "description": "connector type estimated"
+    },
+    {
+      "name": "usb-a",
+      "type": "usb-a",
+      "drawn": false,
+      "description": "USB passthrough"
+    }
+  ],
   "views": {
     "front": {
       "title": "long side",

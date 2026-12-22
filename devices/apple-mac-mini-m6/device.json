@@ -1,12 +1,81 @@
 {
-  "maker": "Apple",
+  "manufacturer": "Apple",
   "model": "Mac mini (M6)",
+  "netbox": null,
   "size_mm": {
     "width": 127,
     "depth": 127,
     "height": 50
   },
-  "netbox": null,
+  "weight": 670,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "lan",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45",
+      "description": "also sold with 10GBASE-T"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11be",
+      "drawn": false,
+      "description": "Wi-Fi 7"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "iec-60320-c8",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "maximum_draw": 155
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "hdmi",
+      "label": "HDMI",
+      "type": "hdmi"
+    },
+    {
+      "name": "tb1",
+      "type": "usb-c",
+      "speed_mbps": 40000,
+      "description": "Thunderbolt 4, USB4, DisplayPort"
+    },
+    {
+      "name": "tb2",
+      "type": "usb-c",
+      "speed_mbps": 40000,
+      "description": "Thunderbolt 4, USB4, DisplayPort"
+    },
+    {
+      "name": "tb3",
+      "type": "usb-c",
+      "speed_mbps": 40000,
+      "description": "Thunderbolt 4, USB4, DisplayPort"
+    },
+    {
+      "name": "usb-c-left",
+      "type": "usb-c",
+      "speed_mbps": 10000,
+      "description": "USB 3"
+    },
+    {
+      "name": "usb-c-right",
+      "type": "usb-c",
+      "speed_mbps": 10000,
+      "description": "USB 3"
+    },
+    {
+      "name": "audio",
+      "type": "audio-3.5mm",
+      "description": "headphones"
+    }
+  ],
   "views": {
     "front": {
       "title": "front",

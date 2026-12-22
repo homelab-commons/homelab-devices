@@ -1,12 +1,43 @@
 {
-  "maker": "Telekom",
+  "manufacturer": "Telekom",
   "model": "Glasfaser-Modem 2",
+  "netbox": null,
   "size_mm": {
     "width": 115,
     "depth": 115,
     "height": 30
   },
-  "netbox": null,
+  "weight": 118,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "link",
+      "label": "Link",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "fiber",
+      "label": "Fiber",
+      "type": "gpon",
+      "connector": "lc-apc",
+      "description": "single mode"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "label": "Power",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 0.5,
+      "connector": "barrel",
+      "description": "3.4 W in networked standby"
+    }
+  ],
   "views": {
     "top": {
       "title": "lid",

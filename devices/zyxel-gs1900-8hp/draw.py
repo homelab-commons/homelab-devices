@@ -39,8 +39,8 @@ def front(dev):
         out.append(rect(X(a), 22, 221 * k, 52, fill="#c9ccd0", stroke="#17181a"))
     for i in range(8):
         cx = X((395 if i < 4 else 637) + (i % 4) * 52.3)
-        out.append(port(dev, f"lan{i + 1}", "1G PoE+", (cx - 27, 24, 54, 48),
-                        [text(cx, 17, i + 1, 11), *jack(cx, 31, "down")], label=i + 1))
+        out.append(port(dev, f"lan{i + 1}", (cx - 27, 24, 54, 48),
+                        [text(cx, 17, i + 1, 11), *jack(cx, 31, "down")]))
     out.append(el("g", text(X(887), 47, "RESET", 8.5) + circle(X(887), 60, 8, fill="#1d1f22", stroke="#6b7076"),
                   id=f"{dev}-reset"))
     return View((-4, -4, 1008, 116), defs, out)
@@ -51,7 +51,7 @@ def rear(dev):
     out.append(el("g", "".join(screw(x, 87) for x in (39, 499, 961)), id=f"{dev}-screws"))
     cx, cy = 771, 48
     pins = "".join(circle(cx + a, cy + b, 4, fill="#0b0c0e", stroke="#8d9298", stroke_width=0.8) for a in (-6, 6) for b in (-6, 6))
-    out.append(port(dev, "power", "54 V DC", (cx - 27, cy - 27, 54, 54),
+    out.append(port(dev, "power", (cx - 27, cy - 27, 54, 54),
                     [circle(cx, cy, 25, fill="#b4b8bd", stroke="#17181a"), circle(cx, cy, 20, fill="#1d1f22"), pins,
                      text(cx, 85, "POWER", 9), text(cx, 95, "54VDC", 9)]))
     return View((-4, -4, 1008, 116), defs, out)

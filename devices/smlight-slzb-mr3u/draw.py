@@ -16,7 +16,7 @@ def front(dev):
     slots = "".join(f"M{x} 8 V64 " for x in range(150, 246, 13)) + "".join(f"M{x} 22 V64 " for x in range(270, 560, 13))
     slots += "".join(f"M{x + i * 14} 82 V100 " for x, c in ((160, 4), (264, 3), (372, 4), (500, 2)) for i in range(c))
     out.append(path(slots, stroke="#0b0c0e", stroke_width=5, fill="none", stroke_linecap="round", id=f"{dev}-vents"))
-    out.append(sma(dev, "antenna1", 606, 58, "RP-SMA"))
+    out.append(sma(dev, "antenna1", 606, 58))
     return View((-4, -4, 648, 120), defs, out)
 
 
@@ -28,7 +28,7 @@ def left(dev):
            poly([(6, 0), (90, 0), (96, 8), (96, 112), (0, 112), (0, 8)], fill=f"url(#{dev}-end)", stroke="#0b0c0e",
                 stroke_width=1.5, stroke_linejoin="round", id=f"{dev}-case")]
     shell = (16, 14, 64, 60)
-    out.append(port(dev, "lan", "100M PoE", shell,
+    out.append(port(dev, "lan", shell,
                     [rect(*shell, fill="#c3c7cc", stroke="#0b0c0e"), *jack(48, 26, "up", ("#e0b43a", "#5dd46a"))]))
     return View((-28, -4, 152, 120), defs, out)
 

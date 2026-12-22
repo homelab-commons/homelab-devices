@@ -1,12 +1,52 @@
 {
-  "maker": "Zyxel",
+  "manufacturer": "Zyxel",
   "model": "NWA50AX Pro",
+  "netbox": null,
   "size_mm": {
     "width": 140,
     "depth": 140,
-    "height": null
+    "height": 37.5
   },
-  "netbox": null,
+  "weight": 352,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "uplink",
+      "label": "UPLINK",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45",
+      "poe_mode": "pd",
+      "poe_type": "type2-ieee802.3at",
+      "poe_draw_w": 20.5
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11ax",
+      "drawn": false,
+      "description": "dual-band"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "dc",
+      "label": "DC 12V",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 2,
+      "connector": "barrel"
+    }
+  ],
+  "console-ports": [
+    {
+      "name": "console",
+      "label": "CONSOLE",
+      "type": "other",
+      "description": "4-pin serial header behind a cover"
+    }
+  ],
   "views": {
     "top": {
       "title": "top",
@@ -45,16 +85,16 @@
       "seen": "2026-12-22"
     },
     {
-      "what": "Zyxel data sheet",
-      "url": null,
-      "used_for": "size",
-      "note": "link not found again"
-    },
-    {
       "what": "Studerus, photo of the underside",
       "url": null,
       "used_for": "bottom",
       "note": "link not found again"
+    },
+    {
+      "what": "Zyxel specifications",
+      "url": "https://www.zyxel.com/cz/cs/products/wireless/nwa50ax-pro/specifications",
+      "used_for": "size, weight, power, uplink speed",
+      "seen": "2026-12-22"
     }
   ]
 }

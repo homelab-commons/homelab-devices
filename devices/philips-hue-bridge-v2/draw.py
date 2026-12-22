@@ -24,9 +24,9 @@ def rear(dev):
     w = SIZE
     defs = [gradient(f"{dev}-edge", "#f4f5f7", "#d5d8dc")]
     out = [rect(0, 0, w, 100, rx=14, fill=f"url(#{dev}-edge)", stroke=LINE, stroke_width=1.5, id=f"{dev}-case"),
-           barrel(dev, "power", "5 V DC", 135, 50, 14)]
+           barrel(dev, "power", 135, 50, 14)]
     shell = (208, 22, 58, 52)
-    out.append(port(dev, "lan", "100M", shell, [rect(*shell, fill="#c3c7cc", stroke="#6b7076"), *jack(237, 29, "up")]))
+    out.append(port(dev, "lan", shell, [rect(*shell, fill="#c3c7cc", stroke="#6b7076"), *jack(237, 29, "up")]))
     return View((-4, -4, w + 8, 108), defs, out)
 
 

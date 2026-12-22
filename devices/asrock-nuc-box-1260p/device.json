@@ -1,12 +1,97 @@
 {
-  "maker": "ASRock Industrial",
+  "manufacturer": "ASRock Industrial",
   "model": "NUC BOX-1260P",
+  "netbox": null,
   "size_mm": {
     "width": 117.5,
-    "depth": null,
-    "height": 47.9
+    "depth": 110,
+    "height": 47.85
   },
-  "netbox": null,
+  "interfaces": [
+    {
+      "name": "lan-left",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan-right",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11ax",
+      "drawn": false,
+      "description": "Wi-Fi 6E"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "dc",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 19,
+      "voltage_max": 19,
+      "connector": "barrel",
+      "description": "supplied adapter: 19 V, 90 W"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "audio",
+      "type": "audio-3.5mm",
+      "description": "headset"
+    },
+    {
+      "name": "usb-c-left",
+      "label": "USB/DP",
+      "type": "usb-c",
+      "speed_mbps": 10000,
+      "description": "USB 3.2 Gen 2, DisplayPort 1.4a"
+    },
+    {
+      "name": "usb-c-right",
+      "label": "USB/DP",
+      "type": "usb-c",
+      "speed_mbps": 10000,
+      "description": "USB 3.2 Gen 2, DisplayPort 1.4a"
+    },
+    {
+      "name": "usb-a",
+      "label": "USB",
+      "type": "usb-a",
+      "speed_mbps": 10000,
+      "description": "USB 3.2 Gen 2"
+    },
+    {
+      "name": "usb1",
+      "label": "USB",
+      "type": "usb-a",
+      "speed_mbps": 10000,
+      "description": "USB 3.2 Gen 2"
+    },
+    {
+      "name": "usb2",
+      "label": "USB",
+      "type": "usb-a",
+      "speed_mbps": 10000,
+      "description": "USB 3.2 Gen 2"
+    },
+    {
+      "name": "hdmi",
+      "label": "HDMI",
+      "type": "hdmi",
+      "description": "HDMI 2.0b"
+    },
+    {
+      "name": "dp",
+      "label": "DP",
+      "type": "displayport",
+      "description": "DisplayPort 1.4a"
+    }
+  ],
   "views": {
     "front": {
       "title": "front",
@@ -47,7 +132,9 @@
   },
   "missing": [],
   "notes": [
-    "Reviews disagree on the front USB-C ports; AnandTech lists one of them as Thunderbolt 4."
+    "The manual gives 110 mm (W) x 117.5 mm (D); the photos' proportions fit 117.5 mm for the sides with ports, which is used here.",
+    "The manual calls the front USB-C ports USB4 with certification pending; AnandTech lists one of them as Thunderbolt 4.",
+    "The manual's rear view labels one RJ45 jack 1G; its specification lists two 2.5 Gigabit ports, which is used here."
   ],
   "sources": [
     {
@@ -69,10 +156,17 @@
       "seen": "2026-12-22"
     },
     {
-      "what": "Size",
-      "url": null,
-      "used_for": "scale",
-      "note": "source not recorded"
+      "what": "ASRock Industrial manual, dealer copy",
+      "url": "https://cdn.multitronic.fi/media/9/6/mmo_101402730_1668086139_8514_9876.pdf",
+      "used_for": "size, port types and speeds, power adapter",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "AnandTech, NUC1200 BOX series",
+      "url": "https://www.anandtech.com/show/17295",
+      "used_for": "Thunderbolt 4 on one USB-C port",
+      "seen": "2026-12-22",
+      "note": "read in a search result, not opened"
     }
   ]
 }

@@ -42,9 +42,9 @@ def rear(dev):
     for name, y, s in (("lan1", 411, "LAN1"), ("lan2", 443, "LAN2"), ("lan3", 475, "LAN3"), ("wan", 507, "WAN/LAN4")):
         cx, cy = X(252.5), Y(y)
         turned = el("g", "".join(jack(0, -19, "up")), transform=f"translate({n(cx)} {n(cy)}) rotate(-90)")
-        out.append(port(dev, name, "1G", (cx - 23, cy - 26, 46, 52), [turned]) + label(y, s))
+        out.append(port(dev, name, (cx - 23, cy - 26, 46, 52), [turned]) + label(y, s))
     px, py = X(240), Y(537)
-    out.append(port(dev, "power", "12 V DC", (px, py, 27 * k, 23 * k),
+    out.append(port(dev, "power", (px, py, 27 * k, 23 * k),
                     [rect(px, py, 27 * k, 23 * k, fill="#2a2d31", stroke=line), circle(X(252), Y(548.5), 15, fill="#0b0c0e", stroke="#6b7076"),
                      circle(X(252), Y(548.5), 3.5, fill="#c9ccd1")]))
     return View((-4, -4, 138 * k + 8, 404 * k + 8), defs, out)

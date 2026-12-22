@@ -1,12 +1,102 @@
 {
-  "maker": "Zyxel",
+  "manufacturer": "Zyxel",
   "model": "GS1900-8HP",
+  "part_number": "GS1900-8HP",
+  "netbox": "zyxel-gs1900-8hp",
   "size_mm": {
     "width": 250,
     "depth": 104,
     "height": 27
   },
-  "netbox": "zyxel-gs1900-8hp",
+  "weight": 720,
+  "weight_unit": "g",
+  "poe_budget_w": 70,
+  "interfaces": [
+    {
+      "name": "lan1",
+      "label": "1",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    },
+    {
+      "name": "lan2",
+      "label": "2",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    },
+    {
+      "name": "lan3",
+      "label": "3",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    },
+    {
+      "name": "lan4",
+      "label": "4",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    },
+    {
+      "name": "lan5",
+      "label": "5",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    },
+    {
+      "name": "lan6",
+      "label": "6",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    },
+    {
+      "name": "lan7",
+      "label": "7",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    },
+    {
+      "name": "lan8",
+      "label": "8",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "poe_mode": "pse",
+      "poe_type": "type2-ieee802.3at"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "label": "POWER 54VDC",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 54,
+      "voltage_max": 54,
+      "maximum_draw": 90,
+      "description": "voltage as printed on the rear"
+    }
+  ],
   "views": {
     "front": {
       "title": "front",
@@ -51,10 +141,15 @@
     },
     {
       "what": "Zyxel data sheet, dealer copy",
-      "url": "https://www.eshop-alliance.com/media/fiches_techniques/ds_gs1900_series_5-100-01014001_140123.pdf",
-      "used_for": "size",
-      "seen": "2026-12-22",
-      "note": "read in a search result, not opened"
+      "url": "https://katalog.atcomp.cz/katalog/501000646/GS1900-8_8.pdf",
+      "used_for": "size, PoE budget, maximum power",
+      "seen": "2026-12-22"
+    },
+    {
+      "what": "NetBox Device Type Library (CC0)",
+      "url": "https://github.com/netbox-community/devicetype-library/blob/master/device-types/Zyxel/GS1900-8HP.yaml",
+      "used_for": "weight, part number, types of the ports",
+      "seen": "2026-12-22"
     }
   ]
 }

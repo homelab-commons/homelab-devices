@@ -55,14 +55,13 @@ def front(dev):
         for dy in (3, 16):
             socket.append(rect(px + dx, py + dy, 10, 10, rx=1, fill="#0b0c0e", stroke="#5a5e64", stroke_width=0.6)
                           + circle(px + dx + 5, py + dy + 5, 1.6, fill=GOLD))
-    out.append(port(dev, "power", "9-50 V DC", (px - 2, Y(200) - 2, 42 * k + 4, 61 * k + 4), socket))
+    out.append(port(dev, "power", (px - 2, Y(200) - 2, 42 * k + 4, 61 * k + 4), socket))
     for name, x in (("lan1", 482), ("lan2", 568), ("lan3", 654), ("lan4", 740), ("wan", 838)):
         cx, top = X(x), Y(190)
         shell = (cx - 30, top, 60, 76 * k)
-        out.append(port(dev, name, "1G", shell,
+        out.append(port(dev, name, shell,
                         [rect(*shell, fill="#aeb3b9", stroke="#101113"),
-                         *jack(cx, top + 11, "up", ("#e0a43a", "#5dd46a")), text(cx, Y(294), name.upper(), 9)],
-                        label=name.upper()))
+                         *jack(cx, top + 11, "up", ("#e0a43a", "#5dd46a")), text(cx, Y(294), name.upper(), 9)]))
     return View((-4, -4, w + 8, h + 8), defs, out)
 
 
@@ -78,18 +77,14 @@ def rear(dev):
 
     defs, out = case(dev, w, h)
 
-    def sma(name, x, y, label, ly, kind):
-        cx, cy = X(x), Y(y)
-        return port(dev, name, kind, (cx - 16, cy - 16, 32, 32),
-                    [circle(cx, cy, 14, fill=GOLD, stroke="#7d6427"), circle(cx, cy, 9, fill="#b8923d", stroke="#7d6427"),
-                     circle(cx, cy, 5.5, fill="#f0ead9"), circle(cx, cy, 1.6, fill="#6b5420"),
-                     text(cx, Y(ly), label, 8.5)])
+    def antenna(name, x, y, label, ly):
+        return sma(dev, name, X(x), Y(y)) + text(X(x), Y(ly), label, 8.5)
 
     for name, x, label in (("mobile1", 266, "MOBILE"), ("mobile2", 403, "MOBILE"), ("gps", 541, "GPS"),
                            ("mobile3", 678, "MOBILE"), ("mobile4", 816, "MOBILE")):
-        out.append(sma(name, x, 146, label, 185, "SMA"))
-    out.append(sma("wifi1", 335, 265, "WiFi", 304, "RP-SMA"))
-    out.append(sma("wifi2", 610, 265, "WiFi", 304, "RP-SMA"))
+        out.append(antenna(name, x, 146, label, 185))
+    out.append(antenna("wifi1", 335, 265, "WiFi", 304))
+    out.append(antenna("wifi2", 610, 265, "WiFi", 304))
     gx, gy = X(264), Y(250)
     ground = "".join(f"M{n(gx - a)} {n(gy + b)} H{n(gx + a)} " for a, b in ((11, 32), (7, 36), (3, 40)))
     out.append(el("g", circle(gx, gy, 11, fill="#a9aeb4", stroke="#1b1d20")
@@ -97,7 +92,7 @@ def rear(dev):
                   + path(f"M{n(gx)} {n(gy + 22)} V{n(gy + 32)} " + ground, stroke="#e8eaed", stroke_width=1.5, fill="none"),
                   id=f"{dev}-ground"))
     ux, uy, uw, uh = X(712), Y(232), 70 * k, 31 * k
-    out.append(port(dev, "usb", "USB 2.0 Type-A", (ux, uy, uw, uh),
+    out.append(port(dev, "usb", (ux, uy, uw, uh),
                     [rect(ux, uy, uw, uh, rx=2, fill="#c3c7cc", stroke="#101113"),
                      rect(ux + 3, uy + 3, uw - 6, uh - 6, fill="#0b0c0e"),
                      rect(ux + 7, uy + 4, uw - 14, 7, fill="#e8eaed"), text(X(747), Y(285), "USB", 8.5)]))

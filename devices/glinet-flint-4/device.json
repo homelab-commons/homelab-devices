@@ -1,8 +1,120 @@
 {
-  "maker": "GL.iNet",
+  "manufacturer": "GL.iNet",
   "model": "Flint 4 (GL-BE14000)",
-  "size_mm": null,
+  "part_number": "GL-BE14000",
   "netbox": null,
+  "size_mm": {
+    "width": 266,
+    "depth": 160,
+    "height": 60
+  },
+  "weight": 1300,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "sfp",
+      "label": "SFP+",
+      "type": "10gbase-x-sfpp",
+      "speed_mbps": 10000,
+      "connector": "sfp+"
+    },
+    {
+      "name": "wan",
+      "label": "WAN/LAN 1",
+      "type": "10gbase-t",
+      "speed_mbps": 10000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan2",
+      "label": "WAN/LAN 2",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan3",
+      "label": "LAN 3",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan4",
+      "label": "LAN 4",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan5",
+      "label": "LAN 5",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan6",
+      "label": "LAN 6",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan7",
+      "label": "LAN 7",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan8",
+      "label": "LAN 8",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan9",
+      "label": "LAN 9",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11be",
+      "drawn": false,
+      "description": "tri-band"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "dc",
+      "label": "DC",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 4,
+      "maximum_draw": 45,
+      "connector": "barrel"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "speed_mbps": 5000,
+      "description": "USB 3.0"
+    },
+    {
+      "name": "usb-a",
+      "type": "usb-a",
+      "speed_mbps": 5000,
+      "description": "USB 3.0"
+    }
+  ],
   "views": {
     "rear": {
       "title": "rear",
@@ -24,7 +136,7 @@
       ],
       "basis": "maker's drawing, followed closely",
       "estimated": [
-        "scale: from an assumed 14 mm jack pitch"
+        "scale: the case width is set to 266 mm"
       ]
     },
     "rear-antennas": {
@@ -47,7 +159,7 @@
       ],
       "basis": "maker's drawing, followed closely",
       "estimated": [
-        "scale: from an assumed 14 mm jack pitch"
+        "scale: the case width is set to 266 mm"
       ]
     },
     "left": {
@@ -61,7 +173,7 @@
       ],
       "basis": "maker's perspective drawing",
       "estimated": [
-        "everything: outline, distances and scale"
+        "everything but the depth"
       ]
     },
     "wall": {
@@ -85,14 +197,14 @@
       ],
       "basis": "photo and the rear view",
       "estimated": [
-        "depth: 170 mm",
+        "details of the lid",
         "port names on the lid's edge are not printed on the device"
       ]
     }
   },
   "missing": [],
   "notes": [
-    "TechInfoDepot is said to give 266 x 160 x 60 mm (seen in a search result only); the drawn case is 239 mm wide. Measure the device before relying on the scale."
+    "Search results for GL.iNet's product page show two sets of figures: 266 x 160 x 60 mm, 1300 g (used here, also quoted in the OpenWrt forum) and 293 x 172 x 76 mm, 1166 g. The page itself could not be opened; a measurement would settle it."
   ],
   "sources": [
     {
@@ -118,6 +230,13 @@
       "url": null,
       "used_for": "wall",
       "note": "source not recorded"
+    },
+    {
+      "what": "OpenWrt forum, GL.iNet's specifications quoted",
+      "url": "https://forum.openwrt.org/t/gl-inet-flint-4-support/251851",
+      "used_for": "size, weight, power input, USB, port speeds",
+      "seen": "2026-12-22",
+      "note": "GL.iNet's own product page refused the script"
     }
   ]
 }
