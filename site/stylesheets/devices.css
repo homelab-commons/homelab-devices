@@ -5,8 +5,13 @@
 
 .md-typeset .dl-button, .md-typeset .dl-card a { text-decoration: none; }
 .md-typeset .dl-links a:hover { text-decoration: underline; }
-/* The gallery has a search of its own. */
-body:has(.dl-grid) .md-search, body:has(.dl-grid) [for="__search"] { display: none; }
+/* The theme's logo is only a stand-in: device pages show the name as the link
+   home instead, and the gallery nothing, since its heading comes right below. */
+.md-header .md-logo { display: block; font-size: .9rem; font-weight: 700; white-space: nowrap; }
+.md-header .md-logo::before { content: attr(title); }
+.md-header .md-logo svg, body:has(.dl-grid) .md-header .md-logo { display: none; }
+.md-header .md-header__title { visibility: hidden; }
+body:has(.dl-grid) .md-search, body:has(.dl-grid) .md-header [for="__search"], body:has(.dl-grid) .md-header [for="__drawer"] { display: none; }
 .dl-hero { text-align: center; margin: 1rem 0 1.6rem; }
 .md-typeset .dl-hero h1 { font-size: 2.1rem; font-weight: 800; letter-spacing: -.03em; margin: 0 0 .4rem; color: var(--md-default-fg-color); }
 .md-typeset .dl-hero p { margin: 0 auto 1rem; max-width: 34rem; }
