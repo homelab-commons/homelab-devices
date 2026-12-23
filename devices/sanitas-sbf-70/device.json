@@ -1,0 +1,54 @@
+{
+  "manufacturer": "Sanitas",
+  "model": "SBF 70",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 300,
+    "depth": 300,
+    "height": 23
+  },
+  "weight": 1650,
+  "weight_unit": "g",
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "positions of display and electrodes, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "No straight picture of the top",
+    "Underside with battery compartment and reset button not drawn",
+    "Bluetooth radio"
+  ],
+  "sources": [
+    {
+      "what": "product data",
+      "url": "https://www.testberichte.de/p/sanitas-tests/sbf-70-bluetooth-testbericht.html",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "product picture",
+      "url": "https://www.testberichte.de/imgs/p_imgs_og/1130027.jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sanitas manual",
+      "url": "https://asset.conrad.com/media10/add/160267/c1/-/gl/001361875ML01/manual-1361875-sanitas-sbf-70-smart-bathroom-scales-weight-range180-kg-grey.pdf",
+      "used_for": "display",
+      "seen": "2026-12-23"
+    }
+  ]
+}

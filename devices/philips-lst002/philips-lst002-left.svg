@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 148 88" width="37mm" height="22mm" role="img" aria-label="Philips Hue Lightstrip Plus, left side">
+<title>Philips Hue Lightstrip Plus, left side</title>
+<defs></defs>
+<rect x="0" y="0" width="140" height="80" rx="10" id="philips-lst002-left-case" fill="#f4f4f1" stroke="#b9bcbf" stroke-width="1.5"/>
+<g id="philips-lst002-left-port-strip" class="port" data-port="strip" data-type="other"><title>strip, other</title><rect x="38" y="30" width="64" height="20" rx="2" fill="#0b0c0e" stroke="#8d9298"/><rect x="46" y="38" width="4" height="6" fill="#d9b45b"/><rect x="55" y="38" width="4" height="6" fill="#d9b45b"/><rect x="64" y="38" width="4" height="6" fill="#d9b45b"/><rect x="73" y="38" width="4" height="6" fill="#d9b45b"/><rect x="82" y="38" width="4" height="6" fill="#d9b45b"/><rect x="91" y="38" width="4" height="6" fill="#d9b45b"/><rect x="38" y="30" width="64" height="20" rx="2.5" id="philips-lst002-left-port-strip-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

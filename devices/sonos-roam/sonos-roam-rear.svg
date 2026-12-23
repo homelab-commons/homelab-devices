@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -4 272 680" width="68mm" height="170mm" role="img" aria-label="Sonos Roam, rear, standing">
+<title>Sonos Roam, rear, standing</title>
+<defs><linearGradient id="sonos-roam-rear-body"><stop offset="0" stop-color="#2e2f30"/><stop offset="0.25" stop-color="#1c1d1e"/><stop offset="0.75" stop-color="#1c1d1e"/><stop offset="1" stop-color="#2e2f30"/></linearGradient></defs>
+<rect x="0" y="0" width="248" height="672" rx="8" id="sonos-roam-rear-case" fill="url(#sonos-roam-rear-body)" stroke="#0b0c0e" stroke-width="1.5"/>
+<g id="sonos-roam-rear-feet"><circle cx="186" cy="69.86" r="10" fill="#0f1011" stroke="#2a2c2f"/><circle cx="186" cy="602.97" r="10" fill="#0f1011" stroke="#2a2c2f"/><circle cx="241.2" cy="69.86" r="10" fill="#0f1011" stroke="#2a2c2f"/><circle cx="241.2" cy="602.97" r="10" fill="#0f1011" stroke="#2a2c2f"/></g>
+<path d="M1 12.48 H247 M1 658.69 H247" stroke="#3a3c3f" stroke-width="1.2" fill="none"/>
+<rect x="118" y="390.89" width="12" height="59.88" rx="5" id="sonos-roam-rear-button-power" fill="#28292b" stroke="#08090a" stroke-width="1.5"/>
+<path d="M121 371.76 a5 5 0 1 0 6 0 M124 369.27 v6" stroke="#77797c" stroke-width="1.3" fill="none"/>
+<g id="sonos-roam-rear-port-usb-c" class="port" data-port="usb-c" data-type="usb-c" data-voltage="5 V DC"><title>usb-c, usb-c, 5 V DC</title><rect x="118.5" y="474.36" width="11" height="36" rx="5.5" fill="#0b0c0e" stroke="#8d9298" stroke-width="1.5"/><rect x="122.7" y="482.36" width="2.6" height="20" fill="#8d9298"/><rect x="117.5" y="473.36" width="13" height="38" rx="2.5" id="sonos-roam-rear-port-usb-c-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

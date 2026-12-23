@@ -1,0 +1,80 @@
+{
+  "manufacturer": "IKEA",
+  "model": "STARKVIND air purifier (E2007)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 510,
+    "depth": 190,
+    "height": 530
+  },
+  "weight": 5900,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "supply": "dc",
+      "voltage_min": 24,
+      "voltage_max": 24,
+      "connector": "barrel",
+      "amperage": 1.3,
+      "maximum_draw": 31
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's drawing and a product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "place of the clips and shape of the legs"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power"
+      ],
+      "basis": "angled drawing in the assembly instructions",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "the cover over the socket and the look of the socket"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The version on a stand is drawn, not the side table",
+    "Rear drawn after an angled drawing, no straight picture",
+    "Zigbee radio"
+  ],
+  "sources": [
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/de/en/manuals/starkvind-air-purifier-white-smart__AA-2283689-5-100.pdf",
+      "used_for": "size, weight, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA assembly instructions",
+      "url": "https://www.ikea.com/de/en/assembly_instructions/starkvind-air-purifier-white-smart__AA-2286065-4-100.pdf",
+      "used_for": "front, rear, port",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "product picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/E2007.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

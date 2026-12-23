@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 176 176" width="44mm" height="44mm" role="img" aria-label="Tibber Pulse Bridge, front">
+<title>Tibber Pulse Bridge, front</title>
+<defs></defs>
+<circle cx="84" cy="84" r="84" id="tibber-pulse-bridge-front-case" fill="#eceef0" stroke="#b4b8bd" stroke-width="1.5"/>
+<circle cx="84" cy="84" r="72" id="tibber-pulse-bridge-front-light-ring" fill="#8d9298"/>
+<circle cx="84" cy="84" r="69" id="tibber-pulse-bridge-front-button" fill="#f4f5f6" stroke="#b4b8bd"/>
+<text x="84" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="27" fill="#c4c7ca" text-anchor="middle">tibber</text>
+</svg>

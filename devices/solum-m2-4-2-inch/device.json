@@ -1,0 +1,66 @@
+{
+  "manufacturer": "SoluM",
+  "model": "M2 4.2 inch electronic shelf label",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 103.5,
+    "depth": 14.5,
+    "height": 87.5
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "colours and size of the case, after a data sheet quoted by a search result"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "size of the case and small details of the battery bay"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on batteries and has a radio link for its content; it has no ports",
+    "Drawn is the version with two CR2450, rear without the battery cover; another version takes three, and its rear differs",
+    "The size has to be checked against the device"
+  ],
+  "sources": [
+    {
+      "what": "OpenEPaperLink photo",
+      "url": "https://github.com/jjwbruijn/OpenEPaperLink/assets/2544995/0d791025-ffc2-4107-8c3e-7485de729206",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "OpenEPaperLink photo",
+      "url": "https://github.com/jjwbruijn/OpenEPaperLink/assets/2544995/effcbc75-bb0e-48d4-b77e-268e940f4501",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "user manual, quoted by a search result",
+      "url": "https://manualmachine.com/solum/stgr42003n/11291612-users-manual",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

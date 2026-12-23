@@ -1,0 +1,68 @@
+{
+  "manufacturer": "Nuki",
+  "model": "Bridge",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 60,
+    "depth": 50,
+    "height": 60
+  },
+  "weight": 120,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "mains",
+      "type": "ita-c",
+      "supply": "ac",
+      "voltage_min": 230,
+      "voltage_max": 230,
+      "description": "fixed Euro plug"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "picture in the maker's data sheet",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "mains"
+      ],
+      "basis": "picture in the maker's data sheet, slightly turned",
+      "accuracy": "approximate",
+      "estimated": [
+        "length of the plug, about 35 mm, after a picture taken at an angle",
+        "depth of the case: in the picture it looks shorter than the stated 50 mm"
+      ]
+    }
+  },
+  "missing": [
+    "Rear with the Euro plug seen head-on"
+  ],
+  "missing_sides": [
+    "rear"
+  ],
+  "notes": [
+    "The size is taken as that of the case without the plug; the maker does not say it",
+    "The data sheet names no USB socket"
+  ],
+  "sources": [
+    {
+      "what": "Nuki data sheet",
+      "url": "https://pro.nuki.io/wp-content/uploads/2021/11/Datenblatt-Bridge-2021-11-Pro_IT.pdf",
+      "used_for": "size, weight, voltage, front, side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

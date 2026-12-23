@@ -1,0 +1,114 @@
+{
+  "manufacturer": "Bambu Lab",
+  "model": "A1",
+  "category": "3d-printer",
+  "netbox": null,
+  "size_mm": {
+    "width": 465,
+    "depth": 410,
+    "height": 430
+  },
+  "weight": 8300,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "description": "2.4 GHz",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "iec-60320-c14",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "maximum_draw": 1300,
+      "description": "1300 W at 220 V, 350 W at 110 V"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "socket-left",
+      "type": "other",
+      "description": "small socket; no source names it"
+    },
+    {
+      "name": "socket-right",
+      "type": "other",
+      "description": "small socket; no source names it"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "straight product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "scale: the width includes the camera and the cable, the height ends at the frame",
+        "content of the screen"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "socket-left",
+        "socket-right",
+        "power"
+      ],
+      "basis": "product picture at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the ports, after a picture taken at an angle",
+        "frame and base, mirrored from the front view"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The shop gives 465 x 410 x 430 mm, the data sheet 385 x 410 x 430 mm; the shop's width fits the picture and is used",
+    "Cables and the filament tube are left out in the rear view",
+    "The slot for a microSD card is at the right of the base front"
+  ],
+  "sources": [
+    {
+      "what": "Bambu Lab shop page",
+      "url": "https://eu.store.bambulab.com/products/a1",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Bambu Lab data sheet",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8247/0318/files/A1_Spec_EN_1.pdf",
+      "used_for": "weight, power, Wi-Fi",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Bambu Lab product picture",
+      "url": "https://store.bblcdn.eu/s8/default/e05c5664625d42fc89e753fbcd5cc328/A1.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Bambu Lab product picture, at an angle",
+      "url": "https://store.bblcdn.eu/s8/default/e835a9c81bcc4b33889845e99160316d/A1_4.png",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Bambu Lab wiki, labelled view",
+      "url": "https://wiki.bambulab.com/glossary/a1_glossary_side_view.jpg",
+      "used_for": "names of the parts",
+      "seen": "2026-12-23"
+    }
+  ]
+}

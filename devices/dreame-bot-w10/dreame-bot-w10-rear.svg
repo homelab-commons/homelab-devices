@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 1512 1732" width="378mm" height="433mm" role="img" aria-label="Dreame Bot W10, rear">
+<title>Dreame Bot W10, rear</title>
+<defs></defs>
+<rect x="0" y="0" width="1500" height="1720" rx="40" id="dreame-bot-w10-rear-station" fill="#eeeeed" stroke="#8d9298" stroke-width="3"/>
+<path d="M0 120.4 H1500" stroke="#8d9298" stroke-width="3"/>
+<rect x="180" y="1120" width="136" height="208" rx="10" id="dreame-bot-w10-rear-recess" fill="#e4e4e3" stroke="#8d9298" stroke-width="3"/>
+<g id="dreame-bot-w10-rear-port-power" class="port" data-port="power" data-label="Power Port" data-type="other" data-voltage="100-240 V AC"><title>power, other, 100-240 V AC</title><rect x="212" y="1136" width="72" height="36" rx="12" fill="#17181a" stroke="#8d9298" stroke-width="3"/><circle cx="232" cy="1154" r="6" fill="#c9ccd1"/><circle cx="264" cy="1154" r="6" fill="#c9ccd1"/><rect x="208" y="1132" width="80" height="44" rx="2.5" id="dreame-bot-w10-rear-port-power-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<rect x="0" y="1520" width="1500" height="200" rx="30" id="dreame-bot-w10-rear-foot" fill="#dcdcda" stroke="#8d9298" stroke-width="3"/>
+</svg>

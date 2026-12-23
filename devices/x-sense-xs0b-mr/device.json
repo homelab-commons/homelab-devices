@@ -1,0 +1,49 @@
+{
+  "manufacturer": "X-Sense",
+  "model": "XS0B-MR",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 110,
+    "depth": 33,
+    "height": 110
+  },
+  "weight": 178,
+  "weight_unit": "g",
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture",
+      "accuracy": "approximate",
+      "estimated": [
+        "rings, vent holes and colours, after a slightly angled picture"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Smoke alarm on a battery; it has no ports",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "product picture at a retailer",
+      "url": "https://eps-vertrieb.cstatic.io/media/a8/e9/24/1779439203/xs0b-mr-hd-images-01-jpg.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "data sheet at a retailer",
+      "url": "https://asset.conrad.com/media10/add/160267/c1/-/en/003735252DS00/podatkovna-tablica-3735252-x-sense-detektor-dima-xs0b-mr-xs0b-mr.pdf",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    }
+  ]
+}

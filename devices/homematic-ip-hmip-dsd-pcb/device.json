@@ -1,0 +1,86 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-DSD-PCB doorbell signal sensor",
+  "part_number": "HmIP-DSD-PCB",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 80,
+    "depth": 15,
+    "height": 40
+  },
+  "weight": 45,
+  "weight_unit": "g",
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [
+    {
+      "name": "kl1",
+      "label": "KL1",
+      "type": "other",
+      "connector": "screw terminal",
+      "description": "Doorbell signal, 6-12 V AC or DC"
+    },
+    {
+      "name": "in1",
+      "label": "IN1 / GND",
+      "type": "other",
+      "connector": "solder pads",
+      "description": "Potential-free button or contact"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "kl1"
+      ],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "height of the board in the photo is about 7 percent short of 40 mm and is stretched to it"
+      ]
+    },
+    "bottom": {
+      "title": "bottom",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "in1"
+      ],
+      "basis": "photo",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [
+    "view of the right edge with the wire entry of the terminal"
+  ],
+  "missing_sides": [
+    "right"
+  ],
+  "notes": [
+    "A bare board that runs on two LR03 batteries, with a radio link; no housing is drawn",
+    "The maker states a height of 15 mm; the article gives about 11 mm for the light above the board",
+    "The wire entry of the terminal on the right is not drawn, there is no picture of that edge"
+  ],
+  "sources": [
+    {
+      "what": "ELVjournal article",
+      "url": "https://media.elv.com/file/251143_hmip_dsd_pcb.pdf",
+      "used_for": "top, bottom",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's manual",
+      "url": "https://media.elv.com/file/154751_um.pdf",
+      "used_for": "size, weight, terminal",
+      "seen": "2026-12-23"
+    }
+  ]
+}

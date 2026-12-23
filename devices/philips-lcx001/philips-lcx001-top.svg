@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 624 436" width="156mm" height="109mm" role="img" aria-label="Philips Hue Play gradient lightstrip 55 inch, top">
+<title>Philips Hue Play gradient lightstrip 55 inch, top</title>
+<defs></defs>
+<rect x="0" y="0" width="152" height="312" rx="14" id="philips-lcx001-top-adapter" fill="#232427" stroke="#0b0c0e" stroke-width="1.5"/>
+<rect x="200" y="56" width="124" height="196" rx="10" id="philips-lcx001-top-controller" fill="#232427" stroke="#0b0c0e" stroke-width="1.5"/>
+<text x="262" y="160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#6b7076" text-anchor="middle">PHILIPS</text>
+<path d="M0 360 H600 l12 22.666666666666668 l-12 22.666666666666668 l12 22.666666666666668 H0 Z" id="philips-lcx001-top-strip" fill="#f4f4f1" stroke="#8d9298" stroke-width="1.5"/>
+<rect x="0" y="414" width="603" height="14" fill="#232427"/>
+</svg>

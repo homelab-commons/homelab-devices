@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 132 114" width="33mm" height="28.5mm" role="img" aria-label="SONOFF ZBMicro, front">
+<title>SONOFF ZBMicro, front</title>
+<defs></defs>
+<rect x="0" y="0" width="124" height="106" rx="19" id="sonoff-zbmicro-front-case" fill="#f4f5f6" stroke="#b4b8bd" stroke-width="1.5"/>
+<rect x="6" y="6" width="112" height="94" rx="14" fill="#fafafa" stroke="#d0d3d8"/>
+<g id="sonoff-zbmicro-front-port-usb-out" class="port" data-port="usb-out" data-type="usb-a" data-voltage="5-22 V DC"><title>usb-out, usb-a, 5-22 V DC</title><rect x="86.4" y="26.4" width="24.4" height="53.6" rx="1.5" fill="#0b0c0e" stroke="#b4b8bd" stroke-width="2"/><rect x="90.4" y="30.4" width="7" height="45.6" fill="#e8eaed"/><rect x="86.4" y="26.4" width="24.4" height="53.6" rx="2.5" id="sonoff-zbmicro-front-port-usb-out-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

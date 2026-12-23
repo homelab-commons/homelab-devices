@@ -1,0 +1,79 @@
+{
+  "manufacturer": "Dreame",
+  "model": "Bot W10",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 375,
+    "depth": 400,
+    "height": 430
+  },
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "amperage": 1.5,
+      "label": "Power Port"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's line drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "panel, bay and washboard"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power"
+      ],
+      "basis": "detail drawing of the power port in the manual",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "place of the power port, about 45 mm from the left edge"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The size is that of the base station; the robot measures 334 x 314 x 105.5 mm and is not drawn",
+    "The order of width and depth is assumed",
+    "No full rear view, only a detail of the port"
+  ],
+  "sources": [
+    {
+      "what": "review with data",
+      "url": "https://robotobzor.com/reviews/dreame/dreame-bot-w10.html",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Dreame manual",
+      "url": "https://support.dreametech.com/hc/en-us/article_attachments/10385247328399",
+      "used_for": "front, rear, port, power",
+      "seen": "2026-12-23"
+    }
+  ]
+}

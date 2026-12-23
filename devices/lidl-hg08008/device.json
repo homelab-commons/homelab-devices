@@ -1,0 +1,57 @@
+{
+  "manufacturer": "Lidl",
+  "model": "Livarno Home LED ceiling light (HG08008)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 260,
+    "depth": 260,
+    "height": 65
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "small product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "width of the rim"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "small product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "heights of base and diffuser"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The size comes from a search excerpt of the manual, the manual itself was not read",
+    "No straight picture from below or from the side",
+    "Zigbee radio; the mains connection on the back is not drawn"
+  ],
+  "sources": [
+    {
+      "what": "quick start guide, seen only as a search excerpt",
+      "url": "https://manuals.plus/m/404a4a44f73b45de50426146930a18035df807425f45e953a28522f583f45fa2.pdf",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "product picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/HG08008.png",
+      "used_for": "front, side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "manufacturer": "Sonos",
+  "model": "One (Gen 1)",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 119.7,
+    "depth": 119.7,
+    "height": 161.45
+  },
+  "weight": 1850,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "ethernet",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45"
+    },
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "amperage": 1,
+      "description": "socket in the underside; no source shows its type",
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture's proportions differ by up to 8 % from the data sheet; stretched to the maker's size",
+        "number of slots in the grille"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "ethernet"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture's proportions differ by up to 8 % from the data sheet; stretched to the maker's size",
+        "number of slots in the grille"
+      ]
+    },
+    "top": {
+      "title": "top",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "corner curve"
+      ]
+    }
+  },
+  "missing": [
+    "Power socket: no straight picture of the underside"
+  ],
+  "missing_sides": [
+    "bottom"
+  ],
+  "notes": [
+    "Drawn in white; also sold in black",
+    "Other sources give a weight of about 1.76 kg",
+    "Underside not drawn, no straight picture; the cord leaves through the notch at the lower edge of the rear"
+  ],
+  "sources": [
+    {
+      "what": "Sonos user guide",
+      "url": "https://www.sonos.com/pdfs/productguides/en-us/play3guide.pdf",
+      "used_for": "size, weight, power, Ethernet",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos product picture",
+      "url": "https://media.sonos.com/images/znqtjj88/production/86ddd5b47fe0b36d9a3cf90fdba07578629966c0-1628x2268.png?w=1600&fm=png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos product picture",
+      "url": "https://media.sonos.com/images/znqtjj88/production/3a06ce29d225eb1caa75c987d34da02278980c4c-2805x3979.png?w=1600&fm=png",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos product picture",
+      "url": "https://media.sonos.com/images/znqtjj88/production/d07261186e560ce5e498315b5a1defa2fd435729-4000x3999.png?w=1600&fm=png",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    }
+  ]
+}

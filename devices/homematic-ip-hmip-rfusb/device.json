@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-RFUSB",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 28,
+    "depth": 84,
+    "height": 11.5
+  },
+  "weight": 18,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "usb",
+      "type": "usb-a",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "description": "USB-A plug, also data"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top, plug at the rear",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "usb"
+      ],
+      "basis": "pictures of the opened case and of the stick at an angle",
+      "accuracy": "partial",
+      "estimated": [
+        "the visible length of the plug, about 14 mm",
+        "position of the light, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [
+    "Rear with the USB plug seen head-on"
+  ],
+  "missing_sides": [
+    "rear"
+  ],
+  "notes": [
+    "The 84 mm are taken as the length without the plug; the maker does not say it"
+  ],
+  "sources": [
+    {
+      "what": "eQ-3 manual",
+      "url": "https://media.elv.com/file/152306_rfusb_um.pdf",
+      "used_for": "size, weight, voltage",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "ELV picture of the case parts",
+      "url": "https://media.elv.com/master/152306_f02_gehmip_rfusb.jpg",
+      "used_for": "outline",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "ELV picture of the stick",
+      "url": "https://media.elv.com/master/152306_f01_gehmip_rfusb.jpg",
+      "used_for": "light, plug",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 188 188" width="47mm" height="47mm" role="img" aria-label="Aqara wireless mini switch WXKG11LM, front">
+<title>Aqara wireless mini switch WXKG11LM, front</title>
+<defs></defs>
+<rect x="0" y="0" width="180" height="180" rx="38" id="aqara-wxkg11lm-front-case" fill="#fbfbfc" stroke="#b9bcc0" stroke-width="1.2"/>
+<circle cx="90" cy="85" r="50" id="aqara-wxkg11lm-front-button" fill="#fdfdfd" stroke="#cfd2d5" stroke-width="1.8"/>
+<circle cx="90" cy="154" r="2" fill="#55585d"/>
+</svg>

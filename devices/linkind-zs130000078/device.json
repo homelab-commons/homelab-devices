@@ -1,0 +1,45 @@
+{
+  "manufacturer": "Linkind",
+  "model": "security keypad ZS130000078",
+  "part_number": "ZS130000078",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 80 x 132 mm, assumed from keys of about 12 mm",
+        "positions and sizes of the parts, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on batteries and talks Zigbee; it has a wall clip",
+    "No ports are known; the rear is not shown in any source",
+    "The maker gives no size",
+    "A speaker grille sits on the right side edge"
+  ],
+  "sources": [
+    {
+      "what": "Blakadder device picture",
+      "url": "https://zigbee.blakadder.com/assets/images/devices/Linkind_ZS130000078.webp",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

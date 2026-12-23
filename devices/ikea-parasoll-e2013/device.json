@@ -1,0 +1,65 @@
+{
+  "manufacturer": "IKEA",
+  "model": "PARASOLL door/window sensor",
+  "part_number": "E2013",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 40,
+    "depth": 18,
+    "height": 88
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's pictures",
+      "accuracy": "approximate",
+      "estimated": [
+        "width of each part, about 18 mm, and the gap, after the flat lay picture",
+        "place of the line, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "IKEA's 40 x 88 x 18 mm does not say which part it is for; drawn as both parts side by side",
+    "Battery powered, no ports",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://www.ikea.com/se/en/p/parasoll-door-window-sensor-smart-white-80504308/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/se/en/images/products/parasoll-door-window-sensor-smart-white__1278668_ph195377_s5.jpg",
+      "used_for": "widths",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/se/en/images/products/parasoll-door-window-sensor-smart-white__1209776_pe909547_s5.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/se/en/manuals/parasoll-door-window-sensor-smart-white__AA-2426062-2-100.pdf",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA assembly instructions",
+      "url": "https://www.ikea.com/se/en/assembly_instructions/parasoll-door-window-sensor-smart-white__AA-2407516-3-100.pdf",
+      "used_for": "mounting",
+      "seen": "2026-12-23"
+    }
+  ]
+}

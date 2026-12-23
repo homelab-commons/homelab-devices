@@ -1,0 +1,114 @@
+{
+  "manufacturer": "Brother",
+  "model": "QL-820NWB",
+  "category": "printer-scanner",
+  "netbox": null,
+  "size_mm": {
+    "width": 125,
+    "depth": 234,
+    "height": 145
+  },
+  "weight": 1160,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "lan",
+      "label": "LAN",
+      "type": "other",
+      "connector": "rj45"
+    },
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 25,
+      "voltage_max": 25,
+      "amperage": 3.6,
+      "connector": "barrel",
+      "description": "supplied adapter: 25 V, 3.6 A"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "usb-host",
+      "type": "usb-a",
+      "description": "USB host"
+    },
+    {
+      "name": "usb",
+      "type": "usb-b",
+      "description": "to the computer"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "heights: the picture looks down on the device, the sloped face is shortened to the stated height"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "lan",
+        "usb-host",
+        "usb",
+        "power"
+      ],
+      "basis": "maker's perspective drawing",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the ports, after a picture taken at an angle",
+        "outline and window of the cover"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Brother's user guide gives 1.16 kg without the label roll",
+    "No source gives the speed of the LAN port",
+    "The optional battery unit is not drawn"
+  ],
+  "sources": [
+    {
+      "what": "Brother product page",
+      "url": "https://www.brother.com.au/en/labellers/all-labellers/ql-820nwb",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Brother product picture",
+      "url": "https://www.brother.com.au/-/media/ap2/singapore/migration/microsite/solutionpages/ql-820nw-f.webp?rev=41cc9a87bd6142ae9feb96ed13065a98&hash=ED7019ED042DCA6D7BB32141A506865B",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Brother product picture, at an angle",
+      "url": "https://www.brother.com.au/-/media/ap2/products/labeller/ql-820nw/ql-820nw-l.webp?rev=e2dc41c0bdcb435bb9838ecf23537d48&hash=CD135B8422E93EEE5E6A929B2E7DA2BB",
+      "used_for": "shape of the case",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Brother user guide (distributor's copy)",
+      "url": "https://inquirecontent2.ingrammicro.com/User-Manual/1076553742.pdf",
+      "used_for": "rear, order of the ports, weight, power",
+      "seen": "2026-12-23"
+    }
+  ]
+}

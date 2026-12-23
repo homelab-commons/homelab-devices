@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 220 132" width="55mm" height="33mm" role="img" aria-label="IKEA ASKVADER on/off switch, left side">
+<title>IKEA ASKVADER on/off switch, left side</title>
+<defs></defs>
+<rect x="0" y="0" width="212" height="124" rx="8" id="ikea-askvader-e1836-left-case" fill="#f1f1ed" stroke="#b9bcbf" stroke-width="1.5"/>
+<rect x="60" y="18" width="92" height="88" rx="28" fill="#e6e8ea" stroke="#aeb1b4" stroke-width="1.5"/>
+<g id="ikea-askvader-e1836-left-port-input" class="port" data-port="input" data-type="other" data-voltage="230 V AC"><title>input, other, 230 V AC</title><rect x="70" y="28" width="72" height="68" rx="20" fill="#3a3d41" stroke="#8d9298" stroke-width="3"/><circle cx="106" cy="49" r="6" fill="#b4b8bd" stroke="#55595f"/><circle cx="91" cy="75" r="6" fill="#b4b8bd" stroke="#55595f"/><circle cx="121" cy="75" r="6" fill="#b4b8bd" stroke="#55595f"/><rect x="68" y="24" width="76" height="76" rx="2.5" id="ikea-askvader-e1836-left-port-input-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "manufacturer": "Philips",
+  "model": "Hue White and color ambiance GU10",
+  "part_number": "LCT003",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "Zigbee2MQTT picture, seen at a slight angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 50 x 50 x 72 mm, derived from the pins of the GU10 base in a small picture"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker gives no size",
+    "Later GU10 generations are shorter",
+    "The GU10 base is no user port",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/8718696485880.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Blakadder device picture",
+      "url": "https://zigbee.blakadder.com/assets/images/devices/Philips_LCT003.webp",
+      "used_for": "form",
+      "seen": "2026-12-23"
+    }
+  ]
+}

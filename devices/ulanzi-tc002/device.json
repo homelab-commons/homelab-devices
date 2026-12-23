@@ -1,0 +1,68 @@
+{
+  "manufacturer": "Ulanzi",
+  "model": "TC002",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 205,
+    "depth": 33,
+    "height": 85
+  },
+  "weight": 380,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 3,
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "height: about 70 mm, 81 mm with the knob, scaled from the width in the photo",
+        "number of pixels: counted in the photo as 52 x 16",
+        "content of the screen"
+      ]
+    }
+  },
+  "missing": [
+    "USB-C port: no source shows its position on this model"
+  ],
+  "notes": [
+    "The maker's height of 85 mm probably includes the knob; the photo gives about 81 mm",
+    "Rear, top and underside not drawn, no picture; the charging dock has contacts at the underside",
+    "The size and weight were read in a search result, not on the maker's page"
+  ],
+  "sources": [
+    {
+      "what": "Ulanzi product page",
+      "url": "https://www.ulanzi.com/products/tc002-pixbar-smart-pixel-clock-ii",
+      "used_for": "size, weight, supply",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo by raspberry.tips",
+      "url": "https://cdn.raspberry.tips/2026/11/ulanzi-tc002-awtrix-ng-uhrzeit.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo by raspberry.tips, beside the TC001",
+      "url": "https://cdn.raspberry.tips/2026/11/ulanzi-tc001-tc002-vergleich.jpg",
+      "used_for": "height",
+      "seen": "2026-12-23"
+    }
+  ]
+}

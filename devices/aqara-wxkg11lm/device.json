@@ -1,0 +1,50 @@
+{
+  "manufacturer": "Aqara",
+  "model": "wireless mini switch WXKG11LM",
+  "part_number": "WXKG11LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 45,
+    "depth": 12,
+    "height": 45
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "button diameter and light position, after a slightly angled picture"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "The maker's name is on the right side edge",
+    "The size is that of the current listing on the maker's page",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "maker's product picture",
+      "url": "https://www.aqara.com/wp-content/uploads/2023/05/Aqara-Wireless-Mini-Switch.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker specifications",
+      "url": "https://www.aqara.com/eu/product/wireless-mini-switch/specs/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

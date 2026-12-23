@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 172 264" width="43mm" height="66mm" role="img" aria-label="Shelly Presence Gen4, rear, without stand and mounting plate">
+<title>Shelly Presence Gen4, rear, without stand and mounting plate</title>
+<defs></defs>
+<rect x="0" y="0" width="164" height="256" rx="40" id="shelly-presence-gen4-rear-case" fill="#eceef0" stroke="#aeb3b9" stroke-width="1.2"/>
+<rect x="24" y="22" width="116" height="212" rx="8" fill="#d5d8dc" stroke="#aeb3b9"/>
+<rect x="73" y="38" width="18" height="14" rx="2" id="shelly-presence-gen4-rear-button" fill="#f4f5f7" stroke="#8d9298"/>
+<circle cx="12" cy="52" r="5" fill="#c4c7ca" stroke="#aeb3b9"/>
+<circle cx="12" cy="204" r="5" fill="#c4c7ca" stroke="#aeb3b9"/>
+<circle cx="152" cy="52" r="5" fill="#c4c7ca" stroke="#aeb3b9"/>
+<circle cx="152" cy="204" r="5" fill="#c4c7ca" stroke="#aeb3b9"/>
+<g id="shelly-presence-gen4-rear-port-usb-c" class="port" data-port="usb-c" data-type="usb-c" data-voltage="5 V DC"><title>usb-c, usb-c, 5 V DC</title><rect x="64" y="165.5" width="36" height="13" rx="6.5" fill="#0b0c0e" stroke="#8d9298" stroke-width="1.5"/><rect x="72" y="170.7" width="20" height="2.6" fill="#8d9298"/><rect x="63" y="164.5" width="38" height="15" rx="2.5" id="shelly-presence-gen4-rear-port-usb-c-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-336 -1136 2352 2936" width="588mm" height="734mm" role="img" aria-label="Snapmaker U1, front">
+<title>Snapmaker U1, front</title>
+<defs></defs>
+<g id="snapmaker-u1-front-tubes"><path d="M469.23 6 V-1088 q10 -34 20 0 V6M722.31 6 V-1088 q10 -34 20 0 V6M975.38 6 V-1088 q10 -34 20 0 V6M1201.54 6 V-1088 q10 -34 20 0 V6" stroke="#b09a86" stroke-width="11" fill="none"/><rect x="457.23" y="-46" width="44" height="50" rx="6" fill="#17181a"/><rect x="710.31" y="-46" width="44" height="50" rx="6" fill="#17181a"/><rect x="963.38" y="-46" width="44" height="50" rx="6" fill="#17181a"/><rect x="1189.54" y="-46" width="44" height="50" rx="6" fill="#17181a"/></g>
+<g id="snapmaker-u1-front-spool-holders"><path d="M-316 276.54 L0 232.3 L0 431.41 L-298 475.65 Z" fill="#d3d4d6" stroke="#a9abad" stroke-width="2" stroke-linejoin="round"/><path d="M-328 1001.09 L0 956.84 L0 1155.95 L-298 1200.2 Z" fill="#d3d4d6" stroke="#a9abad" stroke-width="2" stroke-linejoin="round"/><rect x="-140" y="768.79" width="144" height="221.23" rx="16" fill="#c4c6c8" stroke="#a9abad" stroke-width="2"/><g transform="translate(1680 0) scale(-1 1)"><path d="M-316 276.54 L0 232.3 L0 431.41 L-298 475.65 Z" fill="#d3d4d6" stroke="#a9abad" stroke-width="2" stroke-linejoin="round"/><path d="M-328 1001.09 L0 956.84 L0 1155.95 L-298 1200.2 Z" fill="#d3d4d6" stroke="#a9abad" stroke-width="2" stroke-linejoin="round"/><rect x="-140" y="768.79" width="144" height="221.23" rx="16" fill="#c4c6c8" stroke="#a9abad" stroke-width="2"/></g></g>
+<rect x="0" y="0" width="1680" height="1792" rx="30" id="snapmaker-u1-front-case" fill="#e3e4e5" stroke="#a9abad" stroke-width="2"/>
+<rect x="215.38" y="414.81" width="1249.23" height="1305.28" rx="14" id="snapmaker-u1-front-door" fill="#26282b" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="275.38" y="458.81" width="1129.23" height="1195.28" fill="#9da0a3"/>
+<rect x="295.38" y="1249.98" width="1089.23" height="248.89" id="snapmaker-u1-front-bed" fill="#3a3c3f"/>
+<rect x="1400" y="934.72" width="70.62" height="276.54" rx="10" id="snapmaker-u1-front-handle" fill="#0b0c0e" stroke="#4a4d52" stroke-width="2"/>
+<rect x="1087.69" y="77.43" width="382.31" height="259.95" rx="8" id="snapmaker-u1-front-screen" fill="#17181a" stroke="#000"/>
+<text x="199.23" y="132.74" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="56" fill="#3a3c3f" text-anchor="start">snapmaker</text>
+</svg>

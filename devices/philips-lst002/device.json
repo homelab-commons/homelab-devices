@@ -1,0 +1,85 @@
+{
+  "manufacturer": "Philips",
+  "model": "Hue Lightstrip Plus",
+  "part_number": "LST002",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 2000,
+    "depth": 5,
+    "height": 15
+  },
+  "other-ports": [
+    {
+      "name": "strip",
+      "type": "other",
+      "description": "connector for the light strip"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "Zigbee2MQTT picture of the kit, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "size of the controller, about 80 x 35 x 20 mm, derived from the pins of the Euro plug beside it",
+        "the strip is shortened; its full length is 2000 mm"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "strip"
+      ],
+      "basis": "Zigbee2MQTT picture of the kit, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "size of the controller, about 80 x 35 x 20 mm, derived from the pins of the Euro plug beside it",
+        "shape and contacts of the socket, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [
+    "DC input of the controller: no picture shows it and no source gives the voltage"
+  ],
+  "notes": [
+    "The size given is that of the strip, from a listing of the same product family",
+    "The maker gives no size for the controller",
+    "Pictures show two different controllers; drawn is the one in the picture named LST002",
+    "The power adapter is not drawn",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-lightstrip-plus-india-base/7190155I8",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/915005106701.png",
+      "used_for": "controller",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips product picture",
+      "url": "https://assets.signify.com/is/image/Signify/17091301f6_d2_?wid=1500&fmt=jpg",
+      "used_for": "kit",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips product picture",
+      "url": "https://assets.signify.com/is/image/Signify/17091301fa_d4_?wid=1500&fmt=jpg",
+      "used_for": "strip",
+      "seen": "2026-12-23"
+    }
+  ]
+}

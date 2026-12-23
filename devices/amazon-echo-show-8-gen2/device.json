@@ -1,0 +1,109 @@
+{
+  "manufacturer": "Amazon",
+  "model": "Echo Show 8 (2nd generation)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 200,
+    "depth": 99,
+    "height": 135
+  },
+  "weight": 1037,
+  "weight_unit": "g",
+  "other-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "connector": "barrel",
+      "description": "power input; no source gives the voltage"
+    },
+    {
+      "name": "micro-usb",
+      "type": "other",
+      "connector": "usb-micro-b"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "distances: read from a photo with slight perspective",
+        "content of the screen"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "micro-usb"
+      ],
+      "basis": "photo taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the ports, after a picture taken at an angle",
+        "width of the port recess, after the Echo Show 5",
+        "look of the power socket: a plug covers it in the photo"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "photo taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "lean and outline: the photo's proportions do not match the size and are stretched to it"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Tech Advisor gives 200 x 135 x 99 mm; other listings give a height of up to 137 mm",
+    "The weight comes from shop listings read in a search result",
+    "The buttons on the top are not drawn",
+    "The power socket is listed under the other ports, because no source gives its voltage"
+  ],
+  "sources": [
+    {
+      "what": "Tech Advisor review",
+      "url": "https://www.techadvisor.com/article/722388/echo-show-8-2021-2nd-gen-review.html",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in an Android Central review",
+      "url": "https://cdn.mos.cms.futurecdn.net/BJmcA2zPCbG6KGaWfPNUtZ-2048-80.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in an Android Central review",
+      "url": "https://cdn.mos.cms.futurecdn.net/TUUkvua9dveaDWV3vVYwXH.jpg",
+      "used_for": "left side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in the Tech Advisor review",
+      "url": "https://images.techadvisor.com/cmsdata/reviews/3805625/amazon_echo_show_8_review_rear_thumb.jpg",
+      "used_for": "rear, ports",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "iFixit photo of the underside",
+      "url": "https://guide-images.cdn.ifixit.com/igi/A42yxFCW6uxivLsY.large",
+      "used_for": "place of the port recess",
+      "seen": "2026-12-23"
+    }
+  ]
+}

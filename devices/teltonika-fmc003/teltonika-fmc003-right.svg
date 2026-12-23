@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 108 276.8" width="27mm" height="69.2mm" role="img" aria-label="Teltonika FMC003, right side">
+<title>Teltonika FMC003, right side</title>
+<defs></defs>
+<g id="teltonika-fmc003-right-port-obd" class="port" data-port="obd" data-type="other" data-voltage="10-30 V DC"><title>obd, other, 10-30 V DC</title><rect x="16" y="0" width="68" height="65.2" rx="3" fill="#1f2123" stroke="#0b0c0e"/><rect x="16" y="0" width="68" height="61.2" rx="2.5" id="teltonika-fmc003-right-port-obd-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<rect x="1.5" y="61.2" width="97" height="207.6" rx="6" id="teltonika-fmc003-right-case" fill="#2b2d30" stroke="#0b0c0e" stroke-width="1.2"/>
+<rect x="0" y="86.62" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="94" y="86.62" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="0" y="129.38" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="94" y="129.38" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="0" y="172.13" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="94" y="172.13" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="0" y="212.85" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="94" y="212.85" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="0" y="245.43" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<rect x="94" y="245.43" width="6" height="10" rx="1" fill="#3a3d41" stroke="#0b0c0e" stroke-width="0.7"/>
+<path d="M12 144 L60 138 L60 252 L12 252 Z" fill="#26282b" stroke="#0b0c0e" stroke-width="0.8"/>
+<path d="M24.0 192.0 l30 -20" stroke="#0b0c0e" stroke-width="4"/>
+<path d="M24.0 204.0 l30 -20" stroke="#0b0c0e" stroke-width="4"/>
+<path d="M24.0 216.0 l30 -20" stroke="#0b0c0e" stroke-width="4"/>
+<path d="M24.0 228.0 l30 -20" stroke="#0b0c0e" stroke-width="4"/>
+<path d="M24.0 240.0 l30 -20" stroke="#0b0c0e" stroke-width="4"/>
+</svg>

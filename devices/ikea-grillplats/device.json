@@ -1,0 +1,91 @@
+{
+  "manufacturer": "IKEA",
+  "model": "GRILLPLATS",
+  "category": "power",
+  "netbox": null,
+  "size_mm": {
+    "width": 60,
+    "depth": 90,
+    "height": 50
+  },
+  "weight": 120,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "plug",
+      "type": "ita-ef",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240,
+      "amperage": 16,
+      "description": "fixed Schuko plug"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "socket",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240,
+      "amperage": 16,
+      "power_port": "plug",
+      "description": "3680 W at most, motors 300 W"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "socket"
+      ],
+      "basis": "maker's product picture, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "outline and parts of the socket, after a picture taken at an angle"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "plug"
+      ],
+      "basis": "maker's manual",
+      "accuracy": "partial",
+      "estimated": [
+        "measured on a line drawing",
+        "IKEA rounds the size to full centimetres"
+      ]
+    }
+  },
+  "missing": [
+    "Rear with the Schuko plug seen head-on"
+  ],
+  "missing_sides": [
+    "rear"
+  ],
+  "notes": [
+    "IKEA rounds the size to full centimetres; the depth is taken as that with the plug, which fits the drawing in the manual"
+  ],
+  "sources": [
+    {
+      "what": "IKEA product page",
+      "url": "https://www.ikea.com/de/en/p/grillplats-plug-smart-60604238/",
+      "used_for": "size, weight, power, front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/de/en/manuals/grillplats-plug-smart__AA-2692575-1-100.pdf",
+      "used_for": "side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "manufacturer": "Sonos",
+  "model": "Play:3",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 268,
+    "depth": 160,
+    "height": 132
+  },
+  "weight": 2600,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "ethernet",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45",
+      "drawn": false
+    },
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "amperage": 2,
+      "description": "no source shows the type of the socket",
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances"
+      ]
+    },
+    "top": {
+      "title": "top",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "curve of the edges",
+        "buttons: the picture is small"
+      ]
+    }
+  },
+  "missing": [
+    "Ethernet and power socket: no source shows their positions"
+  ],
+  "missing_sides": [
+    "rear"
+  ],
+  "notes": [
+    "Rear with the ports not drawn, no straight picture",
+    "Drawn lying; the speaker can also stand upright",
+    "The front is drawn in graphite, the top in white: the pictures show these colours"
+  ],
+  "sources": [
+    {
+      "what": "Sonos user guide",
+      "url": "https://www.sonos.com/pdfs/productguides/en-us/play3guide.pdf",
+      "used_for": "size, weight, power, Ethernet",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos product picture",
+      "url": "https://media.sonos.com/images/znqtjj88/production/8d893adbf30d52533bab057dd6a7b50287f73c2d-638x426.png?w=1600&fm=png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture of the buttons",
+      "url": "https://media.sonos.com/images/znqtjj88/production/b3fb5234ceddb6a7ecb7c0289792885517254c79-638x426.png?w=1600&fm=png",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    }
+  ]
+}

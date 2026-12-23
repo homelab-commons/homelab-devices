@@ -1,0 +1,116 @@
+{
+  "manufacturer": "IKEA",
+  "model": "ASKVADER on/off switch",
+  "part_number": "E1836",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 67,
+    "depth": 53,
+    "height": 31
+  },
+  "power-ports": [
+    {
+      "name": "input",
+      "type": "other",
+      "supply": "ac",
+      "voltage_min": 230,
+      "voltage_max": 230,
+      "description": "ASKVADER system connector, male"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "output",
+      "type": "other",
+      "supply": "ac",
+      "voltage_min": 230,
+      "voltage_max": 230,
+      "amperage": 10,
+      "description": "ASKVADER system connector, female"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's pictures, taken at an angle, and connecting drawings",
+      "accuracy": "approximate",
+      "estimated": [
+        "which size runs between the connectors, and whether it includes the plug",
+        "places and sizes of button and connectors, after pictures taken at an angle"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "input"
+      ],
+      "basis": "maker's pictures, taken at an angle, and connecting drawings",
+      "accuracy": "approximate",
+      "estimated": [
+        "which size runs between the connectors, and whether it includes the plug",
+        "places and sizes of button and connectors, after pictures taken at an angle"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "output"
+      ],
+      "basis": "maker's pictures, taken at an angle, and connecting drawings",
+      "accuracy": "approximate",
+      "estimated": [
+        "which size runs between the connectors, and whether it includes the plug",
+        "places and sizes of button and connectors, after pictures taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The connectors belong to IKEA's ASKVADER system",
+    "No straight pictures of the button face and the ends",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://web.archive.org/web/20221127233700/https://www.ikea.com/nl/nl/p/askvader-aan-uitknop-50463880/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/nl/nl/images/products/askvader-aan-uitknop__0952458_pe801799_s5.jpg",
+      "used_for": "top and input",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/nl/nl/images/products/askvader-aan-uitknop__0976424_pe813204_s5.jpg",
+      "used_for": "output",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/se/en/manuals/askvaeder-on-off-switch__AA-2248157-3-2.pdf",
+      "used_for": "voltage and current",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA assembly instructions",
+      "url": "https://www.ikea.com/nl/nl/assembly_instructions/askvader-aan-uitknop__AA-2248628-2-2.pdf",
+      "used_for": "connecting",
+      "seen": "2026-12-23"
+    }
+  ]
+}

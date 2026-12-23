@@ -1,0 +1,130 @@
+{
+  "manufacturer": "GreenWave Reality",
+  "model": "PowerNode 6",
+  "part_number": "NP240 / NP242",
+  "category": "power",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "power-ports": [
+    {
+      "name": "input",
+      "type": "ita-ef",
+      "supply": "ac",
+      "voltage_min": 250,
+      "voltage_max": 250,
+      "amperage": 10,
+      "maximum_draw": 2400,
+      "description": "fixed cord",
+      "drawn": false
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "output1",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 250,
+      "voltage_max": 250,
+      "power_port": "input",
+      "description": "10 A for all outputs together"
+    },
+    {
+      "name": "output2",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 250,
+      "voltage_max": 250,
+      "power_port": "input",
+      "description": "10 A for all outputs together"
+    },
+    {
+      "name": "output3",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 250,
+      "voltage_max": 250,
+      "power_port": "input",
+      "description": "10 A for all outputs together"
+    },
+    {
+      "name": "output4",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 250,
+      "voltage_max": 250,
+      "power_port": "input",
+      "description": "10 A for all outputs together"
+    },
+    {
+      "name": "output5",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 250,
+      "voltage_max": 250,
+      "power_port": "input",
+      "description": "10 A for all outputs together"
+    },
+    {
+      "name": "output6",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 250,
+      "voltage_max": 250,
+      "power_port": "input",
+      "description": "10 A for all outputs together"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top, white",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "output1",
+        "output2",
+        "output3",
+        "output4",
+        "output5",
+        "output6"
+      ],
+      "basis": "pictures taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 415 x 72 mm, derived from the width of the Schuko sockets",
+        "positions of the sockets, the button and the colour wheel, after pictures taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker gives no size",
+    "Voltage and current come from the manual of the sister models NP160 and NP162",
+    "Sides and ends not drawn, no straight picture"
+  ],
+  "sources": [
+    {
+      "what": "Picture of the sockets in a review",
+      "url": "https://www.domo-blog.fr/wp-content/uploads/2015/05/prise-greenwave.jpg",
+      "used_for": "sockets, colours",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Picture of the button end in a review",
+      "url": "https://www.domo-blog.fr/wp-content/uploads/2015/05/inclusion.jpg",
+      "used_for": "button, colour wheel",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "GreenWave manual for NP160 and NP162",
+      "url": "https://doc.eedomus.com/files/PowerNode_manual_english.pdf",
+      "used_for": "layout, voltage, current",
+      "seen": "2026-12-23"
+    }
+  ]
+}

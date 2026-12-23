@@ -1,0 +1,52 @@
+{
+  "manufacturer": "IKEA",
+  "model": "SOMRIG shortcut button",
+  "part_number": "E2213",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's picture and assembly drawings",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 43 x 20 x 75 mm, derived from the AAA battery in the assembly drawing"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker gives no size",
+    "Battery powered, no ports",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/qa/en/images/products/somrig-shortcut-button-white-smart__1205231_pe906986_s5.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/qa/en/images/products/somrig-shortcut-button-white-smart__1205234_pe906985_s5.jpg",
+      "used_for": "form",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA assembly instructions",
+      "url": "https://www.ikea.com/qa/en/assembly_instructions/somrig-shortcut-button-white-smart__AA-2407191-2-100.pdf",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

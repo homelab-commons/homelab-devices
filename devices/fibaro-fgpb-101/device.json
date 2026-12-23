@@ -1,0 +1,60 @@
+{
+  "manufacturer": "Fibaro",
+  "model": "The Button FGPB-101",
+  "part_number": "FGPB-101",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 46,
+    "depth": 46,
+    "height": 34
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "rings on the cap"
+      ]
+    },
+    "front": {
+      "title": "front",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "profile of cap, neck and base, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Z-Wave; it has no ports",
+    "Sold in several colours; drawn in white"
+  ],
+  "sources": [
+    {
+      "what": "maker's manual",
+      "url": "https://cdn.shopify.com/s/files/1/0269/1088/3897/files/FIBFGPB-101-5.pdf",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "picture by Smart Home Compared",
+      "url": "https://smarthomecompared.com/img/item-types/buttons/fibaro-the-button.webp",
+      "used_for": "top, front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

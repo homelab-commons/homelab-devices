@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 1512 1732" width="378mm" height="433mm" role="img" aria-label="Dreame Bot W10, front">
+<title>Dreame Bot W10, front</title>
+<defs></defs>
+<rect x="0" y="0" width="1500" height="1720" rx="40" id="dreame-bot-w10-front-station" fill="#eeeeed" stroke="#8d9298" stroke-width="3"/>
+<path d="M0 120.4 H1500" stroke="#8d9298" stroke-width="3"/>
+<g id="dreame-bot-w10-front-panel"><circle cx="540" cy="1238.4" r="22" fill="#dcdcda" stroke="#8d9298" stroke-width="3"/><rect x="645" y="1208.4" width="210" height="60" rx="10" fill="#26272a"/><circle cx="960" cy="1238.4" r="22" fill="#dcdcda" stroke="#8d9298" stroke-width="3"/></g>
+<rect x="60" y="1358.8" width="1380" height="361.2" rx="36" id="dreame-bot-w10-front-bay" fill="#c9cacb" stroke="#8d9298" stroke-width="3"/>
+<g id="dreame-bot-w10-front-washboard"><rect x="150" y="1444.8" width="210" height="206.4" rx="20" fill="#8d9298"/><rect x="1140" y="1444.8" width="210" height="206.4" rx="20" fill="#8d9298"/><rect x="450" y="1496.4" width="600" height="137.6" rx="16" fill="#e4e4e3" stroke="#8d9298" stroke-width="3"/></g>
+</svg>

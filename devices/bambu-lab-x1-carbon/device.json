@@ -1,0 +1,108 @@
+{
+  "manufacturer": "Bambu Lab",
+  "model": "X1 Carbon",
+  "category": "3d-printer",
+  "netbox": null,
+  "size_mm": {
+    "width": 389,
+    "depth": 389,
+    "height": 457
+  },
+  "weight": 14130,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "iec-60320-c14",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "filament",
+      "type": "other",
+      "description": "filament tube"
+    },
+    {
+      "name": "bus",
+      "type": "other",
+      "connector": "4-pin",
+      "description": "Bambu Bus, to the AMS"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "distances: read from a photo with slight perspective",
+        "height of the screen above the case",
+        "content of the screen"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "filament",
+        "bus",
+        "power"
+      ],
+      "basis": "maker's perspective drawing and a photo that cuts off the edges",
+      "accuracy": "partial",
+      "estimated": [
+        "scale: taken from the width of the rear panel in the drawing",
+        "look of the bus socket: a plug covers it in the photo",
+        "power socket and switch: the photo shows only their upper edge"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The height is taken to be that of the case; whether it includes the screen is not confirmed",
+    "The filament buffer that connects the AMS hangs on the rear and is not drawn",
+    "The slot for a microSD card is behind the screen"
+  ],
+  "sources": [
+    {
+      "what": "Bambu Lab quick start guide",
+      "url": "https://cdn1.bambulab.com/documentation/Quick%20Start%20Guide%20for%20X1-Carbon%20Combo.pdf",
+      "used_for": "size, weight, ports, power, rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo on a page of PolyU",
+      "url": "https://www.polyu.edu.hk/u3dp/u3dp/-/media/department/u3dp/content/facilities/bambu_x1c.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Bambu Lab wiki, labelled view",
+      "url": "https://wiki.bambulab.com/glossary/x1_series_glossary_front_view.jpg",
+      "used_for": "names of the parts",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in the Bambu Lab blog",
+      "url": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2022/05/back-1.jpg",
+      "used_for": "distances on the rear",
+      "seen": "2026-12-23"
+    }
+  ]
+}

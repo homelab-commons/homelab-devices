@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 444 242" width="111mm" height="60.5mm" role="img" aria-label="Fibaro The Button FGPB-101, all views">
+<title>Fibaro The Button FGPB-101, all views</title>
+<svg x="0" y="0" width="192" height="192" viewBox="-4 -4 192 192"><defs></defs><circle cx="92" cy="92" r="92" id="fibaro-fgpb-101-top-case" fill="#f4f4f3" stroke="#b9bcc0" stroke-width="1.2"/><circle cx="92" cy="92" r="70" fill="#fbfbfb" stroke="#e1e3e5" stroke-width="1.2"/></svg>
+<text x="96" y="212" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="middle">top</text>
+<svg x="232" y="48" width="192" height="144" viewBox="-4 -4 192 144"><defs></defs><path d="M31 96H153L164 120Q158 136 92 136T20 120Z" fill="#f4f4f3" stroke="#b9bcc0" stroke-width="1.2"/><rect x="40" y="72" width="104" height="26" fill="#d8dadd" stroke="#b9bcc0" stroke-width="1.2"/><path d="M0 46C0 18 40 0 92 0S184 18 184 46C184 68 144 80 92 80S0 68 0 46Z" id="fibaro-fgpb-101-front-case" fill="#fbfbfb" stroke="#b9bcc0" stroke-width="1.2"/></svg>
+<text x="328" y="212" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="middle">front</text>
+</svg>

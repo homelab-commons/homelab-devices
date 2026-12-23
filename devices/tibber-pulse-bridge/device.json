@@ -1,0 +1,74 @@
+{
+  "manufacturer": "Tibber",
+  "model": "Pulse Bridge",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 42,
+    "depth": 70,
+    "height": 42
+  },
+  "weight": 40,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "mains",
+      "type": "ita-c",
+      "supply": "ac",
+      "voltage_min": 90,
+      "voltage_max": 254,
+      "description": "fixed Euro plug"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's manual",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "top": {
+      "title": "top, plug at the rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "mains"
+      ],
+      "basis": "maker's manual",
+      "accuracy": "partial",
+      "estimated": [
+        "measured on a line drawing; its length is about 3 % shorter than the stated size"
+      ]
+    }
+  },
+  "missing": [
+    "Rear with the Euro plug seen head-on"
+  ],
+  "missing_sides": [
+    "rear"
+  ],
+  "notes": [
+    "The depth is taken as that with the plug, as in the drawing; the manual does not say it",
+    "The manual is for the model TJH02",
+    "The flash in the logo is left out"
+  ],
+  "sources": [
+    {
+      "what": "Tibber manual",
+      "url": "https://www.memodo.de/mwdownloads/296493ccf3c95ac6a563f9e019efb44d",
+      "used_for": "size, weight, voltage, front, top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Tibber shop picture",
+      "url": "https://tibber-store.twic.pics/product_images/media/3/7/a/6/37a6eb1340bae78c594aaf196d28209e231e79d0_Bridge___Image_2.png",
+      "used_for": "colours",
+      "seen": "2026-12-23"
+    }
+  ]
+}

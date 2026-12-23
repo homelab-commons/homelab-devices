@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 312 396" width="78mm" height="99mm" role="img" aria-label="Shelly Flood Gen4, front">
+<title>Shelly Flood Gen4, front</title>
+<defs><linearGradient id="shelly-flood-gen4-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f6f6"/><stop offset="1" stop-color="#ebebec"/></linearGradient></defs>
+<rect x="8" y="40" width="288" height="348" rx="34" fill="#dcdee0" stroke="#b9bcbf"/>
+<path d="M122.0 383 Q152.0 348 182.0 383 V388 H122.0 Z" id="shelly-flood-gen4-front-cable-inlet" fill="#d5d8dc" stroke="#b9bcbf"/>
+<path d="M34 0 H270 Q304 0 304 34 V350 Q304 382 270 382 H180.0 Q164.0 381 162.0 372 H142.0 Q140.0 381 124.0 382 H34 Q0 382 0 350 V34 Q0 0 34 0 Z" id="shelly-flood-gen4-front-case" fill="url(#shelly-flood-gen4-front-body)" stroke="#b9bcbf" stroke-width="1.2"/>
+<circle cx="152" cy="188.8" r="12" fill="none" stroke="#d0d3d8"/>
+<circle cx="152" cy="286.4" r="24" fill="#f6f6f6" stroke="#d0d3d8"/>
+<circle cx="152" cy="286.4" r="21.5" id="shelly-flood-gen4-front-button" fill="#dcdcd8" stroke="#c4c7ca"/>
+</svg>

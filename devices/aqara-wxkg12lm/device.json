@@ -1,0 +1,45 @@
+{
+  "manufacturer": "Aqara",
+  "model": "wireless mini switch WXKG12LM",
+  "part_number": "WXKG12LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 45 x 12 x 45 mm, derived from the WXKG11LM, which looks like the same case",
+        "positions and sizes of the parts, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "The maker gives no size",
+    "The difference to the WXKG11LM is not reliable from outside; the model is on the back",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "Blakadder device picture",
+      "url": "https://zigbee.blakadder.com/assets/images/devices/Aqara_WXKG12LM.webp",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

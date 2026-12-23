@@ -1,0 +1,59 @@
+{
+  "manufacturer": "IKEA",
+  "model": "FYRTUR roller blind",
+  "part_number": "E1757",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 1243,
+    "depth": null,
+    "height": 1950
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's dimension drawing and straight product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "heights of cassette, roller, brackets and bar, after the picture; the drawing is not to scale in height"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn is the blind with 120 cm fabric width; other widths exist",
+    "The maker gives no depth",
+    "Powered by a removable battery, no ports",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://www.ikea.com/ma/en/p/fyrtur-block-out-roller-blind-smart-wireless-battery-operated-grey-20408178/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/ma/en/images/products/fyrtur-block-out-roller-blind-smart-wireless-battery-operated-grey__0595179_pe675959_s5.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/ma/en/images/products/fyrtur-block-out-roller-blind-smart-wireless-battery-operated-grey__1025797_pe834148_s5.jpg",
+      "used_for": "widths and length",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA assembly instructions",
+      "url": "https://www.ikea.com/ma/en/assembly_instructions/fyrtur-block-out-roller-blind-smart-wireless-battery-operated-grey__AA-2104463-8-100.pdf",
+      "used_for": "parts",
+      "seen": "2026-12-23"
+    }
+  ]
+}

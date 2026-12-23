@@ -1,0 +1,99 @@
+{
+  "manufacturer": "Tuya",
+  "model": "TS0121 smart plug",
+  "category": "power",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "power-ports": [
+    {
+      "name": "plug",
+      "type": "ita-ef",
+      "supply": "ac",
+      "voltage_min": 230,
+      "voltage_max": 230,
+      "amperage": 16,
+      "description": "fixed Schuko plug"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "socket",
+      "type": "ita-f",
+      "supply": "ac",
+      "voltage_min": 230,
+      "voltage_max": 230,
+      "amperage": 16,
+      "power_port": "plug"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "socket"
+      ],
+      "basis": "pictures of the sister model TS011F and of the EU version, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 50 x 50 x 84 mm, derived from the sister model TS011F",
+        "parts of the socket, after pictures taken at an angle"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "plug"
+      ],
+      "basis": "picture of the Lonsonho version, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 50 x 50 x 84 mm, derived from the sister model TS011F",
+        "parts of the plug, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker gives no size",
+    "Several cases are sold under this model name; the drawing shows the EU version, there is also a UK one with 10 A",
+    "No source gives the voltage; 230 V is the usual mains voltage for this socket",
+    "The button is on one side of the case, which is not drawn"
+  ],
+  "sources": [
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/TS0121_plug.png",
+      "used_for": "case",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Blakadder picture of the Lonsonho version",
+      "url": "https://zigbee.blakadder.com/assets/images/devices/Lonsonho_TS0121.webp",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Review of the sister model TS011F",
+      "url": "https://smarthomescene.com/reviews/tuya-zigbee-16a-smart-plug-review/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Picture of the sister model TS011F",
+      "url": "https://smarthomescene.com/wp-content/uploads/2022/02/Tuya-TS011F-plug-768x432.jpg",
+      "used_for": "socket",
+      "seen": "2026-12-23"
+    }
+  ]
+}

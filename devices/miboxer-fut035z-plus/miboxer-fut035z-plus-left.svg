@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 152 76" width="38mm" height="19mm" role="img" aria-label="MiBoxer FUT035Z+, left side">
+<title>MiBoxer FUT035Z+, left side</title>
+<defs></defs>
+<rect x="0" y="0" width="144" height="68" rx="3" id="miboxer-fut035z-plus-left-case" fill="#f4f4f1" stroke="#b9bcbf" stroke-width="1.5"/>
+<g id="miboxer-fut035z-plus-left-port-v-plus-in" class="port" data-port="v-plus-in" data-type="hardwired" data-voltage="12-24 V DC"><title>v-plus-in, hardwired, 12-24 V DC</title><rect x="26.12" y="25" width="14" height="18" fill="#0b0c0e"/><rect x="28.12" y="31" width="10" height="9" fill="#4f9d5d"/><rect x="26.12" y="25" width="14" height="18" rx="2.5" id="miboxer-fut035z-plus-left-port-v-plus-in-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<g id="miboxer-fut035z-plus-left-port-v-minus-in" class="port" data-port="v-minus-in" data-type="hardwired" data-voltage="12-24 V DC"><title>v-minus-in, hardwired, 12-24 V DC</title><rect x="46.28" y="25" width="14" height="18" fill="#0b0c0e"/><rect x="48.28" y="31" width="10" height="9" fill="#4f9d5d"/><rect x="46.28" y="25" width="14" height="18" rx="2.5" id="miboxer-fut035z-plus-left-port-v-minus-in-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<g id="miboxer-fut035z-plus-left-port-dc" class="port" data-port="dc" data-type="other" data-voltage="12-24 V DC"><title>dc, other, 12-24 V DC</title><circle cx="97.92" cy="34" r="13" fill="#8d9298" stroke="#17181a"/><circle cx="97.92" cy="34" r="9.1" fill="#0b0c0e"/><circle cx="97.92" cy="34" r="2.86" fill="#d9b45b"/><rect x="82.92" y="19" width="30" height="30" rx="2.5" id="miboxer-fut035z-plus-left-port-dc-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

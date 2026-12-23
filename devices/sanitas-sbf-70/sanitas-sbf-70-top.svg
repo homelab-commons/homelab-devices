@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 1216 1216" width="304mm" height="304mm" role="img" aria-label="Sanitas SBF 70, top">
+<title>Sanitas SBF 70, top</title>
+<defs></defs>
+<rect x="0" y="0" width="1200" height="1200" rx="60" id="sanitas-sbf-70-top-glass" fill="#b7bec4" stroke="#7d848a" stroke-width="4"/>
+<rect x="50" y="340" width="120" height="520" rx="40" id="sanitas-sbf-70-top-electrode-left" fill="#e4e7ea" stroke="#8d9298" stroke-width="3"/>
+<rect x="1030" y="340" width="120" height="520" rx="40" id="sanitas-sbf-70-top-electrode-right" fill="#e4e7ea" stroke="#8d9298" stroke-width="3"/>
+<rect x="400" y="80" width="400" height="260" rx="20" id="sanitas-sbf-70-top-display" fill="#17181a"/>
+<rect x="430" y="105" width="340" height="210" fill="#d9e2dc"/>
+<text x="600" y="200" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="76" fill="#17181a" text-anchor="middle">62.4 kg</text>
+<text x="600" y="290" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="70" fill="#17181a" text-anchor="middle">26.8 %</text>
+<text x="600" y="395" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" fill="#3a3d41" text-anchor="middle" font-weight="bold">sanitas</text>
+<text x="600" y="470" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" fill="#3a3d41" text-anchor="middle">healthcoach</text>
+</svg>

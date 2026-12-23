@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 2056 2136" width="514mm" height="534mm" role="img" aria-label="IKEA STARKVIND air purifier (E2007), front">
+<title>IKEA STARKVIND air purifier (E2007), front</title>
+<defs></defs>
+<g id="ikea-starkvind-e2007-front-stand"><path d="M500 1692 L220 2112 H410 L630 1832" fill="none" stroke="#d9dadb" stroke-width="30" stroke-linejoin="round"/><path d="M1540 1692 L1820 2112 H1630 L1410 1832" fill="none" stroke="#d9dadb" stroke-width="30" stroke-linejoin="round"/></g>
+<circle cx="1020" cy="1032" r="1000" id="ikea-starkvind-e2007-front-case" fill="#b9b5b2" stroke="#a9aaac" stroke-width="4"/>
+<rect x="980" y="0" width="80" height="40" rx="10" id="ikea-starkvind-e2007-front-knob" fill="#e8e8e6" stroke="#a9aaac" stroke-width="3"/>
+<g id="ikea-starkvind-e2007-front-clips"><rect x="184" y="361" width="140" height="56" rx="14" fill="#f1f1ef" stroke="#a9aaac" stroke-width="3" transform="rotate(-40 254 389)"/><rect x="184" y="1647" width="140" height="56" rx="14" fill="#f1f1ef" stroke="#a9aaac" stroke-width="3" transform="rotate(40 254 1675)"/><rect x="1716" y="361" width="140" height="56" rx="14" fill="#f1f1ef" stroke="#a9aaac" stroke-width="3" transform="rotate(40 1786 389)"/><rect x="1716" y="1647" width="140" height="56" rx="14" fill="#f1f1ef" stroke="#a9aaac" stroke-width="3" transform="rotate(-40 1786 1675)"/></g>
+</svg>
