@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 1258.4 913.62" width="314.6mm" height="228.4mm" role="img" aria-label="Apple MacBook Pro (14-inch, 2021), front, lid open">
+<title>Apple MacBook Pro (14-inch, 2021), front, lid open</title>
+<defs><linearGradient id="apple-macbook-pro-14-2021-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3c5ca"/><stop offset="1" stop-color="#5f6166"/></linearGradient><linearGradient id="apple-macbook-pro-14-2021-front-picture" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33415c"/><stop offset="1" stop-color="#0f141f"/></linearGradient></defs>
+<path d="M68.77 897.95 L143.77 897.95 L134.77 905.62 L77.77 905.62 Z" fill="#1d1e20"/>
+<path d="M1106.63 897.95 L1181.63 897.95 L1172.63 905.62 L1115.63 905.62 Z" fill="#1d1e20"/>
+<path d="M0 854.19 V34 Q0 0 34 0 H1216.4 Q1250.4 0 1250.4 34 V854.19 Z" fill="#08090a" stroke="#92949a" stroke-width="3"/>
+<path d="M19.58 807.49 V33.58 q0 -14 14 -14 H1216.82 q14 0 14 14 V807.49 Z" id="apple-macbook-pro-14-2021-front-screen" fill="url(#apple-macbook-pro-14-2021-front-picture)"/>
+<path d="M551.38 18.58 H699.02 V39.17 q0 6 -6 6 H557.38 q-6 0 -6 -6 Z" fill="#08090a"/>
+<circle cx="625.2" cy="27.12" r="3" id="apple-macbook-pro-14-2021-front-camera" fill="#1c2430"/>
+<path d="M0 854.19 H1250.4 v18.76 q0 26 -26 26 H26 q-26 0 -26 -26 Z" id="apple-macbook-pro-14-2021-front-case" fill="url(#apple-macbook-pro-14-2021-front-body)" stroke="#5f6166" stroke-width="1"/>
+<path d="M515.2 854.19 h220 q-1 11 -12 11 h-196 q-11 0 -12 -11 Z" fill="#c3c5ca" stroke="#5f6166" stroke-width="1"/>
+</svg>

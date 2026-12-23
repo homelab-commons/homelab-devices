@@ -1,0 +1,60 @@
+{
+  "manufacturer": "X-Sense",
+  "model": "XH02-M",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 111,
+    "depth": 111,
+    "height": 44.1
+  },
+  "weight": 135,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's manual drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "colours",
+        "the face has few measurable details"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's manual drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "colours",
+        "the face has few measurable details"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Built-in battery",
+    "Radio: 868 MHz"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://asset.conrad.com/media10/add/160267/c1/-/en/003451257DS00/datenblatt-3451257-x-sense-xh02-m-hitzemelder-b-x-h-x-t-111-x-441-x-111-mm.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's manual at a retailer",
+      "url": "https://fireprotectiononline.co.uk/files/attachments/19214/XH02-M-User-Manual.pdf",
+      "used_for": "front, right side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

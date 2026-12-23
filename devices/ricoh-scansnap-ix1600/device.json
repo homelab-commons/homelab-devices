@@ -1,0 +1,95 @@
+{
+  "manufacturer": "Ricoh",
+  "model": "ScanSnap iX1600",
+  "category": "printer-scanner",
+  "netbox": null,
+  "size_mm": {
+    "width": 292,
+    "depth": 161,
+    "height": 152
+  },
+  "weight": 3400,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 16,
+      "voltage_max": 16,
+      "connector": "barrel",
+      "description": "through the supplied AC adapter"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "usb-b",
+      "type": "usb-b",
+      "speed_mbps": 5000,
+      "description": "USB 3.2 Gen 1, behind a sliding cover"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front, closed",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "heights of the lid, the slot and the tray"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-b",
+        "power"
+      ],
+      "basis": "maker's manual drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "distances: read from a small drawing",
+        "look of the two sockets"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The manual uses the same drawing for the iX1500",
+    "No maker's source gives the adapter's voltage; 16 V is that of replacement adapters sold for this model",
+    "Open, the scanner measures 292 x 494 x 293 mm",
+    "Also connects by Wi-Fi with 2.4 and 5 GHz"
+  ],
+  "sources": [
+    {
+      "what": "Ricoh specifications",
+      "url": "https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_specification.html?model=ix1600",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Ricoh manual, drawing of the rear",
+      "url": "https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/images/Hard_back_ix1500.png",
+      "used_for": "outline, rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Ricoh product picture",
+      "url": "https://www.pfu.ricoh.com/global/scanners/images/v5/mainvisual_ix1600_tcm100-5372334_tcm100-2750227-32.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Ricoh brochure",
+      "url": "https://origin.pfultd.com/downloads/IMAGE/catalog/ScanSnap_iX1400_1600_Brochure_202401.pdf",
+      "used_for": "USB, Wi-Fi",
+      "seen": "2026-12-23"
+    }
+  ]
+}

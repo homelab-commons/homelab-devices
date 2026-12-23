@@ -1,0 +1,85 @@
+{
+  "manufacturer": "Seeed Studio",
+  "model": "XIAO Smart IR Mate",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 65,
+    "depth": 65,
+    "height": 19
+  },
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "description": "power and flashing"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product pictures",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "maker's product pictures",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture shows the case about 2 mm higher than the stated 19 mm; heights are scaled to 19 mm"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The sources give no voltage or current; 5 V is the USB default"
+  ],
+  "sources": [
+    {
+      "what": "Seeed picture with dimensions",
+      "url": "https://files.seeedstudio.com/wiki/XIAO_IR_MATE/6-109990586-XIAO-Smart-IR-Mate.jpg",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Seeed picture of the top",
+      "url": "https://files.seeedstudio.com/wiki/XIAO_IR_MATE/2-109990586-XIAO-Smart-IR-Mate.jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Seeed picture of the USB side",
+      "url": "https://files.seeedstudio.com/wiki/XIAO_IR_MATE/5-109990586-XIAO-Smart-IR-Mate.jpg",
+      "used_for": "rear, port",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Seeed wiki",
+      "url": "https://wiki.seeedstudio.com/XIAO_IR_Mate_Smart_IR_Remote/",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    }
+  ]
+}

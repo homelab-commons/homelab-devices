@@ -1,0 +1,118 @@
+{
+  "manufacturer": "Apple",
+  "model": "MacBook Pro (14-inch, M3 Pro, Nov 2023)",
+  "category": "computer",
+  "netbox": null,
+  "size_mm": {
+    "width": 312.6,
+    "depth": 221.2,
+    "height": 15.5
+  },
+  "weight": 1610,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "type": "ieee802.11ax",
+      "drawn": false,
+      "description": "Wi-Fi 6E"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "magsafe",
+      "type": "other",
+      "supply": "dc",
+      "voltage_min": 5.2,
+      "voltage_max": 20.5,
+      "connector": "magsafe 3",
+      "description": "USB Power Delivery"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "usb-c-left-rear",
+      "type": "usb-c",
+      "speed_mbps": 40000,
+      "description": "Thunderbolt 4, charging, DisplayPort"
+    },
+    {
+      "name": "usb-c-left-front",
+      "type": "usb-c",
+      "speed_mbps": 40000,
+      "description": "Thunderbolt 4, charging, DisplayPort"
+    },
+    {
+      "name": "headphones",
+      "type": "audio-3.5mm"
+    },
+    {
+      "name": "usb-c-right",
+      "type": "usb-c",
+      "speed_mbps": 40000,
+      "description": "Thunderbolt 4, charging, DisplayPort"
+    },
+    {
+      "name": "hdmi",
+      "type": "hdmi"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front, lid open",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the lid stands upright and is widened to the case, because the picture is in perspective",
+        "picture on the screen"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "magsafe",
+        "usb-c-left-rear",
+        "usb-c-left-front",
+        "headphones"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c-right",
+        "hdmi"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn in space black; also sold in silver",
+    "In Apple's pictures the case is 15 mm high without and 16.7 mm with the feet; the specifications say 15.5 mm",
+    "The MagSafe voltages are those of Apple's 96 W adapter",
+    "The slot on the right side is for SDXC cards"
+  ],
+  "sources": [
+    {
+      "what": "Apple technical specifications",
+      "url": "https://support.apple.com/en-us/117736",
+      "used_for": "size, weight, ports, all views",
+      "seen": "2026-12-23"
+    }
+  ]
+}

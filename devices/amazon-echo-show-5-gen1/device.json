@@ -1,0 +1,119 @@
+{
+  "manufacturer": "Amazon",
+  "model": "Echo Show 5 (1st generation)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 148,
+    "depth": 73,
+    "height": 86
+  },
+  "weight": 14.5,
+  "weight_unit": "oz",
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 1.25,
+      "connector": "barrel",
+      "description": "supplied adapter: 12 V, 1.25 A"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "micro-usb",
+      "type": "other",
+      "connector": "usb-micro-b"
+    },
+    {
+      "name": "audio-out",
+      "type": "audio-3.5mm",
+      "description": "audio output"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "distances: read from a photo with slight perspective",
+        "content of the screen"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "micro-usb",
+        "audio-out"
+      ],
+      "basis": "photo taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "look of the power socket: a plug covers it in the photo"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "distances: read from a photo with slight perspective"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The voltage comes from shop listings of the original adapter, not from Amazon",
+    "Only the 1st generation has the 3.5 mm socket"
+  ],
+  "sources": [
+    {
+      "what": "iFixit device page",
+      "url": "https://www.ifixit.com/Device/Amazon_Echo_Show_5",
+      "used_for": "size, weight, generation",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in a TechRadar review",
+      "url": "https://cdn.mos.cms.futurecdn.net/gY7hvZCPEs6E2FQxFcG9sX.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in a TechRadar review",
+      "url": "https://cdn.mos.cms.futurecdn.net/NSADwds5EhZMiKpV8jApnY.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in a TechRadar review",
+      "url": "https://cdn.mos.cms.futurecdn.net/tYUZyQsG7ddjD2rEfFLhKY.jpg",
+      "used_for": "left side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "shop listings of the original 15 W adapter",
+      "url": null,
+      "note": "read in a search result, not opened",
+      "used_for": "supply voltage",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "manufacturer": "Xiaomi",
+  "model": "Mi Temperature and Humidity Monitor 2 LYWSD03MMC",
+  "part_number": "LYWSD03MMC",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 43,
+    "depth": 12.5,
+    "height": 43
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Bluetooth; it has no ports",
+    "The model number LYWSD03MMC is assumed; check the label inside the battery cover"
+  ],
+  "sources": [
+    {
+      "what": "Xiaomi product picture",
+      "url": "https://i02.appmifile.com/540_operator_sg/30/06/2021/e16eb0570f3712376f4234988faf5481.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi specifications",
+      "url": "https://www.mi.com/es/product/mi-temperature-and-humidity-monitor-2/specs/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

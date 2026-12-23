@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 396 292" width="99mm" height="73mm" role="img" aria-label="Homematic IP HmIP-eTRV-2, right side">
+<title>Homematic IP HmIP-eTRV-2, right side</title>
+<defs></defs>
+<g id="homematic-ip-hmip-etrv-2-right-nut"><rect x="335" y="39.48" width="54.31" height="131.61" rx="3" fill="#c9ccd0" stroke="#8d9298"/><rect x="337" y="48.08" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="57.48" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="66.89" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="76.29" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="85.69" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="95.09" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="104.49" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="113.89" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="123.29" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="132.69" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="142.09" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="151.49" width="50.31" height="1.6" fill="#80858b"/><rect x="337" y="160.89" width="50.31" height="1.6" fill="#80858b"/></g>
+<path d="M320.61 72.73 H336.96 V157.24 H320.61 Z" fill="#e8e8e6" stroke="#b4b7ba"/>
+<path d="M34.02 42.95 C78.52 11.78 111.23 4.85 170.12 1.39 L268.26 0 Q300.98 1.39 306.21 32.56 L323.88 67.19 V160.7 L306.21 184.95 L291.16 278.46 L58.89 284 L29.44 275 Z" id="homematic-ip-hmip-etrv-2-right-case" fill="#f6f6f4" stroke="#b4b7ba" stroke-width="1.2"/>
+<rect x="140.67" y="0" width="35.99" height="6.93" rx="1.5" fill="#8d9298"/>
+<path d="M30.75 174.56 C124.32 143.39 209.38 94.9 323.88 81.04 M30.75 174.56 Q65.43 219.58 58.89 284" fill="none" stroke="#c9cbcd" stroke-width="1.2"/>
+<path d="M34.02 68.58 Q1.31 74.12 1.31 115.68 V240.36 Q1.31 271.53 29.44 273.61 L34.02 254.21 Z" id="homematic-ip-hmip-etrv-2-right-wheel" fill="#f1f1ef" stroke="#b4b7ba"/>
+</svg>

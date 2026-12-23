@@ -1,0 +1,67 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-SLO",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 52,
+    "depth": 34,
+    "height": 65
+  },
+  "weight": 100,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture's proportions are stretched to the maker's size",
+        "facets and corners"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture's proportions are stretched to the maker's size",
+        "facets and corners"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The pictures show a narrower case than the data sheet's 52 x 65 mm; drawn to the data sheet",
+    "Weight with batteries; two AA batteries (LR6)",
+    "Radio: Homematic IP, 868 MHz"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://homematic-ip.com/sites/default/files/downloads/hmip-slo-151566A0-produktdatenblatt.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Lichtsensor__HmIP_SLO_@@lhis0g_1.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Lichtsensor__HmIP_SLO_@@lhis0g_3.jpg",
+      "used_for": "right side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

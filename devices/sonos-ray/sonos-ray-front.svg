@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 2236 288" width="559mm" height="72mm" role="img" aria-label="Sonos Ray, front">
+<title>Sonos Ray, front</title>
+<defs><linearGradient id="sonos-ray-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#242526"/><stop offset="1" stop-color="#191a1b"/></linearGradient></defs>
+<rect x="0" y="0" width="2228" height="280" rx="134.4" id="sonos-ray-front-case" fill="#2c2d2e" stroke="#0b0c0e" stroke-width="1.5"/>
+<rect x="8" y="8" width="2212" height="264" rx="126" id="sonos-ray-front-grille" fill="url(#sonos-ray-front-body)" stroke="#101112" stroke-width="1.5"/>
+<rect x="1106" y="28" width="16" height="4" rx="2" id="sonos-ray-front-led" fill="#e8eaed"/>
+<text x="1114" y="154" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" fill="#4a4c4e" text-anchor="middle" font-weight="bold" letter-spacing="3">SONOS</text>
+</svg>

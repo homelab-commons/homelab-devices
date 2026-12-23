@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 368 368" width="92mm" height="92mm" role="img" aria-label="X-Sense SBS50 Base Station, top">
+<title>X-Sense SBS50 Base Station, top</title>
+<defs><linearGradient id="x-sense-sbs50-top-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f5"/><stop offset="1" stop-color="#e2e3e6"/></linearGradient></defs>
+<path d="M84 5 Q180.0 -5 276 5 Q348 12 355 84 Q365 180.0 355 276 Q348 348 276 355 Q180.0 365 84 355 Q12 348 5 276 Q-5 180.0 5 84 Q12 12 84 5 Z" id="x-sense-sbs50-top-case" fill="url(#x-sense-sbs50-top-body)" stroke="#a3a8ad" stroke-width="1.2"/>
+<g id="x-sense-sbs50-top-marks"><path d="M75 75 L40 40" stroke="#b4b8bd" stroke-width="3" stroke-linecap="round"/><path d="M75 285 L40 320" stroke="#b4b8bd" stroke-width="3" stroke-linecap="round"/><path d="M285 75 L320 40" stroke="#b4b8bd" stroke-width="3" stroke-linecap="round"/><path d="M285 285 L320 320" stroke="#b4b8bd" stroke-width="3" stroke-linecap="round"/></g>
+<text x="180" y="173.63" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="32" fill="#8d9298" text-anchor="middle" font-weight="bold">X</text><text x="180" y="303.16" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#8d9298" text-anchor="middle" font-weight="bold">X-SENSE</text>
+</svg>

@@ -1,0 +1,98 @@
+{
+  "manufacturer": "Reolink",
+  "model": "E1 Zoom",
+  "category": "camera",
+  "netbox": null,
+  "size_mm": {
+    "width": 84,
+    "depth": 84,
+    "height": 118
+  },
+  "weight": 275,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "ethernet",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45"
+    },
+    {
+      "name": "wifi",
+      "type": "ieee802.11ax",
+      "description": "dual-band",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 2,
+      "connector": "barrel"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "places of the lens details"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "ethernet",
+        "power"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "pattern of the speaker holes"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "For the version with 8 megapixels and Ethernet; an older data sheet (5 megapixels) gives 80 x 111 mm, 250 g and no Ethernet",
+    "The microSD slot and the reset button are behind the lens ball and are not drawn"
+  ],
+  "sources": [
+    {
+      "what": "Reolink specifications",
+      "url": "https://reolink-storage.s3.us-east-1.amazonaws.com/website/shop/public/specs/e1-zoom-1784726192069.pdf",
+      "used_for": "size, weight, ports, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Reolink picture, front",
+      "url": "https://home-cdn.reolink.us/wp-content/assets/box-list/e1-zoom.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Reolink picture, rear",
+      "url": "https://home-cdn.reolink.us/wp-content/assets/tespecs/e1-zoom-2.png",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "older Reolink specifications",
+      "url": "https://reolink.com/files/docs/specs/E1-Zoom-IP-Camera-Specifications.pdf",
+      "used_for": "comparison",
+      "seen": "2026-12-23"
+    }
+  ]
+}

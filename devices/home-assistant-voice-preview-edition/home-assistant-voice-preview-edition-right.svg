@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 344 92" width="86mm" height="23mm" role="img" aria-label="Nabu Casa Home Assistant Voice Preview Edition, right side">
+<title>Nabu Casa Home Assistant Voice Preview Edition, right side</title>
+<defs><linearGradient id="home-assistant-voice-preview-edition-right-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe2e6"/><stop offset="1" stop-color="#b3bac4"/></linearGradient></defs>
+<rect x="17.36" y="77" width="35.28" height="7" rx="2" fill="#a9a79f" stroke="#8f97a6" stroke-width="0.6"/><rect x="281.12" y="77" width="35.28" height="7" rx="2" fill="#a9a79f" stroke="#8f97a6" stroke-width="0.6"/>
+<rect x="72.8" y="0" width="190.4" height="5" rx="2" id="home-assistant-voice-preview-edition-right-dial" fill="#eef0f3" stroke="#8f97a6" stroke-width="0.6"/>
+<path d="M0 6 Q0 3 4 3 H332 Q336 3 336 6 V62 Q334 80 314 80 H22 Q2 80 0 62 Z" id="home-assistant-voice-preview-edition-right-case" fill="url(#home-assistant-voice-preview-edition-right-body)" stroke="#8f97a6" stroke-width="1"/>
+<path d="M0.5 16 V6 Q0.5 3.5 4 3.5 H332 Q335.5 3.5 335.5 6 V16 Z" fill="#eceef1"/>
+<g id="home-assistant-voice-preview-edition-right-mute-switch"><rect x="70.56" y="19.04" width="60.48" height="44.8" rx="4" fill="#eceef1"/><rect x="73.36" y="30.8" width="36.96" height="26.88" rx="4" fill="#d5d8dc" stroke="#b4b8bd"/><rect x="92.4" y="29.68" width="16.8" height="28" rx="5" fill="#fff" stroke="#b4b8bd"/><rect x="95.76" y="34.72" width="1.2" height="17.92" fill="#c9ccd1"/><rect x="100.24" y="34.72" width="1.2" height="17.92" fill="#c9ccd1"/><rect x="104.72" y="34.72" width="1.2" height="17.92" fill="#c9ccd1"/><rect x="114.8" y="35.28" width="7.84" height="17.92" fill="#cf6f86"/></g>
+</svg>

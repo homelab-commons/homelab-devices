@@ -1,0 +1,54 @@
+{
+  "manufacturer": "Tuya",
+  "model": "Fingerbot Plus TS0001_fingerbot",
+  "part_number": "TS0001_fingerbot",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 34.5,
+    "depth": 34.5,
+    "height": 34.5
+  },
+  "weight": 38,
+  "weight_unit": "g",
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "The size is that of the cube without the arm; the front with the arm is only shown at an angle and is not drawn"
+  ],
+  "sources": [
+    {
+      "what": "SmartHomeScene photo",
+      "url": "https://smarthomescene.com/wp-content/uploads/2024/03/tuya-zigbee-fingerbot-plus-button-pusher-package-contents.jpg.webp",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "SmartHomeScene review",
+      "url": "https://smarthomescene.com/reviews/tuya-zigbee-fingerbot-button-pusher-review/",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/TS0001_fingerbot.png",
+      "used_for": "comparison",
+      "seen": "2026-12-23"
+    }
+  ]
+}

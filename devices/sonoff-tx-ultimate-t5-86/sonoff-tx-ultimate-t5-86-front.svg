@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 352 352" width="88mm" height="88mm" role="img" aria-label="SONOFF TX Ultimate T5-86, front">
+<title>SONOFF TX Ultimate T5-86, front</title>
+<defs></defs>
+<rect x="0" y="0" width="344" height="344" rx="9" id="sonoff-tx-ultimate-t5-86-front-case" fill="#2b2d30" stroke="#141517" stroke-width="2"/>
+<rect x="86.26" y="1.5" width="1.4" height="341" fill="#55595f"/>
+<rect x="171.49" y="1.5" width="1.4" height="341" fill="#55595f"/>
+<rect x="257.74" y="1.5" width="1.4" height="341" fill="#55595f"/>
+<g id="sonoff-tx-ultimate-t5-86-front-leds"><rect x="42.33" y="318.33" width="1.6" height="16.43" rx="0.8" fill="#e8eaed"/><rect x="130.64" y="318.33" width="1.6" height="16.43" rx="0.8" fill="#e8eaed"/><rect x="215.87" y="318.33" width="1.6" height="16.43" rx="0.8" fill="#e8eaed"/><rect x="299.04" y="318.33" width="1.6" height="16.43" rx="0.8" fill="#e8eaed"/></g>
+</svg>

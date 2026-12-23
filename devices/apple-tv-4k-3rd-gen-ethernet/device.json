@@ -1,0 +1,88 @@
+{
+  "manufacturer": "Apple",
+  "model": "TV 4K (3rd generation, Wi-Fi + Ethernet)",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 93,
+    "depth": 93,
+    "height": 31
+  },
+  "weight": 214,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "ethernet",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11ax",
+      "drawn": false,
+      "description": "Wi-Fi 6"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "iec-60320-c8",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "description": "built-in power supply"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "hdmi",
+      "type": "hdmi",
+      "description": "HDMI 2.1"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "ethernet",
+        "hdmi"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Apple's logo on the top is not drawn"
+  ],
+  "sources": [
+    {
+      "what": "Apple technical specifications",
+      "url": "https://support.apple.com/en-us/111839",
+      "used_for": "size, weight, ports, top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Apple Newsroom, picture of the ports",
+      "url": "https://www.apple.com/newsroom/images/product/tv/standard/Apple-TV-4K-ports-with-ethernet-221018_big.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    }
+  ]
+}

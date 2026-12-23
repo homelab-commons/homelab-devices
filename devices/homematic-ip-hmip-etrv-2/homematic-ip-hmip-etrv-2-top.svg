@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 240 396" width="60mm" height="99mm" role="img" aria-label="Homematic IP HmIP-eTRV-2, top">
+<title>Homematic IP HmIP-eTRV-2, top</title>
+<defs></defs>
+<g id="homematic-ip-hmip-etrv-2-top-nut"><rect x="48.54" y="0" width="132.06" height="49.41" rx="3" fill="#c9ccd0" stroke="#8d9298"/><rect x="55.51" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="63.28" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="71.05" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="78.81" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="86.58" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="94.35" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="102.12" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="109.89" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="117.66" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="125.42" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="133.19" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="140.96" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="148.73" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="156.5" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="164.27" y="2" width="1.6" height="45.41" fill="#80858b"/><rect x="172.03" y="2" width="1.6" height="45.41" fill="#80858b"/></g>
+<rect x="49.97" y="44.14" width="132.78" height="11.86" fill="#e8e8e6" stroke="#b4b7ba"/>
+<path d="M1.43 77.07 Q3.57 55.99 35.69 54.02 H196.31 Q229.86 55.99 231.29 77.07 L229.86 333.98 Q228.43 353.75 207.02 360.33 H24.98 Q3.57 353.75 1.43 333.98 Z" id="homematic-ip-hmip-etrv-2-top-case" fill="#f6f6f4" stroke="#b4b7ba" stroke-width="1.2"/>
+<rect x="37.83" y="73.78" width="157.76" height="146.9" rx="10" fill="#fbfbfa" stroke="#c9cbcd"/>
+<rect x="45.69" y="79.05" width="144.2" height="86.95" id="homematic-ip-hmip-etrv-2-top-screen" fill="#b9c4bc" stroke="#7d847f"/>
+<text x="107.08" y="150.85" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="50" fill="#1b1f1d" text-anchor="middle" font-weight="bold">21.0</text>
+<text x="171.32" y="105.4" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#1b1f1d" text-anchor="middle">°C</text>
+<text x="62.82" y="162.71" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#1b1f1d" text-anchor="middle">MANU</text>
+<rect x="102.79" y="185.77" width="27.84" height="24.37" rx="5" fill="#fff" stroke="#8d9298"/>
+<rect x="109.22" y="191.04" width="14.99" height="13.83" rx="3" fill="none" stroke="#2f86a8" stroke-width="2"/>
+<text x="116.36" y="243.08" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#85898d" text-anchor="middle">homematic IP</text>
+<path d="M10.71 359.02 Q10.71 340.57 35.69 338.59 H199.88 Q222.72 340.57 222.72 359.02 Q217.72 388 116.36 388 Q15.7 388 10.71 359.02 Z" id="homematic-ip-hmip-etrv-2-top-wheel" fill="#f1f1ef" stroke="#b4b7ba"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 268 84" width="67mm" height="21mm" role="img" aria-label="Seeed Studio XIAO Smart IR Mate, rear">
+<title>Seeed Studio XIAO Smart IR Mate, rear</title>
+<defs></defs>
+<rect x="18.14" y="0" width="223.72" height="3.22" rx="1" fill="#3a3d41"/>
+<path d="M16.33 2.42 H243.67 C256.07 3.49 260 10.74 260 22.83 C260 52.37 224.33 76 163.86 76 H96.14 C35.67 76 0 52.37 0 22.83 C0 10.74 3.93 3.49 16.33 2.42 Z" id="seeed-studio-xiao-smart-ir-mate-rear-case" fill="#17181a" stroke="#0b0c0e" stroke-width="1.5"/>
+<path d="M0.3 23.36 H259.7" stroke="#4a4d52" stroke-width="0.8"/>
+<rect x="102.19" y="1.34" width="48.67" height="30.35" rx="4" fill="#232427" stroke="#0b0c0e"/>
+<g id="seeed-studio-xiao-smart-ir-mate-rear-port-usb-c" class="port" data-port="usb-c" data-type="usb-c" data-voltage="5 V DC"><title>usb-c, usb-c, 5 V DC</title><rect x="107.63" y="13.43" width="38.7" height="12.35" rx="6.18" fill="#0b0c0e" stroke="#8d9298" stroke-width="1.5"/><rect x="115.63" y="18.3" width="22.7" height="2.6" fill="#8d9298"/><rect x="106.63" y="12.43" width="40.7" height="14.35" rx="2.5" id="seeed-studio-xiao-smart-ir-mate-rear-port-usb-c-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

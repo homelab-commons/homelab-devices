@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 736 100" width="184mm" height="25mm" role="img" aria-label="Philips Hue Play HDMI Sync Box, front">
+<title>Philips Hue Play HDMI Sync Box, front</title>
+<defs><linearGradient id="philips-hue-play-hdmi-sync-box-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38383b"/><stop offset="1" stop-color="#1d1d1f"/></linearGradient></defs>
+<path d="M6 0 H722 Q725 0 725 4 L728 80 Q728 92 712 92 H16 Q0 92 0 80 L3 4 Q3 0 6 0 Z" id="philips-hue-play-hdmi-sync-box-front-case" fill="url(#philips-hue-play-hdmi-sync-box-front-body)" stroke="#0b0c0e" stroke-width="1"/>
+<text x="364" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#0b0c0e" text-anchor="middle" font-weight="bold">PHILIPS</text>
+<circle cx="524.16" cy="46" r="2" fill="#fff" stroke="#0b0c0e" stroke-width="0.6" id="philips-hue-play-hdmi-sync-box-front-led"/>
+<rect x="564.86" y="33" width="54" height="26" rx="13" id="philips-hue-play-hdmi-sync-box-front-window" fill="#08090a" stroke="#48484b"/>
+</svg>

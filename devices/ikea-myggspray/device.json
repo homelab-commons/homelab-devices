@@ -1,0 +1,56 @@
+{
+  "manufacturer": "IKEA",
+  "model": "MYGGSPRAY motion sensor",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 72,
+    "depth": 39.5,
+    "height": 72
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "picture of a test report",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture shows a little of the side; lens and sensor window are measured in it"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "72 x 39.5 mm is from techtest.org; IKEA only states a width of 40 mm, which matches the depth",
+    "Battery powered, no ports"
+  ],
+  "sources": [
+    {
+      "what": "techtest.org review",
+      "url": "https://techtest.org/ikea-myggspray-test-matter-bewegungsmelder-fuer-799-e/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "techtest.org picture",
+      "url": "https://techtest.org/wp-content/uploads/2026/02/Ikea-MYGGSPRAY-Test-9.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/at/en/images/products/myggspray-wireless-motion-sensor-smart__1420239_pe977223_s5.jpg",
+      "used_for": "form",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/at/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-4-100.pdf",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    }
+  ]
+}

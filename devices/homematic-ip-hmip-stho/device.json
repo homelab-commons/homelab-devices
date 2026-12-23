@@ -1,0 +1,67 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-STHO",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 59,
+    "depth": 41,
+    "height": 82
+  },
+  "weight": 100,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture's proportions are stretched to the maker's size",
+        "facets and corners"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture's proportions are stretched to the maker's size",
+        "facets and corners"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Weight with batteries; two AA batteries (LR6)",
+    "Radio: Homematic IP, 868 MHz",
+    "Also sold in anthracite; drawn in white"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://homematic-ip.com/sites/default/files/downloads/150573a0_150574a0_hmip-stho_datasheet_g.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Temperatur__und_Luftfeuchtigkeitssensor__HmIP_STHO_@@lhis0d_1.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Temperatur__und_Luftfeuchtigkeitssensor__HmIP_STHO_@@lhis0d_3.jpg",
+      "used_for": "right side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": "IKEA",
+  "model": "KAJPLATS E27 470 lm, opal white",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 60,
+    "depth": 60,
+    "height": 110
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture is about 4 % slimmer than the stated size; height and width are scaled to it"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "IKEA calls the form a globe; the picture shows a classic pear shape",
+    "The clear glass variant is another article and is not drawn",
+    "Screws into an E27 socket, no cable ports"
+  ],
+  "sources": [
+    {
+      "what": "EPREL database entry",
+      "url": "https://eprel.ec.europa.eu/api/products/lightsources/2320881",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/de/en/images/products/kajplats-led-bulb-e27-470-lumen-smart-white-spectrum-globe-opal-white__1452572_pe991091_s5.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/de/en/manuals/kajplats-led-bulb-e27-470-lumen-smart-white-spectrum-globe-opal-white__AA-2672138-1-100.pdf",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    }
+  ]
+}

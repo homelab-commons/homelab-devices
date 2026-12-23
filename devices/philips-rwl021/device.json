@@ -1,0 +1,51 @@
+{
+  "manufacturer": "Philips",
+  "model": "Hue dimmer switch",
+  "part_number": "RWL021",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 70,
+    "depth": 14,
+    "height": 115
+  },
+  "weight": 67,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "straight product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "First generation; the size is that of the wall plate, the removable switch alone is 35 x 11 x 92 mm and 37 g",
+    "Battery powered, no ports; the radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "Philips product page",
+      "url": "https://www.philips-hue.com/en-in/p/hue-dimmer-switch/8718696752043",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "zigbee2mqtt picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/324131092621.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips picture on a wall",
+      "url": "https://www.assets.signify.com/is/image/Signify/17071301pu_fim?wid=1500&fmt=jpg",
+      "used_for": "comparison",
+      "seen": "2026-12-23"
+    }
+  ]
+}

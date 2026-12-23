@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 772 772" width="193mm" height="193mm" role="img" aria-label="Xiaomi Smart Pet Fountain, bottom">
+<title>Xiaomi Smart Pet Fountain, bottom</title>
+<defs></defs>
+<rect x="0" y="0" width="764" height="764" rx="234.22" id="xiaomi-smart-pet-fountain-bottom-case" fill="#f1f1f1" stroke="#a9adb2" stroke-width="2"/>
+<rect x="117.11" y="117.11" width="529.78" height="529.78" rx="144.99" fill="none" stroke="#c9ccd1" stroke-width="2"/>
+<rect x="289.99" y="289.99" width="184.03" height="184.03" rx="55.77" fill="none" stroke="#c9ccd1" stroke-width="2"/>
+<g id="xiaomi-smart-pet-fountain-bottom-feet"><path d="M50.19 211.91 Q66.92 66.92 211.91 50.19" fill="none" stroke="#8d9298" stroke-width="20" stroke-linecap="round" transform="rotate(0 382 382)"/><path d="M50.19 211.91 Q66.92 66.92 211.91 50.19" fill="none" stroke="#8d9298" stroke-width="20" stroke-linecap="round" transform="rotate(90 382 382)"/><path d="M50.19 211.91 Q66.92 66.92 211.91 50.19" fill="none" stroke="#8d9298" stroke-width="20" stroke-linecap="round" transform="rotate(180 382 382)"/><path d="M50.19 211.91 Q66.92 66.92 211.91 50.19" fill="none" stroke="#8d9298" stroke-width="20" stroke-linecap="round" transform="rotate(270 382 382)"/></g>
+<rect x="365.48" y="691.5" width="140" height="73.5" rx="8" id="xiaomi-smart-pet-fountain-bottom-recess" fill="#c9ccd1" stroke="#8d9298" stroke-width="2"/>
+<g id="xiaomi-smart-pet-fountain-bottom-port-power" class="port" data-port="power" data-type="dc-terminal" data-voltage="5.9 V DC"><title>power, dc-terminal, 5.9 V DC</title><circle cx="435.48" cy="713.5" r="14" fill="#3a3d41" stroke="#17181a" stroke-width="2"/><circle cx="435.48" cy="713.5" r="3.5" fill="#d9b45b"/><rect x="417.48" y="695.5" width="36" height="36" rx="2.5" id="xiaomi-smart-pet-fountain-bottom-port-power-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

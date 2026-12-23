@@ -1,0 +1,158 @@
+{
+  "manufacturer": "Acer",
+  "model": "Veriton N4680GT",
+  "category": "computer",
+  "netbox": null,
+  "size_mm": {
+    "width": 192,
+    "depth": 204,
+    "height": 33.2
+  },
+  "weight": 1600,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "lan",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11ax",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "dc-in",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 19,
+      "voltage_max": 19,
+      "connector": "barrel",
+      "description": "supplied adapter: 65 W"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "headphone",
+      "type": "audio-3.5mm",
+      "description": "headphones"
+    },
+    {
+      "name": "headset",
+      "type": "audio-3.5mm",
+      "description": "headset"
+    },
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "speed_mbps": 10000,
+      "description": "USB 3.2 Gen 2"
+    },
+    {
+      "name": "usb-a-red",
+      "type": "usb-a",
+      "speed_mbps": 10000,
+      "description": "USB 3.2 Gen 2"
+    },
+    {
+      "name": "usb-a-blue",
+      "type": "usb-a",
+      "speed_mbps": 5000,
+      "description": "USB 3.2 Gen 1"
+    },
+    {
+      "name": "hdmi",
+      "type": "hdmi",
+      "label": "HDMI"
+    },
+    {
+      "name": "dp",
+      "type": "displayport",
+      "label": "DP"
+    },
+    {
+      "name": "usb-a-dp",
+      "type": "usb-a",
+      "speed_mbps": 5000,
+      "description": "USB 3.2 Gen 1"
+    },
+    {
+      "name": "usb-a-top",
+      "type": "usb-a",
+      "speed_mbps": 480,
+      "description": "USB 2.0"
+    },
+    {
+      "name": "usb-a-bottom",
+      "type": "usb-a",
+      "speed_mbps": 480,
+      "description": "USB 2.0"
+    },
+    {
+      "name": "usb-a-lan",
+      "type": "usb-a",
+      "speed_mbps": 5000,
+      "description": "USB 3.2 Gen 1"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face",
+        "ports"
+      ],
+      "ports": [
+        "headphone",
+        "headset",
+        "usb-c",
+        "usb-a-red",
+        "usb-a-blue"
+      ],
+      "basis": "maker's data sheet",
+      "accuracy": "exact",
+      "estimated": [
+        "symbols beside the ports are left out"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "hdmi",
+        "dp",
+        "usb-a-dp",
+        "usb-a-top",
+        "usb-a-bottom",
+        "lan",
+        "usb-a-lan",
+        "dc-in"
+      ],
+      "basis": "maker's data sheet",
+      "accuracy": "exact",
+      "estimated": [
+        "symbols beside the ports are left out"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The data sheet only counts the USB generations; which socket has which follows their colours",
+    "The data sheet names a 65 W adapter without its voltage; 19 V is that of Acer's 65 W adapters for sister models",
+    "The data sheet says 1.6 kg, a distributor 1.3 kg",
+    "The blank cover on the rear is for an optional serial port"
+  ],
+  "sources": [
+    {
+      "what": "Acer data sheet, dealer copy",
+      "url": "https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/1bedcddd7f284c56bdaa9148e00287f9/acer-veriton-n4680gt-i3-8-256gb-datablad-1",
+      "used_for": "size, weight, ports, front and rear",
+      "seen": "2026-12-23"
+    }
+  ]
+}

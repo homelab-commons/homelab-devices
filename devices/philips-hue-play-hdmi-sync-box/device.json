@@ -1,0 +1,135 @@
+{
+  "manufacturer": "Philips",
+  "model": "Hue Play HDMI Sync Box",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 182,
+    "depth": 99,
+    "height": 23
+  },
+  "weight": 590,
+  "weight_unit": "g",
+  "other-ports": [
+    {
+      "name": "hdmi1",
+      "type": "hdmi",
+      "label": "HDMI 1",
+      "description": "input, HDMI 2.0b"
+    },
+    {
+      "name": "hdmi2",
+      "type": "hdmi",
+      "label": "HDMI 2",
+      "description": "input, HDMI 2.0b"
+    },
+    {
+      "name": "hdmi3",
+      "type": "hdmi",
+      "label": "HDMI 3",
+      "description": "input, HDMI 2.0b"
+    },
+    {
+      "name": "hdmi4",
+      "type": "hdmi",
+      "label": "HDMI 4",
+      "description": "input, HDMI 2.0b"
+    },
+    {
+      "name": "out-tv",
+      "type": "hdmi",
+      "label": "OUT / TV",
+      "description": "output to the TV"
+    },
+    {
+      "name": "usb",
+      "type": "other",
+      "label": "USB",
+      "connector": "micro-usb"
+    },
+    {
+      "name": "power",
+      "type": "other",
+      "label": "POWER",
+      "connector": "barrel",
+      "description": "power input; no source gives the voltage"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "size of the word"
+      ]
+    },
+    "front": {
+      "title": "front",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "product photo at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "distances"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "hdmi1",
+        "hdmi2",
+        "hdmi3",
+        "hdmi4",
+        "out-tv",
+        "usb",
+        "power"
+      ],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "heights: the photo is taken slightly from above"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Philips' page says 182 x 99 mm, its dimension picture 181 x 98 mm",
+    "The power socket is listed under the other ports, because no source gives its voltage"
+  ],
+  "sources": [
+    {
+      "what": "Philips Hue product page",
+      "url": "https://www.philips-hue.com/de-de/p/hue-play-hdmi-sync-box/8718699704803",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "SlashGear, photo of the rear",
+      "url": "https://www.slashgear.com/img/gallery/philips-hue-play-hdmi-sync-box-review-light-entertainment/philips-hue-play-sync-hdmi-box-03-1280x800.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips, picture of the box contents",
+      "url": "https://www.assets.signify.com/is/image/Signify/8718699704803-929002275802-Carousel-BoxContentShot-WITB_04?wid=2000",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips, picture of the packaging",
+      "url": "https://www.assets.signify.com/is/image/Signify/8718699704803-929002275802-PIM-TRN?wid=2000",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

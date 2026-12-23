@@ -1,0 +1,108 @@
+{
+  "manufacturer": "Dreame",
+  "model": "X40 Ultra Complete",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 340,
+    "depth": 457,
+    "height": 590.5
+  },
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "description": "2.4 GHz",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "label": "Power Port",
+      "type": "other",
+      "supply": "ac",
+      "voltage_min": 220,
+      "voltage_max": 240
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "water-hookup",
+      "type": "other",
+      "description": "optional kit for fresh and waste water"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "station with docked robot, front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "shop picture",
+      "accuracy": "partial",
+      "estimated": [
+        "heights: the picture shows the robot closer than the station"
+      ]
+    },
+    "rear": {
+      "title": "station, rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "water-hookup",
+        "power"
+      ],
+      "basis": "maker's perspective drawing",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "the power socket is hidden in the cord slot; its place follows the callout, its look is a guess"
+      ]
+    },
+    "top": {
+      "title": "robot, top",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "shop picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The size is that of the station; the robot measures 350 x 350 x 97 mm, Dreame also gives a height of 103.8 mm",
+    "The manual is for the X40 Ultra, Australian edition; whether the station of the Complete set is the same is not confirmed",
+    "No source shows the type of the power socket"
+  ],
+  "sources": [
+    {
+      "what": "shop page",
+      "url": "https://www.karkkainen.com/en/dreame-x40-ultra-robot-vacuum",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Dreame manual (copy at a shop)",
+      "url": "https://www.winnings.com.au/manuals/ak/b/d/5/0/bd50260252a449ec2b6885c43c4a13f292a7bc07_X40_Ultra_User_Manual.pdf",
+      "used_for": "rear, ports, power, Wi-Fi",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "shop picture of the station",
+      "url": "https://img.karkkainen.com/images/e_trim:4/v1/tuotekuvat/6976233676111_2/dreame-x40-ultra-robotti-imuri.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "shop picture of the robot",
+      "url": "https://img.karkkainen.com/images/e_trim:4/v1/tuotekuvat/6976233676111_1/dreame-x40-ultra-robotti-imuri.jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    }
+  ]
+}

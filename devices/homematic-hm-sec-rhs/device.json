@@ -1,0 +1,65 @@
+{
+  "manufacturer": "HomeMatic",
+  "model": "HM-Sec-RHS",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 32,
+    "depth": 16,
+    "height": 120
+  },
+  "weight": 22,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "small maker's pictures; edges and corners"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "small maker's pictures; edges and corners"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Weight without batteries",
+    "Radio: HomeMatic, 868.3 MHz",
+    "Seen without the window handle that is mounted through the plate"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://media.elv.com/file/76789_data.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture",
+      "url": "https://www.eq-3.com/assets/images/b/hm-funk-fenster-drehgriffkontakt-v-os_76789-2030790c.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture",
+      "url": "https://www.eq-3.com/assets/images/6/hm-funk-fenster-drehgriffkontakt-seite-os_76789-0646561c.png",
+      "used_for": "right side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

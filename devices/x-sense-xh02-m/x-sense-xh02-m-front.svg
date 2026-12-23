@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 452 452" width="113mm" height="113mm" role="img" aria-label="X-Sense XH02-M, front">
+<title>X-Sense XH02-M, front</title>
+<defs></defs>
+<circle cx="222" cy="222" r="222" id="x-sense-xh02-m-front-case" fill="#f4f4f2" stroke="#8d9298" stroke-width="1.5"/>
+<circle cx="222" cy="222" r="204.24" fill="none" stroke="#c3c5c7"/>
+<circle cx="222" cy="222" r="148.74" fill="#fafaf9" stroke="#8d9298"/>
+<rect x="209" y="82.14" width="3.5" height="22" rx="1.7" fill="#3a3d40"/>
+<rect x="216.5" y="82.14" width="3.5" height="30" rx="1.7" fill="#3a3d40"/>
+<rect x="224" y="82.14" width="3.5" height="30" rx="1.7" fill="#3a3d40"/>
+<rect x="231.5" y="82.14" width="3.5" height="22" rx="1.7" fill="#3a3d40"/>
+<circle cx="222" cy="222" r="79.92" id="x-sense-xh02-m-front-thermistor" fill="#e6e7e6" stroke="#8d9298" stroke-width="1.5"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(0 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(30 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(60 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(90 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(120 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(150 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(180 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(210 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(240 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(270 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(300 222 222)"/>
+<rect x="218" y="148.74" width="8" height="19" rx="3.5" fill="#55595d" transform="rotate(330 222 222)"/>
+<circle cx="222" cy="222" r="28.86" fill="#fafaf9" stroke="#8d9298"/>
+<circle cx="222" cy="222" r="4" fill="#8d9298"/>
+<rect x="220.5" y="315.24" width="3" height="34" rx="1.5" id="x-sense-xh02-m-front-led" fill="#c4453c"/>
+</svg>

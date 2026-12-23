@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 1176 616" width="294mm" height="154mm" role="img" aria-label="Ricoh ScanSnap iX1600, front, closed">
+<title>Ricoh ScanSnap iX1600, front, closed</title>
+<defs><linearGradient id="ricoh-scansnap-ix1600-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset="1" stop-color="#d9dcdf"/></linearGradient></defs>
+<path d="M82.21 0 L1083.99 0 L1101.96 40.09 L1119.93 53.45 L1168 146.99 L1115.44 596.86 L1101.96 608 L64.24 608 L50.76 596.86 L0 146.99 L46.27 53.45 L64.24 40.09 Z" id="ricoh-scansnap-ix1600-front-case" fill="url(#ricoh-scansnap-ix1600-front-body)" stroke="#8d9298" stroke-width="2" stroke-linejoin="round"/>
+<path d="M14.82 271.71 Q584 378.61 1153.18 271.71" id="ricoh-scansnap-ix1600-front-lid" fill="none" stroke="#8d9298" stroke-width="3"/>
+<text x="584" y="164.81" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="32" fill="#a3a8ad" text-anchor="middle" font-style="italic" font-weight="bold">ScanSnap</text>
+<path d="M118.15 440.97 L1048.06 440.97 L1048.06 489.96 L118.15 489.96 Z" id="ricoh-scansnap-ix1600-front-slot" fill="#aeb3b9" stroke="#8d9298" stroke-width="1.5"/>
+<rect x="396.67" y="449.88" width="116.8" height="16" fill="#4a4d52"/>
+<rect x="652.73" y="449.88" width="116.8" height="16" fill="#4a4d52"/>
+<path d="M127.13 489.96 L234.95 489.96 L315.81 516.69 L850.39 516.69 L931.26 489.96 L1039.07 489.96 L1039.07 605.77 L127.13 605.77 Z" id="ricoh-scansnap-ix1600-front-tray" fill="#eceef0" stroke="#8d9298" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M320.3 605.77 L320.3 547.87 L455.07 547.87 L455.07 530.05 L711.13 530.05 L711.13 547.87 L845.9 547.87 L845.9 605.77" stroke="#a3a8ad" stroke-width="2" fill="none"/>
+</svg>

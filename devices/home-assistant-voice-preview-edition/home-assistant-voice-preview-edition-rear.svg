@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 344 92" width="86mm" height="23mm" role="img" aria-label="Nabu Casa Home Assistant Voice Preview Edition, rear">
+<title>Nabu Casa Home Assistant Voice Preview Edition, rear</title>
+<defs><linearGradient id="home-assistant-voice-preview-edition-rear-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe2e6"/><stop offset="1" stop-color="#b3bac4"/></linearGradient></defs>
+<rect x="17.36" y="77" width="35.28" height="7" rx="2" fill="#a9a79f" stroke="#8f97a6" stroke-width="0.6"/><rect x="281.12" y="77" width="35.28" height="7" rx="2" fill="#a9a79f" stroke="#8f97a6" stroke-width="0.6"/>
+<rect x="72.8" y="0" width="190.4" height="5" rx="2" id="home-assistant-voice-preview-edition-rear-dial" fill="#eef0f3" stroke="#8f97a6" stroke-width="0.6"/>
+<path d="M0 6 Q0 3 4 3 H332 Q336 3 336 6 V62 Q334 80 314 80 H22 Q2 80 0 62 Z" id="home-assistant-voice-preview-edition-rear-case" fill="url(#home-assistant-voice-preview-edition-rear-body)" stroke="#8f97a6" stroke-width="1"/>
+<path d="M0.5 16 V6 Q0.5 3.5 4 3.5 H332 Q335.5 3.5 335.5 6 V16 Z" fill="#eceef1"/>
+<path d="M72.80000000000001 80 V28.160000000000004 Q72.80000000000001 20.160000000000004 80.80000000000001 20.160000000000004 H252.96000000000004 Q260.96000000000004 20.160000000000004 260.96000000000004 28.160000000000004 V80 Z" id="home-assistant-voice-preview-edition-rear-recess" fill="#8a939f" stroke="#727b87"/>
+<rect x="96.32" y="22.4" width="45.92" height="30.24" rx="6" fill="#a3abb6"/>
+<g id="home-assistant-voice-preview-edition-rear-port-usb-c" class="port" data-port="usb-c" data-label="USB-C" data-type="usb-c" data-voltage="5 V DC"><title>usb-c, usb-c, 5 V DC</title><rect x="100.24" y="33.6" width="38.08" height="14.56" rx="7.28" fill="#0b0c0e" stroke="#8d9298" stroke-width="1.5"/><rect x="108.24" y="39.58" width="22.08" height="2.6" fill="#8d9298"/><rect x="99.24" y="32.6" width="40.08" height="16.56" rx="2.5" id="home-assistant-voice-preview-edition-rear-port-usb-c-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<circle cx="216.16" cy="44.24" r="17.92" fill="#a3abb6"/>
+<g id="home-assistant-voice-preview-edition-rear-port-audio-out" class="port" data-port="audio-out" data-label="AUDIO OUT" data-type="audio-3.5mm"><title>audio-out, audio-3.5mm</title><circle cx="216.16" cy="44.24" r="12.88" fill="#17181a" stroke="#6b7076"/><circle cx="216.16" cy="44.24" r="7.73" fill="#0b0c0e"/><rect x="201.28" y="29.36" width="29.76" height="29.76" rx="2.5" id="home-assistant-voice-preview-edition-rear-port-audio-out-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

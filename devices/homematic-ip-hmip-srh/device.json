@@ -1,0 +1,66 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-SRH",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 32,
+    "depth": 16,
+    "height": 143
+  },
+  "weight": 47,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "colours"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "colours"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Weight with battery; one AAA battery (LR03)",
+    "Radio: Homematic IP, 868 MHz",
+    "A silver cover is supplied as well; drawn in white",
+    "Seen as supplied; the window handle is mounted through the plate"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://homematic-ip.com/sites/default/files/downloads/hmip-srh-142800-produktdatenblatt.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Fenstergriffsensor__HmIP_SRH____ffnungsmelder@@lhif01_1.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Fenstergriffsensor__HmIP_SRH____ffnungsmelder@@lhif01_3.jpg",
+      "used_for": "right side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 2612 408" width="653mm" height="102mm" role="img" aria-label="Sonos Beam (Gen 1), top">
+<title>Sonos Beam (Gen 1), top</title>
+<defs><linearGradient id="sonos-beam-gen1-top-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3b3c"/><stop offset="1" stop-color="#48494a"/></linearGradient></defs>
+<rect x="0" y="0" width="2604" height="400" rx="200" id="sonos-beam-gen1-top-case" fill="url(#sonos-beam-gen1-top-body)" stroke="#141516" stroke-width="1.5"/>
+<g id="sonos-beam-gen1-top-controls"><path d="M1293.0 193.0 l8 7 l-8 7 M1305.0 193.0 v14 M1311.0 193.0 v14" fill="none" stroke="#e8eaed" stroke-width="2.5"/><circle cx="1156.41" cy="196" r="1.8" fill="#e8eaed"/><circle cx="1156.41" cy="204" r="1.8" fill="#e8eaed"/><circle cx="1164.41" cy="196" r="1.8" fill="#e8eaed"/><circle cx="1164.41" cy="204" r="1.8" fill="#e8eaed"/><circle cx="1439.59" cy="196" r="1.8" fill="#e8eaed"/><circle cx="1439.59" cy="204" r="1.8" fill="#e8eaed"/><circle cx="1447.59" cy="196" r="1.8" fill="#e8eaed"/><circle cx="1447.59" cy="204" r="1.8" fill="#e8eaed"/><rect x="1291" y="241" width="22" height="3.5" rx="1.7" fill="#e8eaed"/></g>
+</svg>

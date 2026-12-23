@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 344 172" width="86mm" height="43mm" role="img" aria-label="SoluM M2 2.9 inch electronic shelf label, front">
+<title>SoluM M2 2.9 inch electronic shelf label, front</title>
+<defs></defs>
+<rect x="0" y="0" width="336" height="164" rx="8" fill="#f4f4f2" stroke="#9a9da2" stroke-width="1.2" id="solum-m2-2-9-inch-front-case"/>
+<rect x="5" y="5" width="326" height="154" rx="5" fill="#e8e8e5" stroke="#9a9da2" stroke-width="1.2"/>
+<rect x="14" y="19" width="16" height="126" rx="1" fill="#fbfbfa" stroke="#9a9da2" stroke-width="1.2" id="solum-m2-2-9-inch-front-address-label"/>
+<rect x="44" y="19" width="276" height="124" rx="1" fill="#c9ccc6" stroke="#9a9da2" stroke-width="1.2" id="solum-m2-2-9-inch-front-screen"/>
+<text x="182" y="91" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#1b1d1c" text-anchor="middle">21.5 °C</text>
+</svg>

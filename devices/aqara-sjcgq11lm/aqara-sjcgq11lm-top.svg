@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 208 208" width="52mm" height="52mm" role="img" aria-label="Aqara Water Leak Sensor SJCGQ11LM, top">
+<title>Aqara Water Leak Sensor SJCGQ11LM, top</title>
+<defs><linearGradient id="aqara-sjcgq11lm-top-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fefefe"/><stop offset="1" stop-color="#e4e6e8"/></linearGradient></defs>
+<circle cx="100" cy="100" r="100" id="aqara-sjcgq11lm-top-case" fill="url(#aqara-sjcgq11lm-top-body)" stroke="#b9bcc0" stroke-width="1.5"/>
+<g transform="translate(2 0)" id="aqara-sjcgq11lm-top-button"><path d="M98 81 Q112 101 112 112 Q112 125 98 125 Q84 125 84 112 Q84 101 98 81 Z" fill="#d8dadc"/><path d="M98 90 Q105 101 105 106 Q105 113 98 113 Q91 113 91 106 Q91 101 98 90 Z" fill="#fbfbfb"/></g>
+</svg>

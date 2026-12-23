@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 184.4 452" width="46.1mm" height="113mm" role="img" aria-label="X-Sense XH02-M, right side">
+<title>X-Sense XH02-M, right side</title>
+<defs></defs>
+<path d="M60.41 129.88 Q0 144.98 0 222 Q0 299.02 60.41 314.12 Z" id="x-sense-xh02-m-right-thermistor" fill="#e6e7e6" stroke="#8d9298"/>
+<path d="M15.1 167.63 H57.39 M4.53 194.82 H57.39 M1.51 222 H57.39 M4.53 249.18 H57.39 M15.1 276.37 H57.39" stroke="#55595d" stroke-width="3" fill="none"/>
+<path d="M57.39 37.76 Q107.22 3.02 166.12 0 H175.18 V440.98 H166.12 Q107.22 440.98 57.39 406.24 Z" id="x-sense-xh02-m-right-case" fill="#f4f4f2" stroke="#8d9298" stroke-width="1.5"/>
+<path d="M166.12 0 V444" fill="none" stroke="#c3c5c7"/>
+</svg>

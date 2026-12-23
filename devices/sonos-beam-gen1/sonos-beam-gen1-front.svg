@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 2612 280" width="653mm" height="70mm" role="img" aria-label="Sonos Beam (Gen 1), front">
+<title>Sonos Beam (Gen 1), front</title>
+<defs><linearGradient id="sonos-beam-gen1-front-body"><stop offset="0" stop-color="#1f2021"/><stop offset="0.07" stop-color="#3a3b3c"/><stop offset="0.93" stop-color="#3a3b3c"/><stop offset="1" stop-color="#1f2021"/></linearGradient></defs>
+<path d="M0 12 H2604 V246 Q2596 272 2504 272 H100 Q8 272 0 246 Z" id="sonos-beam-gen1-front-case" fill="url(#sonos-beam-gen1-front-body)" stroke="#141516" stroke-width="1.5"/>
+<path d="M0 13 Q2 0 26 0 H2578 Q2602 0 2604 13 Z" id="sonos-beam-gen1-front-lid" fill="#4a4b4c" stroke="#141516" stroke-width="1.5"/>
+<text x="1302" y="146.88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" fill="#0e0f10" text-anchor="middle" font-weight="bold" letter-spacing="3">SONOS</text>
+</svg>

@@ -1,0 +1,57 @@
+{
+  "manufacturer": "Aqara",
+  "model": "Water Leak Sensor SJCGQ11LM",
+  "part_number": "SJCGQ11LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 50,
+    "depth": 50,
+    "height": 15
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "front": {
+      "title": "front",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's manual",
+      "accuracy": "partial",
+      "estimated": [
+        "measured on a small line drawing"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports"
+  ],
+  "sources": [
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/SJCGQ11LM.png",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Aqara manual",
+      "url": "https://www.aqara.com/wp-content/uploads/2023/06/Water-Leak-Sensor_Manuals_EU.pdf",
+      "used_for": "size, side profile",
+      "seen": "2026-12-23"
+    }
+  ]
+}

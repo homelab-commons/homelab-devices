@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 1208 3608" width="302mm" height="902mm" role="img" aria-label="IKEA FLOALT light panel 30 x 90 cm, front">
+<title>IKEA FLOALT light panel 30 x 90 cm, front</title>
+<defs></defs>
+<rect x="0" y="0" width="1200" height="3600" rx="3" id="ikea-floalt-l1528-front-case" fill="#e4e5e4" stroke="#b4b8bd" stroke-width="2"/>
+<rect x="95" y="95" width="1010" height="3410" fill="#d3d5d6"/>
+<rect x="100" y="100" width="1000" height="3400" id="ikea-floalt-l1528-front-diffuser" fill="#fbfbfa" stroke="#c4c7ca"/>
+<path d="M1 1 L95 95" stroke="#b4b8bd" stroke-width="1.2"/>
+<path d="M1199 1 L1105 95" stroke="#b4b8bd" stroke-width="1.2"/>
+<path d="M1 3599 L95 3505" stroke="#b4b8bd" stroke-width="1.2"/>
+<path d="M1199 3599 L1105 3505" stroke="#b4b8bd" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "manufacturer": "Elgato",
+  "model": "Key Light Mini",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 147,
+    "depth": 17,
+    "height": 100
+  },
+  "weight": 300,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "description": "charging port; at least 2.4 A, fast charging up to 3 A"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's quick start guide",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "maker's quick start guide",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's quick start guide",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The logo on the rear is replaced by the plain word"
+  ],
+  "sources": [
+    {
+      "what": "Elgato technical specifications",
+      "url": "https://help.elgato.com/hc/en-us/articles/4424704614797-Elgato-Key-Light-Mini-Technical-Specifications",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Elgato quick start guide",
+      "url": "https://res.cloudinary.com/elgato-pwa/image/upload/v1702484792/QSGs/Key-Light-Mini_QSG.pdf",
+      "used_for": "front, right side, rear, port, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Elgato product picture",
+      "url": "https://images.ctfassets.net/h50kqpe25yx1/MMkto3TXKdTTUr3M8ACY0/3cd4a3f50789b8a84a9d7506151366bc/details-1.webp",
+      "used_for": "colours, control side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

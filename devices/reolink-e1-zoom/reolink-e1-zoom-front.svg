@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 344 480" width="86mm" height="120mm" role="img" aria-label="Reolink E1 Zoom, front">
+<title>Reolink E1 Zoom, front</title>
+<defs><linearGradient id="reolink-e1-zoom-front-body"><stop offset="0" stop-color="#f2f3f4"/><stop offset="0.45" stop-color="#ffffff"/><stop offset="1" stop-color="#c9cccf"/></linearGradient></defs>
+<path d="M0 434.34 Q14 472 60 472 H276 Q322 472 336 434.34 Z" fill="#b9bcc0" stroke="#8d9298"/>
+<circle cx="168" cy="158.29" r="158.29" id="reolink-e1-zoom-front-ball" fill="url(#reolink-e1-zoom-front-body)" stroke="#a9adb2" stroke-width="1.2"/>
+<path d="M77.19 293.56 H258.81 L336 356.88 H0 Z" stroke-linejoin="round" fill="url(#reolink-e1-zoom-front-body)" stroke="#a9adb2" stroke-width="1.2"/>
+<rect x="0" y="356.88" width="336" height="83.46" rx="5" id="reolink-e1-zoom-front-foot" fill="url(#reolink-e1-zoom-front-body)" stroke="#a9adb2" stroke-width="1.2"/>
+<rect x="63.57" y="5.76" width="208.86" height="283.03" rx="104.43" fill="#d5d8db" stroke="#a9adb2"/>
+<rect x="71.14" y="12.95" width="193.73" height="269.41" rx="96.86" id="reolink-e1-zoom-front-face" fill="#17181a" stroke="#000"/>
+<g id="reolink-e1-zoom-front-lens"><circle cx="168" cy="158.29" r="87.78" fill="#1e2022" stroke="#33363a"/><circle cx="168" cy="158.29" r="57.51" fill="#26282b" stroke="#33363a"/><circle cx="168" cy="158.29" r="43.89" fill="#0b0c0e" stroke="#33363a"/><circle cx="168" cy="158.29" r="28.76" fill="#15171a" stroke="#33363a"/><circle cx="168" cy="158.29" r="9.08" fill="#3d4a5c" stroke="#33363a"/></g>
+<text x="168" y="418.76" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" fill="#1a9ad6" text-anchor="middle" font-weight="bold">reolink</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 1176 616" width="294mm" height="154mm" role="img" aria-label="Ricoh ScanSnap iX1600, rear">
+<title>Ricoh ScanSnap iX1600, rear</title>
+<defs><linearGradient id="ricoh-scansnap-ix1600-rear-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfc"/><stop offset="1" stop-color="#dcdfe2"/></linearGradient></defs>
+<path d="M82.21 0 L1083.99 0 L1101.96 40.09 L1119.93 53.45 L1168 146.99 L1115.44 596.86 L1101.96 608 L64.24 608 L50.76 596.86 L0 146.99 L46.27 53.45 L64.24 40.09 Z" id="ricoh-scansnap-ix1600-rear-case" fill="url(#ricoh-scansnap-ix1600-rear-body)" stroke="#8d9298" stroke-width="2" stroke-linejoin="round"/>
+<path d="M82.21 4.45 L28.3 120.26 L32.79 262.8 L77.72 605.77" stroke="#a3a8ad" stroke-width="2" fill="none"/>
+<path d="M1083.99 4.45 L1139.7 120.26 L1135.21 262.8 L1090.28 605.77" stroke="#a3a8ad" stroke-width="2" fill="none"/>
+<path d="M41.78 102.45 L1126.22 102.45" stroke="#a3a8ad" stroke-width="2" fill="none"/>
+<path d="M32.79 249.44 L1135.21 249.44" stroke="#a3a8ad" stroke-width="2" fill="none"/>
+<path d="M37.29 305.11 L1130.71 305.11" stroke="#a3a8ad" stroke-width="2" fill="none"/>
+<g id="ricoh-scansnap-ix1600-rear-vents"><rect x="95.69" y="561.23" width="979.32" height="8" rx="2" fill="#5a5e64"/><rect x="95.69" y="579.05" width="979.32" height="8" rx="2" fill="#5a5e64"/></g>
+<rect x="1039.07" y="558.56" width="14" height="10" rx="2" id="ricoh-scansnap-ix1600-rear-lock" fill="#0b0c0e" stroke="#8d9298"/>
+<g id="ricoh-scansnap-ix1600-rear-port-usb-b" class="port" data-port="usb-b" data-type="usb-b" data-speed="5G"><title>usb-b, usb-b, 5G</title><rect x="513.47" y="463.24" width="69.63" height="74.12" rx="5" fill="#c9ccd0" stroke="#8d9298" stroke-width="1.8"/><path d="M535.29 520.3 L535.29 494.3 L539.29 490.3 L539.29 480.3 L557.29 480.3 L557.29 490.3 L561.29 494.3 L561.29 520.3 Z" fill="#0b0c0e" stroke="#8d9298" stroke-width="2"/><rect x="541.29" y="499.3" width="14" height="14" fill="#2f6fd6"/><rect x="543.29" y="484.3" width="10" height="4" fill="#2f6fd6"/><rect x="513.47" y="463.24" width="69.63" height="74.12" rx="2.5" id="ricoh-scansnap-ix1600-rear-port-usb-b-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<g id="ricoh-scansnap-ix1600-rear-port-power" class="port" data-port="power" data-type="dc-terminal" data-voltage="16 V DC"><title>power, dc-terminal, 16 V DC</title><rect x="697.66" y="476.6" width="76.37" height="62.89" rx="31.45" fill="#c9ccd0" stroke="#8d9298" stroke-width="1.8"/><circle cx="735.84" cy="508.05" r="17" fill="#17181a"/><circle cx="735.84" cy="508.05" r="4" fill="#c9ccd0"/><rect x="697.66" y="476.6" width="76.37" height="62.89" rx="2.5" id="ricoh-scansnap-ix1600-rear-port-power-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

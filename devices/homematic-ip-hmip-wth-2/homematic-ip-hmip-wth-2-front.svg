@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 352 352" width="88mm" height="88mm" role="img" aria-label="Homematic IP HmIP-WTH-2, front">
+<title>Homematic IP HmIP-WTH-2, front</title>
+<defs></defs>
+<rect x="0" y="0" width="344" height="344" rx="4" id="homematic-ip-hmip-wth-2-front-case" fill="#f4f4f2" stroke="#b9bbbd" stroke-width="1.2"/>
+<rect x="58.49" y="58.49" width="227.71" height="227.71" rx="4" fill="#fcfcfb" stroke="#55585c" stroke-width="1.2"/>
+<path d="M58.49 198.46 Q172 206.82 286.2 198.46" fill="none" stroke="#c3c5c7" stroke-width="1.2"/>
+<text x="172" y="75.9" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#6b6f73" text-anchor="middle">homematic IP</text>
+<rect x="92.62" y="80.08" width="161.55" height="84.26" id="homematic-ip-hmip-wth-2-front-screen" fill="#b9c4bc" stroke="#7d847f"/>
+<text x="181.75" y="142.06" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="51" fill="#1b1f1d" text-anchor="middle" font-weight="bold">21.0</text>
+<text x="233.28" y="110.02" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#1b1f1d" text-anchor="middle">°C</text>
+<text x="122.56" y="156.68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#1b1f1d" text-anchor="middle">AUTO</text>
+<rect x="158.07" y="171.3" width="28.55" height="28.55" rx="5" fill="#fff" stroke="#8d9298"/>
+<rect x="165.04" y="178.27" width="14.62" height="14.62" rx="3" fill="none" stroke="#2f5fa8" stroke-width="2.2"/>
+<circle cx="172" cy="250.69" r="42.48" id="homematic-ip-hmip-wth-2-front-wheel" fill="#f7f7f5" stroke="#b4b7ba" stroke-width="2"/>
+</svg>

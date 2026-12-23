@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-292 -8 940 3156" width="235mm" height="789mm" role="img" aria-label="LG 55UK6300LLB, left side">
+<title>LG 55UK6300LLB, left side</title>
+<defs></defs>
+<g id="lg-55uk6300llb-left-foot"><path d="M220.72 2906 L128.16 2906 L-284 3140 L-244 3140 L174.44 2966 L600 3140 L640 3140 Z" fill="#3f4042" stroke="#0b0c0e" stroke-width="2"/></g>
+<path d="M356 0 L227.84 0 Q35.6 379.08 28.48 991.44 L28.48 2332.8 L0 2420.28 L0 2872.26 L71.2 2916 L356 2916 Z" id="lg-55uk6300llb-left-case" stroke-linejoin="round" fill="#2c2c2e" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="291.92" y="0" width="64.08" height="2916" fill="#1d1e20" stroke="#0b0c0e" stroke-width="2"/>
+<rect x="28.48" y="1775.84" width="149.52" height="612.36" rx="10" id="lg-55uk6300llb-left-side-recess" fill="#1b1c1e" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="62.12" y="1807.92" width="68" height="533.63" rx="4" fill="#29292b" stroke="#0b0c0e" stroke-width="2"/>
+<rect x="88.12" y="1819.92" width="16" height="214" rx="3" id="lg-55uk6300llb-left-ci-slot" fill="#08090a"/>
+<g id="lg-55uk6300llb-left-port-hdmi-1" class="port" data-port="hdmi-1" data-label="HDMI IN 1" data-type="hdmi"><title>hdmi-1, hdmi</title><path d="M83.12 2062.55 L83.12 2122.55 L101.12 2122.55 L110.12 2113.55 L110.12 2071.55 L101.12 2062.55 Z" fill="#08090a" stroke="#aeb3b9" stroke-width="3"/><rect x="93.12" y="2073.55" width="4" height="38" fill="#8d9298"/><rect x="79.12" y="2058.55" width="34" height="68" rx="2.5" id="lg-55uk6300llb-left-port-hdmi-1-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<g id="lg-55uk6300llb-left-port-hdmi-2" class="port" data-port="hdmi-2" data-label="HDMI IN 2 (ARC)" data-type="hdmi"><title>hdmi-2, hdmi</title><path d="M83.12 2160.55 L83.12 2220.55 L101.12 2220.55 L110.12 2211.55 L110.12 2169.55 L101.12 2160.55 Z" fill="#08090a" stroke="#aeb3b9" stroke-width="3"/><rect x="93.12" y="2171.55" width="4" height="38" fill="#8d9298"/><rect x="79.12" y="2156.55" width="34" height="68" rx="2.5" id="lg-55uk6300llb-left-port-hdmi-2-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<g id="lg-55uk6300llb-left-port-usb-1" class="port" data-port="usb-1" data-label="USB IN 1" data-type="usb-a"><title>usb-1, usb-a</title><rect x="82.12" y="2258.55" width="28" height="54" rx="2" fill="#08090a" stroke="#b4b8bd" stroke-width="3"/><rect x="97.12" y="2264.55" width="8" height="42" fill="#e8eaed"/><rect x="81.12" y="2257.55" width="30" height="56" rx="2.5" id="lg-55uk6300llb-left-port-usb-1-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

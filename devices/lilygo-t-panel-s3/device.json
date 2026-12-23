@@ -1,0 +1,126 @@
+{
+  "manufacturer": "LILYGO",
+  "model": "T-Panel S3 (4 inch)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 89,
+    "depth": 28.5,
+    "height": 89
+  },
+  "power-ports": [
+    {
+      "name": "dc-in",
+      "type": "hardwired",
+      "label": "7~24V",
+      "supply": "dc",
+      "voltage_min": 7,
+      "voltage_max": 24,
+      "description": "2-pin screw terminal"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "antenna",
+      "type": "other",
+      "connector": "u.fl",
+      "description": "external antenna"
+    },
+    {
+      "name": "rs485",
+      "type": "other",
+      "label": "RS485",
+      "description": "4-pin screw terminal; RS485 or CAN, optional"
+    },
+    {
+      "name": "qwiic-uart",
+      "type": "header",
+      "connector": "qwiic",
+      "description": "4-pin, UART"
+    },
+    {
+      "name": "qwiic-i2c",
+      "type": "header",
+      "connector": "qwiic",
+      "description": "4-pin, I2C"
+    },
+    {
+      "name": "h2-io",
+      "type": "header",
+      "label": "H2 IO",
+      "description": "16-pin, IO of the ESP32-H2"
+    },
+    {
+      "name": "h2-usb",
+      "type": "usb-c",
+      "label": "H2 USB",
+      "description": "ESP32-H2"
+    },
+    {
+      "name": "s3-usb",
+      "type": "usb-c",
+      "label": "S3 USB",
+      "description": "ESP32-S3"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "the screen is drawn empty"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "antenna",
+        "rs485",
+        "qwiic-uart",
+        "qwiic-i2c",
+        "dc-in",
+        "h2-io",
+        "h2-usb",
+        "s3-usb"
+      ],
+      "basis": "maker's pin map",
+      "accuracy": "exact",
+      "estimated": [
+        "small parts on the board are left out"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The board is drawn after the pin map; the product picture shows version 1.2 with small differences",
+    "A slot for a microSD card is on the rear"
+  ],
+  "sources": [
+    {
+      "what": "LILYGO wiki, pin map",
+      "url": "https://wiki.lilygo.cc/products/t-panel-series/t-panel-s3/index/image/t-panel-s3-pinout.jpg",
+      "used_for": "rear, ports, voltage",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LILYGO wiki, product picture",
+      "url": "https://wiki.lilygo.cc/products/t-panel-series/t-panel-s3/index/image/t-panel-s3-1.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LILYGO wiki, dimensions",
+      "url": "https://wiki.lilygo.cc/products/t-panel-series/t-panel-s3/index/image/t-panel-s3-3.jpg",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "manufacturer": "Aqara",
+  "model": "Motion Sensor P1",
+  "part_number": "RTCGQ14LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 33.1,
+    "depth": 33.1,
+    "height": 41.6
+  },
+  "weight": 33,
+  "weight_unit": "g",
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front, on the stand",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "size of the stand"
+      ]
+    },
+    "right": {
+      "title": "right side, on the stand",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "size of the stand"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on batteries and talks Zigbee; it has no ports",
+    "The size is that of the sensor without its stand"
+  ],
+  "sources": [
+    {
+      "what": "Aqara product picture",
+      "url": "https://www.aqara.com/wp-content/uploads/2023/05/motion-sensor-p1.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Aqara product picture",
+      "url": "https://www.aqara.com/wp-content/uploads/2023/05/motion-sensor-p1-upright-placement.png",
+      "used_for": "right side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Aqara specifications",
+      "url": "https://www.aqara.com/eu/product/motion-sensor-p1/specs/",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    }
+  ]
+}

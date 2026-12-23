@@ -1,0 +1,89 @@
+{
+  "manufacturer": "X-Sense",
+  "model": "SBS50 Base Station",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 90,
+    "depth": 90,
+    "height": 26
+  },
+  "weight": 78,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 1
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "curve of the edges"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "photo taken at an angle",
+      "accuracy": "partial",
+      "estimated": [
+        "heights: the photo is tilted slightly",
+        "curve of the edges"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The review says 90 x 90 x 26 mm and 78 g, a shop 90 x 90 x 30 mm and 150 g",
+    "The button beside the port pairs devices and silences the alarm"
+  ],
+  "sources": [
+    {
+      "what": "The Gadgeteer review",
+      "url": "https://the-gadgeteer.com/2025/07/12/x-sense-smart-smoke-detectors-with-sbs50-base-station-review/",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "The Gadgeteer, photo of the top",
+      "url": "https://the-gadgeteer.com/wp-content/uploads/2025/06/Xsense-FS51-7.jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "The Gadgeteer, photo of the rear",
+      "url": "https://the-gadgeteer.com/wp-content/uploads/2025/06/Xsense-FS51-9.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "The Gadgeteer, photo of the underside",
+      "url": "https://the-gadgeteer.com/wp-content/uploads/2025/06/Xsense-FS51-8.jpg",
+      "used_for": "voltage",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "X-Sense manual",
+      "url": "https://www.manualslib.com/manual/3743724/X-Sense-Sbs50.html",
+      "used_for": "current of the adapter",
+      "seen": "2026-12-23"
+    }
+  ]
+}

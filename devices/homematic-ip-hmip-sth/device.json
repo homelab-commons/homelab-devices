@@ -1,0 +1,47 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-STH",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 86,
+    "depth": 20,
+    "height": 86
+  },
+  "weight": 85,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "colours; the picture's frame edges are partly cropped"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn with the supplied 86 mm frame; without it the device is 55 x 55 mm",
+    "Weight with batteries; two AAA batteries (LR03)",
+    "Radio: Homematic IP, 868 MHz"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://homematic-ip.com/sites/default/files/downloads/150181a0_160530a0_hmip-sth_datasheet_g_0.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Temperatur___Luftfeuchtigkeitssensor__HmIP_STH_@@lhis05.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

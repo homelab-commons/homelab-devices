@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-STHD",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 86,
+    "depth": 25,
+    "height": 86
+  },
+  "weight": 65,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "colours"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "depth of the frame and the protruding parts"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn with the supplied 86 mm frame; without it the device is 55 x 55 mm",
+    "Weight with batteries; two AAA batteries (LR03)",
+    "Radio: Homematic IP, 868 MHz"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://homematic-ip.com/sites/default/files/downloads/150180a0_160551a0_hmip-sthd_datasheet_g.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Temperatur___Luftfeuchtigkeitssensor_mit_Display__HmIP_STHD_@@lhis06_1.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Temperatur___Luftfeuchtigkeitssensor_mit_Display__HmIP_STHD_@@lhis06_4.jpg",
+      "used_for": "right",
+      "seen": "2026-12-23"
+    }
+  ]
+}

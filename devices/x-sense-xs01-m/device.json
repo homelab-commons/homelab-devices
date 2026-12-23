@@ -1,0 +1,58 @@
+{
+  "manufacturer": "X-Sense",
+  "model": "XS01-M",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 78,
+    "depth": 78,
+    "height": 48
+  },
+  "weight": 91,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture with dimensions",
+      "accuracy": "approximate",
+      "estimated": [
+        "vent holes, outline and colours, after a photo-like picture"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "product picture with dimensions",
+      "accuracy": "approximate",
+      "estimated": [
+        "vent holes, outline and colours, after a photo-like picture"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Replaceable battery; battery life 10 years",
+    "Wireless interlink"
+  ],
+  "sources": [
+    {
+      "what": "data sheet by a retailer",
+      "url": "https://www.sitebox.ltd.uk/docs/RedArrow_XS01_M/(XS01-M)%20X-Sense%20Pro%20-%20Link%20Smoke%20XS01.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "product picture at a retailer",
+      "url": "https://file.visiotechsecurity.com/images/productos/products/XS01-M/detalle4.png",
+      "used_for": "front, right side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

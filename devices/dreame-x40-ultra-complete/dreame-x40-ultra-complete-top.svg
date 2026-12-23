@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 1412 1412" width="353mm" height="353mm" role="img" aria-label="Dreame X40 Ultra Complete, robot, top">
+<title>Dreame X40 Ultra Complete, robot, top</title>
+<defs><linearGradient id="dreame-x40-ultra-complete-top-gold"><stop offset="0" stop-color="#cdbfa9"/><stop offset="0.5" stop-color="#f3eadb"/><stop offset="1" stop-color="#cbbca4"/></linearGradient></defs>
+<g id="dreame-x40-ultra-complete-top-mops"><circle cx="365.08" cy="1195.77" r="182.01" fill="#4a4b4d" stroke="#2a2b2d" stroke-width="4"/><circle cx="1031.75" cy="1195.77" r="182.01" fill="#4a4b4d" stroke="#2a2b2d" stroke-width="4"/></g>
+<g id="dreame-x40-ultra-complete-top-side-brush"><path d="M1132.28 169.31 l19.05 -63.49" stroke="#5a5b5d" stroke-width="20"/><path d="M1335.45 414.81 l48.68 35.98" stroke="#5a5b5d" stroke-width="20"/></g>
+<circle cx="700" cy="700" r="693.12" id="dreame-x40-ultra-complete-top-robot" fill="#e3e3e2" stroke="#a9a7a2" stroke-width="2"/>
+<circle cx="700" cy="698.41" r="656.08" fill="#f8f8f7" stroke="#c3c3c1" stroke-width="2"/>
+<path d="M79.37 502.65 H211.64 L291.01 458.2 H534.39 M873.02 465.61 H1111.11 L1195.77 520.63 H1328.04" fill="none" stroke="#c3c3c1" stroke-width="4"/>
+<g id="dreame-x40-ultra-complete-top-buttons"><rect x="587.3" y="177.78" width="243.39" height="63.49" rx="31.75" fill="#f1f1f0" stroke="#d5d5d4" stroke-width="2"/><circle cx="621.16" cy="210.58" r="11.64" fill="none" stroke="#9a9a98" stroke-width="2.5"/><circle cx="710.05" cy="210.58" r="11.64" fill="none" stroke="#9a9a98" stroke-width="2.5"/><circle cx="798.94" cy="210.58" r="11.64" fill="none" stroke="#9a9a98" stroke-width="2.5"/></g>
+<g id="dreame-x40-ultra-complete-top-lidar"><rect x="534.39" y="296.3" width="338.62" height="338.62" rx="137.57" fill="#c9c9c8" stroke="#a9a7a2" stroke-width="2"/><rect x="560.85" y="325.93" width="283.6" height="283.6" rx="118.52" fill="url(#dreame-x40-ultra-complete-top-gold)" stroke="#fff" stroke-width="4"/></g>
+<text x="693.12" y="1219.05" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" fill="#b7a27e" text-anchor="middle" font-weight="bold" letter-spacing="3">DREAME</text>
+</svg>

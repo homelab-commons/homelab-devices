@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-278 -8 880 2532" width="220mm" height="633mm" role="img" aria-label="LG 43UK6300LLB, left side">
+<title>LG 43UK6300LLB, left side</title>
+<defs></defs>
+<g id="lg-43uk6300llb-left-foot"><path d="M200.88 2290 L116.64 2290 L-270 2516 L-230 2516 L158.76 2350 L554 2516 L594 2516 Z" fill="#3f4042" stroke="#0b0c0e" stroke-width="2"/></g>
+<path d="M324 0 L207.36 0 Q32.4 299 25.92 782 L25.92 1840 L0 1909 L0 2265.5 L64.8 2300 L324 2300 Z" id="lg-43uk6300llb-left-case" stroke-linejoin="round" fill="#2c2c2e" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="265.68" y="0" width="58.32" height="2300" fill="#1d1e20" stroke="#0b0c0e" stroke-width="2"/>
+<rect x="25.92" y="998.2" width="136.08" height="719.9" rx="10" id="lg-43uk6300llb-left-side-recess" fill="#1b1c1e" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="53.48" y="1058" width="68" height="598" rx="4" fill="#29292b" stroke="#0b0c0e" stroke-width="2"/>
+<rect x="79.48" y="1070" width="16" height="214" rx="3" id="lg-43uk6300llb-left-ci-slot" fill="#08090a"/>
+<g id="lg-43uk6300llb-left-port-hdmi-1" class="port" data-port="hdmi-1" data-label="HDMI IN 1" data-type="hdmi"><title>hdmi-1, hdmi</title><path d="M74.48 1377 L74.48 1437 L92.48 1437 L101.48 1428 L101.48 1386 L92.48 1377 Z" fill="#08090a" stroke="#aeb3b9" stroke-width="3"/><rect x="84.48" y="1388" width="4" height="38" fill="#8d9298"/><rect x="70.48" y="1373" width="34" height="68" rx="2.5" id="lg-43uk6300llb-left-port-hdmi-1-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<g id="lg-43uk6300llb-left-port-hdmi-2" class="port" data-port="hdmi-2" data-label="HDMI IN 2 (ARC)" data-type="hdmi"><title>hdmi-2, hdmi</title><path d="M74.48 1475 L74.48 1535 L92.48 1535 L101.48 1526 L101.48 1484 L92.48 1475 Z" fill="#08090a" stroke="#aeb3b9" stroke-width="3"/><rect x="84.48" y="1486" width="4" height="38" fill="#8d9298"/><rect x="70.48" y="1471" width="34" height="68" rx="2.5" id="lg-43uk6300llb-left-port-hdmi-2-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<g id="lg-43uk6300llb-left-port-usb-1" class="port" data-port="usb-1" data-label="USB IN 1" data-type="usb-a"><title>usb-1, usb-a</title><rect x="73.48" y="1573" width="28" height="54" rx="2" fill="#08090a" stroke="#b4b8bd" stroke-width="3"/><rect x="88.48" y="1579" width="8" height="42" fill="#e8eaed"/><rect x="72.48" y="1572" width="30" height="56" rx="2.5" id="lg-43uk6300llb-left-port-usb-1-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

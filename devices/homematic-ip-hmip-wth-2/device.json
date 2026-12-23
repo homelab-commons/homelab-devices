@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-WTH-2",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 86,
+    "depth": 25,
+    "height": 86
+  },
+  "weight": 100,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "colours"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "depth of the frame and the protruding parts"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn with the supplied 86 mm frame; without it the device is 55 x 55 mm",
+    "Weight with batteries; two AAA batteries (LR03)",
+    "Radio: Homematic IP, 868 MHz"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://homematic-ip.com/sites/default/files/downloads/143159a0_hmip-wth-2_datasheet_g_0.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://asset.re-in.de/isa/160267/c1/-/de/1500178_BB_00_FB/Homematic-IP-Funk-Wandthermostat-HmIP-WTH-2.webp",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://asset.re-in.de/isa/160267/c1/-/de/1500178_ZB_00_FB/Homematic-IP-Funk-Wandthermostat-HmIP-WTH-2.webp",
+      "used_for": "left",
+      "seen": "2026-12-23"
+    }
+  ]
+}

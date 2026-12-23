@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 388 560" width="97mm" height="140mm" role="img" aria-label="IKEA KAJPLATS E27 806 lm G95, clear, front">
+<title>IKEA KAJPLATS E27 806 lm G95, clear, front</title>
+<defs></defs>
+<path d="M190 0 C294.72 0 380 84.14 380 187.93 C380 271.28 326.45 331.83 280.44 361.71 C259.81 375.08 258.23 385.3 258.23 408.89 V414.39 Q258.23 430.91 240.77 432.48 H139.23 Q121.77 430.91 121.77 414.39 V408.89 C121.77 385.3 120.19 375.08 99.56 361.71 C53.55 331.83 0 271.28 0 187.93 C0 84.14 85.28 0 190 0 Z" id="ikea-kajplats-e27-806lm-g95-front-glass" fill="#f4f3ee" stroke="#aeb1b4" stroke-width="1.5"/>
+<g id="ikea-kajplats-e27-806lm-g95-front-filaments"><path d="M147.95 62.91 L128.12 338.12" stroke="#f0c25a" stroke-width="4" stroke-linecap="round"/><path d="M174.93 62.91 L167.79 338.12" stroke="#f0c25a" stroke-width="4" stroke-linecap="round"/><path d="M202.69 62.91 L211.42 338.12" stroke="#f0c25a" stroke-width="4" stroke-linecap="round"/><path d="M228.08 62.91 L248.71 338.12" stroke="#f0c25a" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M174.93 432.48 V290.94 L147.95 62.91 H228.08 L203.49 290.94 V432.48" fill="none" stroke="#aeb1b4" stroke-width="1.2"/>
+<rect x="162.23" y="388.44" width="52.36" height="20.44" rx="6" fill="#55585d"/>
+<text x="188.41" y="402.6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.5" fill="#fff" text-anchor="middle" font-weight="bold">IKEA</text>
+<rect x="136.05" y="430.91" width="104.72" height="97.78" id="ikea-kajplats-e27-806lm-g95-front-base" fill="#8d9298" stroke="#55595f"/>
+<path d="M136.05 450.56 L240.77 441.91" stroke="#55595f" stroke-width="3" stroke-linecap="round"/>
+<path d="M136.05 467.86 L240.77 459.21" stroke="#55595f" stroke-width="3" stroke-linecap="round"/>
+<path d="M136.05 485.16 L240.77 476.51" stroke="#55595f" stroke-width="3" stroke-linecap="round"/>
+<path d="M136.05 502.46 L240.77 493.81" stroke="#55595f" stroke-width="3" stroke-linecap="round"/>
+<path d="M136.05 519.76 L240.77 511.11" stroke="#55595f" stroke-width="3" stroke-linecap="round"/>
+<path d="M139.23 528.41 H237.6 L212.21 540.21 Q209.04 552 188.41 552 Q167.79 552 164.61 540.21 Z" fill="#e6e7e5" stroke="#8d9298"/>
+</svg>

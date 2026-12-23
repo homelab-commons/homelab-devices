@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 488 306" width="122mm" height="76.5mm" role="img" aria-label="GL.iNet Beryl AX (GL-MT3000), front">
+<title>GL.iNet Beryl AX (GL-MT3000), front</title>
+<defs><linearGradient id="glinet-gl-mt3000-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eceef0"/><stop offset="1" stop-color="#c3c8cc"/></linearGradient></defs>
+<rect x="0" y="0" width="27" height="280" rx="9" id="glinet-gl-mt3000-front-antenna-left" fill="#dfe2e5" stroke="#8d9298" stroke-width="1"/>
+<rect x="453" y="0" width="27" height="280" rx="9" id="glinet-gl-mt3000-front-antenna-right" fill="#dfe2e5" stroke="#8d9298" stroke-width="1"/>
+<rect x="69.26" y="289.47" width="28.84" height="8.53" rx="2" fill="#9a9fa4"/>
+<rect x="381.9" y="289.47" width="28.84" height="8.53" rx="2" fill="#9a9fa4"/>
+<path d="M98.1 162 H381.9 C424.01 162 454 200.93 454 232.93 C454 270.27 432.66 292.13 392.28 292.13 H87.72 C47.34 292.13 26 270.27 26 232.93 C26 200.93 55.99 162 98.1 162 Z" id="glinet-gl-mt3000-front-case" fill="url(#glinet-gl-mt3000-front-body)" stroke="#8d9298" stroke-width="1.2"/>
+<rect x="26" y="237.2" width="428" height="1" fill="#8d9298"/>
+<rect x="215" y="237.2" width="50" height="4.5" rx="2" id="glinet-gl-mt3000-front-led" fill="#4a4d52"/>
+</svg>

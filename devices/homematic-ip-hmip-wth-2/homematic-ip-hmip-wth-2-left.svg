@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 108 352" width="27mm" height="88mm" role="img" aria-label="Homematic IP HmIP-WTH-2, left side">
+<title>Homematic IP HmIP-WTH-2, left side</title>
+<defs></defs>
+<path d="M0 18.54 L36.69 0 L48.2 0 L48.2 344 L12.95 344 L0 339.88 Z" id="homematic-ip-hmip-wth-2-left-frame" fill="#f1f1ef" stroke="#b9bbbd"/>
+<rect x="48.2" y="58.36" width="38.13" height="218.35" rx="3" fill="#fafaf9" stroke="#a9acaf"/>
+<rect x="81.29" y="61.8" width="5.04" height="133.89" fill="#9da1a4"/>
+<rect x="84.17" y="195.69" width="15.83" height="72.78" rx="8" id="homematic-ip-hmip-wth-2-left-wheel" fill="#ececea" stroke="#a9acaf"/>
+<rect x="61.15" y="254.05" width="15.83" height="2.75" fill="#3a3d40"/>
+<rect x="61.15" y="262.29" width="15.83" height="2.75" fill="#3a3d40"/>
+</svg>
