@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 528 372" width="132mm" height="93mm" role="img" aria-label="GL.iNet Slate 7 Pro (GL-BE10000), top, antennas folded">
+<title>GL.iNet Slate 7 Pro (GL-BE10000), top, antennas folded</title>
+<defs><linearGradient id="glinet-slate-7-pro-top-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6167"/><stop offset="1" stop-color="#474e53"/></linearGradient><linearGradient id="glinet-slate-7-pro-top-antenna" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#70767b"/><stop offset="1" stop-color="#4a5055"/></linearGradient></defs>
+<rect x="0" y="12.34" width="22" height="339.3" rx="9" id="glinet-slate-7-pro-top-antenna-left" fill="url(#glinet-slate-7-pro-top-antenna)" stroke="#17181a" stroke-width="1.2"/>
+<rect x="498" y="12.34" width="22" height="339.3" rx="9" id="glinet-slate-7-pro-top-antenna-right" fill="url(#glinet-slate-7-pro-top-antenna)" stroke="#17181a" stroke-width="1.2"/>
+<path d="M48 0 L472 0 L496 16 L496 348 L472 364 L48 364 L24 348 L24 16 Z" id="glinet-slate-7-pro-top-case" fill="url(#glinet-slate-7-pro-top-lid)" stroke="#17181a" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="99.19" y="70.95" width="318.61" height="228.26" rx="14" fill="#0f1011" stroke="#2a2d31"/>
+<rect x="141.27" y="92.54" width="240.46" height="183.53" id="glinet-slate-7-pro-top-screen" fill="#2d2d2e"/>
+</svg>

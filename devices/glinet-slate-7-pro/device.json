@@ -1,0 +1,106 @@
+{
+  "manufacturer": "GL.iNet",
+  "model": "Slate 7 Pro (GL-BE10000)",
+  "category": "router",
+  "part_number": "GL-BE10000",
+  "netbox": null,
+  "size_mm": {
+    "width": 130,
+    "depth": 91,
+    "height": 36
+  },
+  "weight": 328,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wan",
+      "label": "WAN 2.5G",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan",
+      "label": "LAN 2.5G",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "pd",
+      "label": "PD 5V/9V/12V",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 12,
+      "maximum_draw": 20,
+      "description": "5 V 3 A, 9 V 3 A or 12 V 2.5 A; maximum draw without a USB device"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "data",
+      "label": "DATA USB 3.0",
+      "type": "usb-c",
+      "description": "USB 3.0, supplies up to 5 V 2 A"
+    }
+  ],
+  "views": {
+    "rear": {
+      "title": "rear with antennas",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "pd",
+        "wan",
+        "lan",
+        "data"
+      ],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "length and shape of the antennas",
+        "curve of the lid"
+      ]
+    },
+    "top": {
+      "title": "top, antennas folded",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture is small, distances to about 1 mm"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The width includes the folded antennas"
+  ],
+  "sources": [
+    {
+      "what": "GL.iNet data sheet",
+      "url": "https://static.gl-inet.com/www/images/products/datasheet/be10000_datasheet_20260401.pdf",
+      "used_for": "size, weight, ports, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "NASCompares review",
+      "url": "https://nascompares.com/wp-content/uploads/2026/04/Gl.iNet-Slate-7-Pro-Review-26-2000x1506.webp",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "GL.iNet manual",
+      "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-be10000/",
+      "used_for": "top, names of the ports",
+      "seen": "2026-12-23"
+    }
+  ]
+}

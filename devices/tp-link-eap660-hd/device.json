@@ -1,0 +1,90 @@
+{
+  "manufacturer": "TP-Link",
+  "model": "Omada EAP660 HD (v1)",
+  "category": "access-point",
+  "part_number": "EAP660 HD",
+  "netbox": null,
+  "size_mm": {
+    "width": 243,
+    "depth": 243,
+    "height": 64
+  },
+  "weight": 880,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "eth",
+      "label": "2.5G ETH(PoE)",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45",
+      "poe_mode": "pd",
+      "poe_type": "type2-ieee802.3at"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "dc",
+      "label": "12V 2A",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 2,
+      "connector": "barrel"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's manual drawing",
+      "accuracy": "exact",
+      "estimated": [
+        "place of the LED"
+      ]
+    },
+    "bottom": {
+      "title": "underside",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "eth",
+        "dc"
+      ],
+      "basis": "maker's manual drawing",
+      "accuracy": "exact",
+      "estimated": [
+        "the sockets are seen edge-on in the wall of the recess"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "For hardware version 1; other versions can differ"
+  ],
+  "sources": [
+    {
+      "what": "TP-Link installation guide",
+      "url": "https://static.tp-link.com/2020/202007/20200710/7106508939-EAP660%20HD%26EAP620HDIG.pdf",
+      "used_for": "top and underside",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "TP-Link data sheet",
+      "url": "https://static.tp-link.com/upload/product-overview/2025/202512/20251217/Datasheet_EAP660%20HD.pdf",
+      "used_for": "size, weight, ports",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "TP-Link product picture",
+      "url": "https://static.tp-link.com/upload/image-line/EAP660_HD_UN_1.0_3_large_20251117023944g.jpg",
+      "used_for": "colour and LED",
+      "seen": "2026-12-23"
+    }
+  ]
+}

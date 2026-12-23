@@ -1,0 +1,97 @@
+{
+  "manufacturer": "ArkKVM",
+  "model": "KVM over IP",
+  "category": "kvm",
+  "netbox": null,
+  "size_mm": {
+    "width": 52,
+    "depth": 67.8,
+    "height": 40.77
+  },
+  "interfaces": [
+    {
+      "name": "lan",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45",
+      "poe_mode": "pd",
+      "poe_type": "type1-ieee802.3af"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "maximum_draw": 5,
+      "description": "also USB 2.0 keyboard, mouse and drive to the computer"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "extension",
+      "type": "other",
+      "connector": "rj12",
+      "description": "ATX power control board"
+    },
+    {
+      "name": "hdmi",
+      "label": "HDMI",
+      "type": "hdmi",
+      "description": "input from the computer"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "content of the screen"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "lan",
+        "extension",
+        "usb-c",
+        "hdmi"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker calls the drawn side the right one; the left one here is the one seen when the screen faces you"
+  ],
+  "sources": [
+    {
+      "what": "ArkKVM documentation",
+      "url": "https://www.arkkvm.com/docs/getting-started/what-is-arkkvm",
+      "used_for": "size, front, rear, side, ports, power",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "manufacturer": "TP-Link",
+  "model": "Omada ER7206 (v1)",
+  "category": "router",
+  "part_number": "ER7206",
+  "netbox": "tp-link-er7206",
+  "size_mm": {
+    "width": 226,
+    "depth": 131,
+    "height": 35
+  },
+  "weight": 0.9,
+  "weight_unit": "kg",
+  "interfaces": [
+    {
+      "name": "sfp-wan",
+      "label": "SFP WAN",
+      "type": "1000base-x-sfp",
+      "speed_mbps": 1000,
+      "connector": "sfp"
+    },
+    {
+      "name": "wan1",
+      "label": "WAN 1",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wan-lan2",
+      "label": "WAN/LAN 2",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "wan-lan3",
+      "label": "WAN/LAN 3",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan4",
+      "label": "LAN 4",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    },
+    {
+      "name": "lan5",
+      "label": "LAN 5",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "label": "100-240V~50/60Hz 0.2A",
+      "type": "iec-60320-c6",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "maximum_draw": 9
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "sfp-wan",
+        "wan1",
+        "wan-lan2",
+        "wan-lan3",
+        "lan4",
+        "lan5"
+      ],
+      "basis": "maker's product photo",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear, power side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power"
+      ],
+      "basis": "maker's product photo",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "For hardware version 1; other versions can differ"
+  ],
+  "sources": [
+    {
+      "what": "TP-Link product photo, front",
+      "url": "https://static.tp-link.com/ER7206(UN)1_large_1609659040119c.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "TP-Link product photo, rear",
+      "url": "https://static.tp-link.com/upload/image-line/overview_ER7206(UN)1.0_3_large_20230224092802b.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "TP-Link data sheet, version 1",
+      "url": "https://static.tp-link.com/2021/202103/20210304/ER7206(UN)1.0_Datasheet.pdf",
+      "used_for": "size, ports",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "NetBox Device Type Library (CC0)",
+      "url": "https://github.com/netbox-community/devicetype-library/blob/master/device-types/TP-Link/ER7206.yaml",
+      "used_for": "weight, maximum power, type of the power inlet",
+      "seen": "2026-12-23"
+    }
+  ]
+}

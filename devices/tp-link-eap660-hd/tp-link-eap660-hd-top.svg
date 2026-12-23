@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 980 980" width="245mm" height="245mm" role="img" aria-label="TP-Link Omada EAP660 HD (v1), top">
+<title>TP-Link Omada EAP660 HD (v1), top</title>
+<defs><linearGradient id="tp-link-eap660-hd-top-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eceef1"/></linearGradient></defs>
+<circle cx="486" cy="486" r="486" id="tp-link-eap660-hd-top-case" fill="url(#tp-link-eap660-hd-top-lid)" stroke="#aeb3b9" stroke-width="1.5"/>
+<circle cx="486" cy="486" r="481" fill="none" stroke="#d9dde2" stroke-width="2"/>
+<circle cx="486" cy="486" r="175.2" fill="#f4f5f7" stroke="#c9ced4" stroke-width="2"/>
+<text x="486" y="500" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44" fill="#8d9298" text-anchor="middle" font-weight="bold">tp-link</text>
+<rect x="477" y="836" width="18" height="5" rx="2.5" id="tp-link-eap660-hd-top-led" fill="#4fb3ef"/>
+</svg>
