@@ -1,0 +1,49 @@
+{
+  "manufacturer": "Tuya",
+  "model": "temperature and humidity sensor ZY-ZTH02",
+  "part_number": "ZY-ZTH02",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 25,
+    "depth": 20,
+    "height": 71
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions and sizes of the parts, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on two AAA batteries and talks Zigbee; it has no ports",
+    "The size is from a seller's manual; other sensors are sold under the same name",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/ZY-ZTH02.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "seller's manual",
+      "url": "https://manuals.plus/ae/1005007663604092",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

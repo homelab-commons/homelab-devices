@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 108 334" width="27mm" height="83.5mm" role="img" aria-label="Excellux temperature and humidity sensor ZG-105NTH, front">
+<title>Excellux temperature and humidity sensor ZG-105NTH, front</title>
+<defs></defs>
+<path d="M50 280V326" stroke="#b9bcc0" stroke-width="11" fill="none"/>
+<path d="M50 280V326" stroke="#f4f4f3" stroke-width="9" fill="none"/>
+<rect x="0" y="0" width="100" height="284" rx="30" id="excellux-zg-105nth-front-case" fill="#fbfbfb" stroke="#b9bcc0" stroke-width="1.2"/>
+<rect x="7" y="7" width="86" height="270" rx="24" fill="none" stroke="#e1e3e5" stroke-width="1.2"/>
+<circle cx="50" cy="238" r="2.4" fill="#55585d"/>
+</svg>

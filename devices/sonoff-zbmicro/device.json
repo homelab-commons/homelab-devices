@@ -1,0 +1,97 @@
+{
+  "manufacturer": "SONOFF",
+  "model": "ZBMicro",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 31,
+    "depth": 33,
+    "height": 26.5
+  },
+  "weight": 17.6,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "usb-in",
+      "type": "usb-a",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 22,
+      "maximum_draw": 36,
+      "description": "USB-A plug, 4.6 A at most"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "usb-out",
+      "type": "usb-a",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 22,
+      "power_port": "usb-in",
+      "description": "switched, also USB 2.0 data"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "usb-out"
+      ],
+      "basis": "maker's line drawings, slightly turned",
+      "accuracy": "approximate",
+      "estimated": [
+        "position of the USB socket, after drawings at an angle"
+      ]
+    },
+    "top": {
+      "title": "top, plug at the rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-in"
+      ],
+      "basis": "maker's line drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "measured on a line drawing",
+        "length of the plug, about 12 mm"
+      ]
+    }
+  },
+  "missing": [
+    "Rear with the USB plug seen head-on"
+  ],
+  "missing_sides": [
+    "rear"
+  ],
+  "notes": [
+    "The maker gives 33 x 31 x 26.5 mm without naming the sides; they are assigned after the drawings, with the depth without the plug",
+    "The QR code on the front is left out"
+  ],
+  "sources": [
+    {
+      "what": "SONOFF help page",
+      "url": "https://help.sonoff.tech/docs/zbmicro",
+      "used_for": "size, weight, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "SONOFF drawing from above",
+      "url": "https://resource-wangsu.helplook.net/docker_production/a4j0b0/article/7GIOunnJ/6855008119a21.webp",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "SONOFF drawing at an angle",
+      "url": "https://resource-wangsu.helplook.net/docker_production/a4j0b0/article/7GIOunnJ/6855007f84626.webp",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

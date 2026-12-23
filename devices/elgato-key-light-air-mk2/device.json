@@ -1,0 +1,90 @@
+{
+  "manufacturer": "Elgato",
+  "model": "Key Light Air MK.2",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 319,
+    "depth": 33,
+    "height": 207
+  },
+  "weight": 735,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 20,
+      "maximum_draw": 30,
+      "description": "USB PD up to 30 W; 27 W or more for full brightness"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's straight pictures",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "maker's pictures, slightly angled",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "positions of the port, button and threads, after pictures taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The side threads and the desk mount are shown only as far as the pictures allow; the mount is not drawn",
+    "The power button underneath is not drawn"
+  ],
+  "sources": [
+    {
+      "what": "Elgato technical specifications",
+      "url": "https://help.elgato.com/hc/en-us/articles/48851735455761-Elgato-Key-Light-Air-MK-2-Technical-Specifications",
+      "used_for": "size, weight, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Elgato product picture",
+      "url": "https://d32bbxx72p2025.cloudfront.net/images/Key_Light_Air_Mk_oVu4Zvs.2_-_Front.width-2160.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Elgato product picture",
+      "url": "https://res.cloudinary.com/elgato-pwa/image/upload/v1784550363/Products/10LAM9901%20(Key%20Light%20Air%20MK.2)/ATF/Magsafe.jpg",
+      "used_for": "rear, port, voltages on the label",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Elgato product picture",
+      "url": "https://d32bbxx72p2025.cloudfront.net/images/Key_Light_Air_Mk_p8oxJSK.2_-_Back.width-2160.png",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 356 168" width="89mm" height="42mm" role="img" aria-label="Homematic IP HmIP-DSD-PCB doorbell signal sensor, bottom">
+<title>Homematic IP HmIP-DSD-PCB doorbell signal sensor, bottom</title>
+<defs></defs>
+<rect x="321.5" y="41.41" width="25.04" height="11.25" fill="#1f2124"/>
+<rect x="0" y="0" width="320" height="160" rx="3" id="homematic-ip-hmip-dsd-pcb-bottom-case" fill="#f1f1ee" stroke="#a9acaf" stroke-width="1.2"/>
+<rect x="150.74" y="2.56" width="78.12" height="102.75" rx="2" fill="#3f8f52"/>
+<rect x="156.24" y="14.31" width="67.1" height="85.37" rx="3" id="homematic-ip-hmip-dsd-pcb-bottom-radio-module" fill="#b4b8bd"/>
+<circle cx="13.52" cy="14.82" r="6" fill="#fbfbfa" stroke="#8d9298"/>
+<circle cx="13.52" cy="146.71" r="6" fill="#fbfbfa" stroke="#8d9298"/>
+<circle cx="270.42" cy="14.82" r="6" fill="#fbfbfa" stroke="#8d9298"/>
+<circle cx="270.42" cy="146.71" r="6" fill="#fbfbfa" stroke="#8d9298"/>
+<rect x="106.17" y="97.12" width="14.02" height="28.63" rx="1" fill="#2a2d31"/>
+<rect x="253.4" y="73.61" width="13.02" height="22.49" rx="1" fill="#2a2d31"/>
+<rect x="281.44" y="84.86" width="9.01" height="15.34" rx="1" fill="#2a2d31"/>
+<rect x="291.46" y="84.86" width="7.01" height="15.34" rx="1" fill="#2a2d31"/>
+<rect x="281.44" y="104.28" width="9.01" height="15.34" rx="1" fill="#2a2d31"/>
+<rect x="291.46" y="104.28" width="7.01" height="15.34" rx="1" fill="#2a2d31"/>
+<rect x="306.48" y="131.88" width="12.02" height="23" rx="1" fill="#2a2d31"/>
+<circle cx="149.23" cy="134.95" r="2.6" fill="#d9b45b"/>
+<circle cx="157.25" cy="134.95" r="2.6" fill="#d9b45b"/>
+<circle cx="165.26" cy="134.95" r="2.6" fill="#d9b45b"/>
+<circle cx="173.27" cy="134.95" r="2.6" fill="#d9b45b"/>
+<circle cx="181.28" cy="134.95" r="2.6" fill="#d9b45b"/>
+<circle cx="189.3" cy="134.95" r="2.6" fill="#d9b45b"/>
+<g id="homematic-ip-hmip-dsd-pcb-bottom-port-in1" class="port" data-port="in1" data-label="IN1 / GND" data-type="other"><title>in1, other</title><rect x="236.37" y="26.07" width="10.02" height="15.85" rx="1" fill="#c08a5a"/><rect x="251.89" y="26.07" width="10.02" height="15.85" rx="1" fill="#c08a5a"/><rect x="235.37" y="23.51" width="34" height="20" rx="2.5" id="homematic-ip-hmip-dsd-pcb-bottom-port-in1-mark" fill="none" stroke="none" stroke-width="3"/></g>
+</svg>

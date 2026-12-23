@@ -1,0 +1,53 @@
+{
+  "manufacturer": "IKEA",
+  "model": "GUNNARP light panel, round",
+  "part_number": "T1828",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 400,
+    "depth": 50,
+    "height": 400
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "rim width, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The panel is wired to mains terminals inside; no cable or plug is part of it",
+    "The rim has a button on one side; which side is not known",
+    "No straight front picture",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://web.archive.org/web/20191030210448/https://www.ikea.com/gb/en/p/gunnarp-led-ceiling-wall-lamp-white-dimmable-white-spectrum-40360076/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/de/de/images/products/gunnarp-decken-wandleuchte-led-weiss-dimmbar-weissspektrum__0722219_PE733533_S5.JPG",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/de/de/images/products/gunnarp-decken-wandleuchte-led-weiss-dimmbar-weissspektrum__0718387_PE731523_S5.JPG",
+      "used_for": "rim and button",
+      "seen": "2026-12-23"
+    }
+  ]
+}

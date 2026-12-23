@@ -1,0 +1,74 @@
+{
+  "manufacturer": "Aqara",
+  "model": "Cube T1 Pro",
+  "part_number": "CTP-R01",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 45,
+    "depth": 45,
+    "height": 45
+  },
+  "weight": 76,
+  "weight_unit": "g",
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions and sizes of the parts, after a picture taken at an angle"
+      ]
+    },
+    "top": {
+      "title": "top",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions and sizes of the parts, after a picture taken at an angle"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "product picture taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions and sizes of the parts, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "Only the three faces seen in the picture are drawn; the dot patterns of the other three are not known"
+  ],
+  "sources": [
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/CTP-R01.png",
+      "used_for": "front, top, right side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker specifications",
+      "url": "https://www.aqara.com/eu/product/cube-t1-pro/specs/",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    }
+  ]
+}

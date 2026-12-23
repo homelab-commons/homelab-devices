@@ -1,0 +1,100 @@
+{
+  "manufacturer": "Amazon",
+  "model": "Echo Show 5 (2nd generation)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 148,
+    "depth": 73,
+    "height": 86
+  },
+  "other-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "connector": "barrel",
+      "description": "power input; no source gives the voltage"
+    },
+    {
+      "name": "micro-usb",
+      "type": "other",
+      "connector": "usb-micro-b"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "the case is taken from the 1st generation, which has the same size; compared with a hand-held photo",
+        "content of the screen"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "micro-usb"
+      ],
+      "basis": "photo taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the ports, after a picture taken at an angle",
+        "buttons on the top edge, taken from the 1st generation"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "curve of the rear, taken from the 1st generation"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The size comes from a review; it is the same as that of the 1st generation",
+    "Drawn in black; the photos show the blue one",
+    "The power socket is listed under the other ports, because no source gives its voltage",
+    "No source gives the weight"
+  ],
+  "sources": [
+    {
+      "what": "TechRadar review",
+      "url": "https://www.techradar.com/au/reviews/amazon-echo-show-5-2nd-generation",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in an Android Central review",
+      "url": "https://cdn.mos.cms.futurecdn.net/sVTbpFA2uHQBkJfFzLuBeK.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in an Android Central review",
+      "url": "https://cdn.mos.cms.futurecdn.net/6UQCa9p8J3oewM9P68AhKg.jpg",
+      "used_for": "rear, ports",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in an Android Central review",
+      "url": "https://cdn.mos.cms.futurecdn.net/tHwTtjAbzV78Jt2hyJYMHV.jpg",
+      "used_for": "left side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 276 220" width="69mm" height="55mm" role="img" aria-label="IKEA ASKVADER on/off switch, top">
+<title>IKEA ASKVADER on/off switch, top</title>
+<defs></defs>
+<rect x="48" y="0" width="220" height="212" rx="14" id="ikea-askvader-e1836-top-case" fill="#f1f1ed" stroke="#b9bcbf" stroke-width="1.5"/>
+<rect x="0" y="70" width="48" height="72" rx="8" id="ikea-askvader-e1836-top-plug" fill="#e6e8ea" stroke="#aeb1b4" stroke-width="1.5"/>
+<circle cx="158" cy="106" r="22" fill="#f7f7f4" stroke="#aeb1b4" stroke-width="1.5"/>
+<path d="M149 99.0 A11 11 0 1 0 167 99.0 M158 92.0 V106.0" fill="none" stroke="#6b7076" stroke-width="3"/>
+<rect x="210" y="102" width="8" height="8" fill="#8d9298"/>
+<path d="M233 99 L245 106 L233 113 Z" fill="#b9bcbf"/>
+</svg>

@@ -1,0 +1,58 @@
+{
+  "manufacturer": "Philips",
+  "model": "Hue Play gradient lightstrip 55 inch",
+  "part_number": "LCX001",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 2165,
+    "depth": 16,
+    "height": 17
+  },
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's picture of the box contents",
+      "accuracy": "approximate",
+      "estimated": [
+        "size of the controller, about 31 x 49 mm, and of the adapter, about 38 x 78 mm, derived from the length of the coiled strip",
+        "the strip is shortened; its full length is 2165 mm",
+        "the places of the parts beside each other are free"
+      ]
+    }
+  },
+  "missing": [
+    "sockets of the controller: no picture shows them"
+  ],
+  "notes": [
+    "The size given is that of the strip",
+    "The maker gives no size for controller and adapter",
+    "The adapter takes mains power of 220-240 V",
+    "No end view of the controller and of the strip profile",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-color-ambiance-play-gradient-lightstrip-55-inch/8718699784751",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips product picture",
+      "url": "https://www.assets.signify.com/is/image/Signify/8718699784751-929002422701-Carousel-BoxContentShot-WITB_04?wid=1500&fmt=jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips product picture",
+      "url": "https://www.assets.signify.com/is/image/Signify/8718699784751-929002422701-Carousel-AlternativeProduct-APP_03?wid=1500&fmt=jpg",
+      "used_for": "strip",
+      "seen": "2026-12-23"
+    }
+  ]
+}

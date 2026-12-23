@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 132 188" width="33mm" height="47mm" role="img" aria-label="SONOFF ZBMicro, top, plug at the rear">
+<title>SONOFF ZBMicro, top, plug at the rear</title>
+<defs></defs>
+<g id="sonoff-zbmicro-top-port-usb-in" class="port" data-port="usb-in" data-type="usb-a" data-voltage="5-22 V DC"><title>usb-in, usb-a, 5-22 V DC</title><rect x="38" y="0" width="48" height="50" rx="1" fill="#c9ccd0" stroke="#6b7076"/><rect x="45" y="22" width="10" height="9" rx="1" fill="#2a2d31" stroke="#7d8186" stroke-width="0.6"/><rect x="69" y="22" width="10" height="9" rx="1" fill="#2a2d31" stroke="#7d8186" stroke-width="0.6"/><rect x="38" y="0" width="48" height="48" rx="2.5" id="sonoff-zbmicro-top-port-usb-in-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<rect x="1" y="48" width="122" height="42.24" rx="3" fill="#eceef0" stroke="#b4b8bd" stroke-width="1.2"/>
+<path d="M0 85.2 L124 85.2 L122 180 L2 180 Z" id="sonoff-zbmicro-top-case" fill="#f4f5f6" stroke="#b4b8bd" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="62" cy="142" r="12" id="sonoff-zbmicro-top-button" fill="#fafafa" stroke="#8d9298" stroke-width="1.2"/>
+<circle cx="62" cy="114.8" r="2.2" id="sonoff-zbmicro-top-led1" fill="#8d9298"/>
+<circle cx="62" cy="100.4" r="2.2" id="sonoff-zbmicro-top-led2" fill="#8d9298"/>
+</svg>

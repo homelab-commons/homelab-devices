@@ -1,0 +1,73 @@
+{
+  "manufacturer": "Proxmark",
+  "model": "Proxmark5",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "other-ports": [
+    {
+      "name": "usb-c-host",
+      "type": "usb-c",
+      "description": "computer, charging and firmware update",
+      "drawn": false
+    },
+    {
+      "name": "usb-c-extended",
+      "type": "usb-c",
+      "description": "modules, SPI, UART and storage",
+      "drawn": false
+    },
+    {
+      "name": "gpio",
+      "type": "header",
+      "description": "10 pins, inside the case",
+      "drawn": false
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top, closed case",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "size, about 127 x 66 mm, derived from the pitch of the 10-pin header in the picture of the opened case"
+      ]
+    }
+  },
+  "missing": [
+    "Edges with the two USB-C sockets"
+  ],
+  "notes": [
+    "The maker gives no size",
+    "Port edges not drawn, no picture; which edges carry the USB-C sockets is not confirmed",
+    "The mountain picture on the label is left out"
+  ],
+  "sources": [
+    {
+      "what": "Proxmark picture of the closed case",
+      "url": "https://proxmark.com/_astro/PM5-Front-Trans.K8LrJvm__Q7sOY.webp",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Proxmark picture of the opened case",
+      "url": "https://proxmark.com/_astro/PM5-Front-Open-Trans.CCGiXznE_y2Pad.webp",
+      "used_for": "size, 10-pin header",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Proxmark5 getting started",
+      "url": "https://raw.githubusercontent.com/RfidResearchGroup/proxmark3/master/doc/md/PM5_Start_Here/Getting_Started_With_PM5.md",
+      "used_for": "ports",
+      "seen": "2026-12-23"
+    }
+  ]
+}

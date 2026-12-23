@@ -1,0 +1,77 @@
+{
+  "manufacturer": "Xiaomi",
+  "model": "Smart Tower Fan BPTS01DM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 310,
+    "depth": 310,
+    "height": 1111
+  },
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "maximum_draw": 22,
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's straight picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "top": {
+      "title": "top",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's picture from above",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "BPTS01DM is taken for dmaker.fan.p9; Xiaomi does not name the miot id",
+    "Rear not drawn, no straight picture; the fixed cable leaves the base there"
+  ],
+  "sources": [
+    {
+      "what": "Xiaomi specifications",
+      "url": "https://www.mi.com/de/product/xiaomi-smart-tower-fan/specs/",
+      "used_for": "size, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi product picture",
+      "url": "https://i02.appmifile.com/mi-com-product/images/xiaomi-smart-tower-fan/pc/img16.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi product picture",
+      "url": "https://i02.appmifile.com/mi-com-product/images/xiaomi-smart-tower-fan/pc/img14-1.jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    }
+  ]
+}

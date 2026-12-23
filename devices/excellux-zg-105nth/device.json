@@ -1,0 +1,44 @@
+{
+  "manufacturer": "Excellux",
+  "model": "temperature and humidity sensor ZG-105NTH",
+  "part_number": "ZG-105NTH",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 25 x 71 mm, derived from the similar body of the Tuya ZY-ZTH02"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "The maker gives no size",
+    "The probe on its cable leaves the body at the bottom; only the start of the cable is drawn, and whether it unplugs is not known",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/ZG-105NTH.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

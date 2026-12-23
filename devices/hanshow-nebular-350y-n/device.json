@@ -1,0 +1,43 @@
+{
+  "manufacturer": "Hanshow",
+  "model": "Nebular 350Y-N electronic shelf label",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "size, about 104 x 54 mm, derived from the 3.5 inch diagonal of the screen"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and has a radio link for its content; it has no ports",
+    "The maker gives no size",
+    "The model number is assumed from the description of the photo",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "photo at Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/ESL_350yn-2.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

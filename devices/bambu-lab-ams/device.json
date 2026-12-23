@@ -1,0 +1,103 @@
+{
+  "manufacturer": "Bambu Lab",
+  "model": "AMS",
+  "category": "3d-printer",
+  "netbox": null,
+  "size_mm": {
+    "width": 368,
+    "depth": 283,
+    "height": 224
+  },
+  "weight": 2500,
+  "weight_unit": "g",
+  "other-ports": [
+    {
+      "name": "filament",
+      "type": "other",
+      "description": "filament tube"
+    },
+    {
+      "name": "bus-left",
+      "type": "other",
+      "connector": "6-pin",
+      "description": "Bambu Bus, to the printer or a further AMS"
+    },
+    {
+      "name": "bus-right",
+      "type": "other",
+      "connector": "6-pin",
+      "description": "Bambu Bus, to the printer or a further AMS"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "approximate",
+      "estimated": [
+        "heights: the photo looks down on the device",
+        "outline of the lid"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "filament",
+        "bus-left",
+        "bus-right"
+      ],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "the photo cuts off the lid; its outline is estimated",
+        "look of the right bus socket: a plug covers it in the photo"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The first AMS of 2022, not the AMS 2 Pro, AMS lite or AMS HT",
+    "Drawn without spools",
+    "The quick start guide says that the 6-pin cable fits either socket; other descriptions name one 4-pin and one 6-pin socket",
+    "The printer feeds the AMS over the bus cable; no source gives the voltage"
+  ],
+  "sources": [
+    {
+      "what": "Bambu Lab wiki, dimension drawing",
+      "url": "https://wiki.bambulab.com/x1/manual/intro-ams/ams-lid-size1.png",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Bambu Lab wiki, photo",
+      "url": "https://wiki.bambulab.com/x1/manual/intro-ams/ams-photo.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in the Bambu Lab blog",
+      "url": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2022/05/back-1.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Bambu Lab quick start guide",
+      "url": "https://cdn1.bambulab.com/documentation/Quick%20Start%20Guide%20for%20X1-Carbon%20Combo.pdf",
+      "used_for": "bus sockets",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "MatterHackers shop page",
+      "url": "https://www.matterhackers.com/store/l/bambu-lab-ams-automatic-material-system",
+      "used_for": "weight",
+      "seen": "2026-12-23"
+    }
+  ]
+}

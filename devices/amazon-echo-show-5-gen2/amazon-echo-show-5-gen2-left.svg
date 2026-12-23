@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 300 352" width="75mm" height="88mm" role="img" aria-label="Amazon Echo Show 5 (2nd generation), left side">
+<title>Amazon Echo Show 5 (2nd generation), left side</title>
+<defs></defs>
+<path d="M119.48 25.44 L37.08 142.93 Q0 196.23 0 232.56 Q0 278.59 26.78 314.93 Q46.35 337.94 77.25 339.15 L244.11 344 Z" id="amazon-echo-show-5-gen2-left-fabric" fill="#35363a" stroke="#141516" stroke-width="1.2"/>
+<path d="M119.48 25.44 L159.65 1.21 Q164.28 -0.61 166.86 4.85 L290.97 314.93 Q292.51 320.99 287.37 324.01 L248.23 343.39 Q244.11 345.21 242.05 339.15 Z" id="amazon-echo-show-5-gen2-left-case" fill="#1d1f21" stroke="#0b0c0e" stroke-width="1.2"/>
+<path d="M166.86 4.85 L290.97 314.93" stroke="#3a3d41" stroke-width="3" fill="none"/>
+</svg>

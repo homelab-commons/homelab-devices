@@ -1,0 +1,53 @@
+{
+  "manufacturer": "IKEA",
+  "model": "VALLHORN motion sensor",
+  "part_number": "E2134",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 70,
+    "depth": 39,
+    "height": 70
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "lens size and corner radius, after a picture taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn in white; a black version exists",
+    "Battery powered, no ports",
+    "No straight front picture",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://www.ikea.com/bh/en/p/vallhorn-wireless-motion-sensor-smart-white-90504341/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/bh/en/images/p/3b928c4c95407515/vallhorn-wireless-motion-sensor-smart-white/PE899222.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/us/en/manuals/vallhorn-wireless-motion-sensor-smart-white__AA-2402442-4-100.pdf",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -4 264 248" width="66mm" height="62mm" role="img" aria-label="Sonos Roam, top, standing">
+<title>Sonos Roam, top, standing</title>
+<defs></defs>
+<g id="sonos-roam-top-feet"><circle cx="62" cy="32.77" r="10" fill="#0f1011"/><circle cx="8.07" cy="127.06" r="10" fill="#0f1011"/></g>
+<path d="M124 0 C159.28 0 179.45 16.64 194.57 42.86 C212.21 73.11 224.81 98.32 235.9 118.49 C244.98 136.13 248 148.74 248 161.34 C248 199.16 219.77 240 124 240 C28.23 240 0 199.16 0 161.34 C0 148.74 3.02 136.13 12.1 118.49 C23.19 98.32 35.79 73.11 53.43 42.86 C68.55 16.64 88.72 0 124 0 Z" id="sonos-roam-top-case" fill="#1e1f20" stroke="#0b0c0e" stroke-width="1.5"/>
+<circle cx="124" cy="39.83" r="1.8" id="sonos-roam-top-led" fill="#e8eaed"/>
+<g id="sonos-roam-top-button-microphone"><rect x="121" y="65.11" width="6" height="12" rx="3" stroke="#77797c" stroke-width="2" fill="none"/><path d="M118 73.11 q6 12 12 0 M124 79.11 v5" stroke="#77797c" stroke-width="2" fill="none"/></g>
+<path d="M54.44 171.43 m-10 0 h20" id="sonos-roam-top-button-volume-down" stroke="#77797c" stroke-width="2" fill="none"/>
+<path d="M124 171.43 m-11 -9 l9 9 l-9 9 m14 -18 v18 m7 -18 v18" id="sonos-roam-top-button-play" stroke="#77797c" stroke-width="2" fill="none"/>
+<path d="M193.06 171.43 m-9 0 h18 m-9 -9 v18" id="sonos-roam-top-button-volume-up" stroke="#77797c" stroke-width="2" fill="none"/>
+</svg>

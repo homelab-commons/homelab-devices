@@ -1,0 +1,55 @@
+{
+  "manufacturer": "Aqara",
+  "model": "vibration sensor DJT11LM",
+  "part_number": "DJT11LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 36,
+    "depth": 9,
+    "height": 36
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's line drawing and product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "size and place of the wave lines and the light"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "A reset button sits on the top edge",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "maker's manual",
+      "url": "https://www.aqara.com/wp-content/uploads/2023/06/Vibration-Sensor_Manuals_EU.pdf",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture",
+      "url": "https://www.aqara.com/wp-content/uploads/2023/05/aqara-vibration-sensor.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker specifications",
+      "url": "https://www.aqara.com/eu/product/vibration-sensor/specs/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

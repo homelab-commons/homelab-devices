@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 328 536" width="82mm" height="134mm" role="img" aria-label="Linkind security keypad ZS130000078, front">
+<title>Linkind security keypad ZS130000078, front</title>
+<defs></defs>
+<rect x="0" y="0" width="320" height="528" rx="58" id="linkind-zs130000078-front-case" fill="#f6f6f5" stroke="#b9bcc0" stroke-width="1.5"/>
+<text x="156" y="46" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" fill="#8d9298" text-anchor="middle">Linkind</text>
+<circle cx="92" cy="105" r="10" fill="none" stroke="#d3d5d7" stroke-width="2"/>
+<circle cx="156" cy="105" r="10" fill="none" stroke="#d3d5d7" stroke-width="2"/>
+<circle cx="220" cy="105" r="10" fill="none" stroke="#d3d5d7" stroke-width="2"/>
+<circle cx="48" cy="192" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="48" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">1</text>
+<circle cx="121" cy="192" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="121" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">2</text>
+<circle cx="194" cy="192" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="194" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">3</text>
+<circle cx="267" cy="192" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="267" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">⛨</text>
+<circle cx="48" cy="274" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="48" y="283" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">4</text>
+<circle cx="121" cy="274" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="121" y="283" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">5</text>
+<circle cx="194" cy="274" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="194" y="283" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">6</text>
+<circle cx="267" cy="274" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="267" y="283" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">⛨</text>
+<circle cx="48" cy="356" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="48" y="365" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">7</text>
+<circle cx="121" cy="356" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="121" y="365" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">8</text>
+<circle cx="194" cy="356" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="194" y="365" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">9</text>
+<circle cx="267" cy="356" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="267" y="365" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">⛨</text>
+<circle cx="48" cy="438" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="48" y="447" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">×</text>
+<circle cx="121" cy="438" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="121" y="447" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">0</text>
+<circle cx="194" cy="438" r="24" fill="#fbfbfb" stroke="#8d9298" stroke-width="1.5"/>
+<text x="194" y="447" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#3a3d40" text-anchor="middle">✓</text>
+<circle cx="267" cy="438" r="24" fill="#c8201c" stroke="#8d9298" stroke-width="1.5"/>
+<text x="267" y="447" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">SOS</text>
+<circle cx="136" cy="484" r="4" fill="#3a3d40"/>
+<circle cx="184" cy="484" r="4" fill="#3a3d40"/>
+</svg>

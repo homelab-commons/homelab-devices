@@ -1,0 +1,66 @@
+{
+  "manufacturer": "Shelly",
+  "model": "Flood Gen4",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 76,
+    "depth": 25,
+    "height": 97
+  },
+  "weight": 185,
+  "weight_unit": "g",
+  "other-ports": [
+    {
+      "name": "sensor",
+      "type": "audio-3.5mm",
+      "description": "cable of the leak sensor",
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "shape of the cable inlet: a plug covers it in the picture"
+      ]
+    }
+  },
+  "missing": [
+    "Bottom with the 3.5 mm socket for the sensor cable"
+  ],
+  "missing_sides": [
+    "bottom"
+  ],
+  "notes": [
+    "The weight includes the four AA batteries; without them it is 91 g",
+    "Bottom not drawn, no straight picture",
+    "The logo is only hinted at as a circle"
+  ],
+  "sources": [
+    {
+      "what": "Shelly knowledge base",
+      "url": "https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Shelly product picture",
+      "url": "https://kb.shelly.cloud/__attachments/a_ac4d4e84c40c946ef16490d38fc7c1f6d9c671de132cbd17308903d658a4fba4/Shelly%20Flood%20Gen4%20.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Shelly guide",
+      "url": "https://kb.shelly.cloud/__attachments/a_4c1ebea0621106019955d1c48ab56cab66602b8ffc4323460b6459751596a454/Shelly%20Flood%20Gen4%20multilingual%20printed%20user%20and%20safety%20guide.pdf",
+      "used_for": "sensor socket, batteries",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "manufacturer": "Snapmaker",
+  "model": "U1",
+  "category": "3d-printer",
+  "netbox": null,
+  "size_mm": {
+    "width": 584,
+    "depth": 499,
+    "height": 730
+  },
+  "weight": 18200,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "description": "2.4 GHz",
+      "drawn": false
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "usb",
+      "type": "usb-a",
+      "description": "for a flash drive"
+    },
+    {
+      "name": "add-on",
+      "label": "Add-on",
+      "type": "other",
+      "connector": "6-pin"
+    },
+    {
+      "name": "power",
+      "type": "other",
+      "connector": "iec-60320-c14",
+      "description": "power input; no source gives the voltage"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's quick start guide",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture looks down a little; heights follow the stated size of the case",
+        "spool holders and filament tubes",
+        "colours"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb",
+        "add-on",
+        "power"
+      ],
+      "basis": "maker's close-up at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the ports, after a picture taken at an angle",
+        "scale: taken from the size of the power socket",
+        "spool holders and tubes, mirrored from the front"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The size includes the spool holders and filament tubes; the case alone is 420 mm wide and 448 mm high",
+    "The rear is only known from a close-up of its lower corner; the window beside the ports is not drawn",
+    "The power socket is listed under the other ports, because no source gives its voltage"
+  ],
+  "sources": [
+    {
+      "what": "Snapmaker specifications",
+      "url": "https://www.snapmaker.com/snapmaker-u1/specs",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Snapmaker dimension drawing",
+      "url": "https://ditfjx9w4x3vl.cloudfront.net/assets/u1/u1-spec.jpg",
+      "used_for": "size of the case, spool holders",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Snapmaker U1 quick start guide",
+      "url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+U1+Quick+Start+Guide+V1.2.0.pdf",
+      "used_for": "front, ports",
+      "seen": "2026-12-23"
+    }
+  ]
+}

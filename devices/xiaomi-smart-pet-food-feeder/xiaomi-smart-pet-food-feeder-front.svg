@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 732 1560" width="183mm" height="390mm" role="img" aria-label="Xiaomi Smart Pet Food Feeder, front">
+<title>Xiaomi Smart Pet Food Feeder, front</title>
+<defs></defs>
+<rect x="0" y="0" width="720" height="1068.12" rx="36" id="xiaomi-smart-pet-food-feeder-front-body" fill="#f1f1ef" stroke="#a9aaac" stroke-width="3"/>
+<path d="M0 105.26 H720" stroke="#a9aaac" stroke-width="2"/>
+<rect x="14" y="1068.12" width="692" height="479.88" rx="16" id="xiaomi-smart-pet-food-feeder-front-outlet" fill="#e2e2e0" stroke="#a9aaac" stroke-width="3"/>
+<g id="xiaomi-smart-pet-food-feeder-front-leds"><circle cx="654" cy="216.72" r="5" fill="#8d9298"/><circle cx="654" cy="263.16" r="5" fill="#8d9298"/><circle cx="654" cy="309.6" r="5" fill="#8d9298"/></g>
+<rect x="8" y="1222.92" width="704" height="154.8" rx="12" id="xiaomi-smart-pet-food-feeder-front-tray" fill="#b9bdc1" stroke="#a9aaac" stroke-width="3"/>
+<rect x="0" y="1346.76" width="720" height="201.24" rx="30" id="xiaomi-smart-pet-food-feeder-front-bowl" fill="#f1f1ef" stroke="#a9aaac" stroke-width="3"/>
+</svg>

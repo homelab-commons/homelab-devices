@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 176 288" width="44mm" height="72mm" role="img" aria-label="Tibber Pulse Bridge, top, plug at the rear">
+<title>Tibber Pulse Bridge, top, plug at the rear</title>
+<defs></defs>
+<g id="tibber-pulse-bridge-top-port-mains" class="port" data-port="mains" data-type="ita-c" data-voltage="90-254 V AC"><title>mains, ita-c, 90-254 V AC</title><rect x="35.52" y="0" width="19.33" height="82.76" rx="6" fill="#8d9298" stroke="#6b7076"/><rect x="35.52" y="19.94" width="19.33" height="62.83" fill="#f4f5f7" stroke="#b4b8bd"/><rect x="112.54" y="0" width="19.33" height="82.76" rx="6" fill="#8d9298" stroke="#6b7076"/><rect x="112.54" y="19.94" width="19.33" height="62.83" fill="#f4f5f7" stroke="#b4b8bd"/><path d="M5.92 155.25 L162.08 155.25 L155.43 80.65 L12.57 80.65 Z" fill="#eceef0" stroke="#b4b8bd" stroke-width="1.2" stroke-linejoin="round"/><rect x="12.57" y="0" width="142.87" height="155.25" rx="2.5" id="tibber-pulse-bridge-top-port-mains-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<path d="M14.98 280 L153.32 280 L158.46 270.03 L9.85 270.03 Z" fill="#f4f5f6" stroke="#b4b8bd" stroke-linejoin="round"/>
+<path d="M2.3 272.45 L165.4 272.45 L170.24 267.01 L166.91 161.29 L162.99 156.16 L4.41 156.16 L1.09 161.29 L-2.54 267.01 Z" id="tibber-pulse-bridge-top-case" fill="#f4f5f6" stroke="#b4b8bd" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

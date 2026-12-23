@@ -1,0 +1,60 @@
+{
+  "manufacturer": "Lidl",
+  "model": "Livarno Home LED floor lamp (14153905L)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": null,
+    "depth": null,
+    "height": null
+  },
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 1,
+      "maximum_draw": 12.5,
+      "drawn": false,
+      "description": "fixed cable with in-line switch to the adapter MY-C012-A3, 12 V 1 A"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product pictures seen nearly from the side",
+      "accuracy": "approximate",
+      "estimated": [
+        "size, about 270 mm base and 1430 mm high, derived from the in-line switch taken as 60 mm long",
+        "all distances"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker gives no size",
+    "The lamp is drawn from the side that shows the arc",
+    "No straight picture",
+    "Zigbee radio"
+  ],
+  "sources": [
+    {
+      "what": "manual",
+      "url": "https://manualslib.fr/manual/257959/Livarno-Home-14153905L.html",
+      "used_for": "power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "product picture",
+      "url": "https://zigbee.blakadder.com/assets/images/devices/Lidl_14153905L.webp",
+      "used_for": "shape",
+      "seen": "2026-12-23"
+    }
+  ]
+}

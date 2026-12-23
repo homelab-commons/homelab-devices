@@ -1,0 +1,111 @@
+{
+  "manufacturer": "Sonos",
+  "model": "Roam",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 62,
+    "depth": 60,
+    "height": 168
+  },
+  "weight": 430,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "description": "2.4 GHz and 5 GHz",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 3,
+      "description": "charges the battery"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front, standing",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture shows the Roam 2 turned a little; its parts are moved to the middle after the top view",
+        "pattern of the grille"
+      ]
+    },
+    "rear": {
+      "title": "rear, standing",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture shows the Roam 2 turned a little; its parts are moved to the middle after the top view"
+      ]
+    },
+    "top": {
+      "title": "top, standing",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture shows the Roam 2, which has the same case"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn after pictures of the Roam 2: the first Roam has a logo in a contrasting colour and no Bluetooth button on the rear",
+    "Drawn in black; also sold in other colours",
+    "Also charges wirelessly (Qi)"
+  ],
+  "sources": [
+    {
+      "what": "Sonos fact sheet",
+      "url": "https://assets.sonos.com/media-kits/hardware/roam/roamfactsheet.pdf",
+      "used_for": "size, weight, USB-C",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture of the Roam 2",
+      "url": "https://media.sonos.com/images/znqtjj88/production/13d21434c7ccc20e361a7a82ad2cb911b9cf8eb8-2400x2400.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture of the Roam 2",
+      "url": "https://media.sonos.com/images/znqtjj88/production/202fe91ddbeaab80e624547d7742b2972c6576ce-2400x2400.png",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture of the Roam 2",
+      "url": "https://media.sonos.com/images/znqtjj88/production/a21ddfbe5b4f410e49c167fd80be8b4ae6e3e46d-2400x2400.png",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "iFixit photo of the first Roam",
+      "url": "https://guide-images.cdn.ifixit.com/igi/yZVnttVf2F3bNbps.large",
+      "used_for": "colour of the logo",
+      "seen": "2026-12-23"
+    }
+  ]
+}

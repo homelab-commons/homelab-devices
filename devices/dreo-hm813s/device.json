@@ -1,0 +1,63 @@
+{
+  "manufacturer": "Dreo",
+  "model": "813S (DR-HHM003S)",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 156,
+    "depth": 290,
+    "height": 354
+  },
+  "weight": 2700,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "buyer picture and shop pictures at an angle",
+      "accuracy": "partial",
+      "estimated": [
+        "panel, buttons and logo"
+      ]
+    }
+  },
+  "missing": [
+    "Fixed mains cord: where it leaves the case and its voltage"
+  ],
+  "notes": [
+    "Costco gives 29 cm as height and 35.4 cm as depth; the pictures show 354 mm height and 290 mm depth",
+    "Rear not drawn, no picture; the mains cable is assumed to leave there",
+    "The water tank side on the right is not drawn"
+  ],
+  "sources": [
+    {
+      "what": "shop data",
+      "url": "https://www.costco.co.uk/Appliances/Cooling-Air-Treatment-Heating/Air-Treatment/Dreo-Smart-Cool-Warm-Ultrasonic-Humidifier-DR-HHM003S-Black/p/598830",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "buyer picture",
+      "url": "https://target.scene7.com/is/image/Target/GUEST_02520dc1-6195-4a60-b126-f90819bc0661",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "shop picture",
+      "url": "https://target.scene7.com/is/image/Target/GUEST_9e5b7474-49b1-49c0-aa09-7b20e4ae85a6",
+      "used_for": "buttons, display",
+      "seen": "2026-12-23"
+    }
+  ]
+}

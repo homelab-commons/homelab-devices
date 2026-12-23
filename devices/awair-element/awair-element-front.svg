@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 624 346.8" width="156mm" height="86.7mm" role="img" aria-label="Awair Element, front">
+<title>Awair Element, front</title>
+<defs><linearGradient id="awair-element-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3d1cb"/><stop offset="1" stop-color="#b9b7b1"/></linearGradient></defs>
+<rect x="0" y="0" width="616" height="338.8" rx="52" id="awair-element-front-case" fill="url(#awair-element-front-body)" stroke="#9b9993" stroke-width="1.5"/>
+<rect x="23.53" y="24.12" width="572.15" height="290.56" rx="22" id="awair-element-front-panel" fill="#ecebe8" stroke="#c4c2bc" stroke-width="1.5"/>
+<circle cx="119.78" cy="158.98" r="17.5" id="awair-element-front-air-intake" fill="#0f1011"/>
+<path d="M210.68 31.8 H588.19M219.45 40.98 H581.78M210.68 50.17 H588.19M219.45 59.36 H581.78M210.68 68.55 H588.19M219.45 77.74 H581.78M210.68 86.93 H588.19M219.45 96.11 H581.78M210.68 105.3 H588.19M219.45 114.49 H581.78M210.68 123.68 H588.19M219.45 132.87 H581.78M210.68 142.05 H588.19M219.45 151.24 H581.78M210.68 160.43 H588.19M219.45 169.62 H581.78M210.68 178.81 H588.19M219.45 188 H581.78M210.68 197.18 H588.19M219.45 206.37 H581.78M210.68 215.56 H588.19M219.45 224.75 H581.78M210.68 233.94 H588.19M219.45 243.12 H581.78M210.68 252.31 H588.19M219.45 261.5 H581.78M210.68 270.69 H588.19M219.45 279.88 H581.78M210.68 289.07 H588.19M219.45 298.25 H581.78M210.68 307.44 H588.19" id="awair-element-front-grille" stroke="#2a2c2f" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="0.1 17.44" fill="none"/>
+<circle cx="545.42" cy="72.37" r="5" id="awair-element-front-led" fill="#e8fff1" stroke="#1fd57a" stroke-width="3.5"/>
+</svg>

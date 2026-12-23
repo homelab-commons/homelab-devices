@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 248 248" width="62mm" height="62mm" role="img" aria-label="Nuki Bridge, front">
+<title>Nuki Bridge, front</title>
+<defs></defs>
+<rect x="0" y="0" width="240" height="240" rx="19" id="nuki-bridge-front-case" fill="#fafafa" stroke="#b9bcbf" stroke-width="1.5"/>
+<circle cx="120" cy="33.2" r="3.2" id="nuki-bridge-front-led" fill="#17181a"/>
+<circle cx="120" cy="120" r="55.5" id="nuki-bridge-front-button" fill="#fbfbfb" stroke="#aeb3b8" stroke-width="1.5"/>
+<text x="120" y="212" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" fill="#8d9298" text-anchor="middle" font-weight="bold">NUKI</text>
+</svg>

@@ -1,0 +1,63 @@
+{
+  "manufacturer": "Dreo",
+  "model": "714S",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 280,
+    "depth": 180,
+    "height": 315
+  },
+  "weight": 2930,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "review picture and line art on the box",
+      "accuracy": "partial",
+      "estimated": [
+        "curves of the cradle and the control symbols"
+      ]
+    }
+  },
+  "missing": [
+    "Fixed mains cord: where it leaves the case and its voltage"
+  ],
+  "notes": [
+    "Sources swap width and depth; the front picture fits 280 mm wide",
+    "The pictured unit is the US model 714",
+    "Rear and sides not drawn, no picture"
+  ],
+  "sources": [
+    {
+      "what": "review with data",
+      "url": "https://www.homebuilding.co.uk/heating/dreo-smart-whole-room-heater-714s",
+      "used_for": "size, weight, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "review picture",
+      "url": "https://cdn.mos.cms.futurecdn.net/2bTP8fMkdWLtPAbngmWY8i.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "picture of the box",
+      "url": "https://cdn.mos.cms.futurecdn.net/hkL2SsvsNRgzGdSTpPQgZ.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

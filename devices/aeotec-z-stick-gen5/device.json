@@ -1,0 +1,83 @@
+{
+  "manufacturer": "Aeotec",
+  "model": "Z-Stick Gen5",
+  "part_number": "ZW090",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 28.5,
+    "depth": 88,
+    "height": 10
+  },
+  "weight": 19,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "usb",
+      "type": "usb-a",
+      "supply": "dc",
+      "voltage_min": 4.75,
+      "voltage_max": 5.25,
+      "description": "USB-A plug, also data"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top, plug at the rear",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "usb"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "bottom": {
+      "title": "underside, plug at the rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "the label is shortened"
+      ]
+    }
+  },
+  "missing": [
+    "Rear with the USB plug seen head-on"
+  ],
+  "missing_sides": [
+    "rear"
+  ],
+  "notes": [
+    "The picture of the underside shows the US model Gen5+ (ZW090-A); the EU model is ZW090-C",
+    "The voltage is the one given for the Gen5+"
+  ],
+  "sources": [
+    {
+      "what": "Aeotec technical data",
+      "url": "https://help.aeotec.com/support/solutions/articles/6000167094-z-stick-gen5-technical-specifications-",
+      "used_for": "size, weight, voltage",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Aeotec picture of the top",
+      "url": "https://aeotec.com/wp-content/uploads/2025/06/Z-StickGen5_01.webp",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Aeotec picture of the underside",
+      "url": "https://aeotec.com/wp-content/uploads/2021/12/Z-Stick-Gen-5-front.jpg",
+      "used_for": "underside",
+      "seen": "2026-12-23"
+    }
+  ]
+}

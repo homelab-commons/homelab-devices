@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 172 300" width="43mm" height="75mm" role="img" aria-label="Shelly Presence Gen4, front, on the stand">
+<title>Shelly Presence Gen4, front, on the stand</title>
+<defs><linearGradient id="shelly-presence-gen4-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset="1" stop-color="#e0e2e6"/></linearGradient></defs>
+<path d="M6 216 H158 V272 Q158 292 138 292 H26 Q6 292 6 272 Z" id="shelly-presence-gen4-front-stand" fill="#dcdee2" stroke="#aeb3b9"/>
+<rect x="0" y="0" width="164" height="256" rx="40" id="shelly-presence-gen4-front-case" fill="url(#shelly-presence-gen4-front-body)" stroke="#aeb3b9" stroke-width="1.2"/>
+<rect x="14" y="14" width="136" height="228" rx="28" fill="none" stroke="#d0d3d8" stroke-width="0.8"/>
+<circle cx="82" cy="128" r="9" fill="none" stroke="#c4c7ca"/>
+<circle cx="82" cy="212" r="4.5" id="shelly-presence-gen4-front-light-sensor" fill="#2a2d31" stroke="#8d9298"/>
+<rect x="77.5" y="232" width="9" height="14" rx="4.5" id="shelly-presence-gen4-front-led" fill="#8d9298"/>
+</svg>

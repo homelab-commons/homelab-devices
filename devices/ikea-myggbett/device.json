@@ -1,0 +1,58 @@
+{
+  "manufacturer": "IKEA",
+  "model": "MYGGBETT door/window sensor",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 17,
+    "depth": null,
+    "height": 82
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "picture of a test report and maker's picture",
+      "accuracy": "approximate",
+      "estimated": [
+        "the maker's width of 17 mm is taken for each part",
+        "places of button, light and groove, after pictures taken at a slight angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "IKEA gives a width of 17 mm and a length of 82 mm; which part and which side is not stated",
+    "The maker gives no depth",
+    "Battery powered, no ports"
+  ],
+  "sources": [
+    {
+      "what": "maker's product page",
+      "url": "https://www.ikea.com/de/en/p/myggbett-door-window-sensor-smart-00603864/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "techtest.org picture",
+      "url": "https://techtest.org/wp-content/uploads/2026/01/Ikea-MYGGBETT-Test-2.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/de/en/images/products/myggbett-door-window-sensor-smart__1420257_pe977237_s5.jpg",
+      "used_for": "parts",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/de/en/manuals/myggbett-door-window-sensor-smart__AA-2664591-3-100.pdf",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    }
+  ]
+}

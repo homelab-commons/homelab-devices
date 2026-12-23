@@ -1,0 +1,80 @@
+{
+  "manufacturer": "Awair",
+  "model": "Element",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 154,
+    "depth": 45,
+    "height": 84.7
+  },
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "description": "2.4 GHz",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 2,
+      "maximum_draw": 2.4,
+      "description": "supplied adapter: 5 V, 2 A"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's dimension drawing",
+      "accuracy": "exact",
+      "estimated": [
+        "pattern of the grille",
+        "the reading behind the grille is left out"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "maker's perspective drawing",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the ports, after a picture taken at an angle",
+        "number and pattern of the vent holes"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The small hole beside the USB-C port is the reset button, the oval plate the display button",
+    "No source gives the weight"
+  ],
+  "sources": [
+    {
+      "what": "Awair dimension drawing",
+      "url": "https://cdn.prod.website-files.com/606ca67e54e3f68fa1be1f6b/60c6a7d1c6df4864388ae32e_awair-element-specs.png",
+      "used_for": "size, front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Awair quick start guide",
+      "url": "https://m.media-amazon.com/images/I/91SC0Nl7dpL.pdf",
+      "used_for": "rear, power",
+      "seen": "2026-12-23"
+    }
+  ]
+}

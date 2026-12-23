@@ -1,0 +1,87 @@
+{
+  "manufacturer": "Xiaomi",
+  "model": "Smart Pet Food Feeder",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 180,
+    "depth": 311,
+    "height": 387
+  },
+  "weight": 3000,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "other",
+      "supply": "dc",
+      "voltage_min": 5.9,
+      "voltage_max": 5.9,
+      "connector": "barrel",
+      "amperage": 1.0
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's manual and picture",
+      "accuracy": "partial",
+      "estimated": [
+        "heights of bowl, tray and outlet"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power"
+      ],
+      "basis": "angled line drawing in the manual",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "the cord compartment is drawn open to show the port"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Xiaomi's figures 180 x 387 x 311 mm are read as 180 mm wide, 387 mm high and 311 mm deep with the bowl, after the pictures",
+    "Rear drawn after an angled drawing, no straight picture",
+    "The battery compartment for four AA cells is underneath"
+  ],
+  "sources": [
+    {
+      "what": "Xiaomi specifications",
+      "url": "https://www.mi.com/uk/product/xiaomi-smart-pet-food-feeder/specs/",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi manual (distributor copy)",
+      "url": "https://mi.by:443/upload/iblock/8b3/n55pg07234pfo15i12amyqt1q9qan6vf.pdf",
+      "used_for": "front, rear, port",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi product picture",
+      "url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-smart-pet-food-feeder/8ba9439e4fa5fec9b0a3fe21bf5f585e.png?f=png&w=1600",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

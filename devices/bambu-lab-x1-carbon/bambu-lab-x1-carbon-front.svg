@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -108 1564 1948" width="391mm" height="487mm" role="img" aria-label="Bambu Lab X1 Carbon, front">
+<title>Bambu Lab X1 Carbon, front</title>
+<defs><linearGradient id="bambu-lab-x1-carbon-front-body"><stop offset="0" stop-color="#9da0a3"/><stop offset="0.07" stop-color="#d9dbdc"/><stop offset="0.93" stop-color="#d9dbdc"/><stop offset="1" stop-color="#9da0a3"/></linearGradient></defs>
+<rect x="20" y="1822" width="60" height="14" fill="#17181a"/>
+<rect x="1476" y="1822" width="60" height="14" fill="#17181a"/>
+<rect x="0" y="0" width="1556" height="1828" rx="24" id="bambu-lab-x1-carbon-front-case" fill="url(#bambu-lab-x1-carbon-front-body)" stroke="#77797c" stroke-width="2"/>
+<path d="M116.7 2 V1826 M1439.3 2 V1826" stroke="#aeb0b3" stroke-width="2" fill="none"/>
+<rect x="122.92" y="270.54" width="1314.82" height="1429.5" id="bambu-lab-x1-carbon-front-door" fill="#26282b" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="194.5" y="347.32" width="1174.78" height="1279.6" fill="#33363a"/>
+<rect x="248.96" y="603.24" width="933.6" height="34" id="bambu-lab-x1-carbon-front-bed" fill="#6b7076"/>
+<rect x="1260.36" y="932.28" width="194.5" height="62.15" rx="18" id="bambu-lab-x1-carbon-front-handle" fill="#d9dbdc" stroke="#77797c" stroke-width="2"/>
+<text x="1202.01" y="82.26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" fill="#4a4d52" text-anchor="middle">Bambu Lab X1-Carbon</text>
+<rect x="171.16" y="-100" width="557.05" height="332.16" rx="20" id="bambu-lab-x1-carbon-front-screen" fill="#17181a" stroke="#c4c6c8" stroke-width="6"/>
+<rect x="202.28" y="-76" width="494.81" height="284.16" rx="6" fill="#1b2f3f"/>
+</svg>

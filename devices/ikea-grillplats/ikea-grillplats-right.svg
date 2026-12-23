@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 368 208" width="92mm" height="52mm" role="img" aria-label="IKEA GRILLPLATS, right side">
+<title>IKEA GRILLPLATS, right side</title>
+<defs></defs>
+<g id="ikea-grillplats-right-port-plug" class="port" data-port="plug" data-type="ita-ef" data-voltage="220-240 V AC"><title>plug, ita-ef, 220-240 V AC</title><rect x="276.73" y="90" width="83.27" height="20" rx="9" fill="#a9adb2" stroke="#6b7076"/><rect x="199.12" y="24" width="81.61" height="152" rx="3" fill="#eceef0" stroke="#b4b8bd" stroke-width="1.2"/><rect x="203.12" y="24" width="156.88" height="152" rx="2.5" id="ikea-grillplats-right-port-plug-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<path d="M0 0 L185.12 4 Q203.12 6 203.12 24 V176 Q203.12 194 185.12 196 L0 200 Z" id="ikea-grillplats-right-case" fill="#f1f1f0" stroke="#b4b8bd" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M181.65 22 V178" stroke="#d0d3d8"/>
+<circle cx="112.29" cy="56.15" r="3" id="ikea-grillplats-right-led" fill="#8d9298"/>
+<circle cx="112.29" cy="100" r="27" id="ikea-grillplats-right-button" fill="#eceef0" stroke="#b4b8bd"/>
+</svg>

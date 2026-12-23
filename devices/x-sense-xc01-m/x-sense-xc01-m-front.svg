@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 548 260" width="137mm" height="65mm" role="img" aria-label="X-Sense XC01-M, front">
+<title>X-Sense XC01-M, front</title>
+<defs></defs>
+<rect x="0" y="0" width="540.8" height="252.1" rx="124.8" id="x-sense-xc01-m-front-case" fill="#f4f4f2" stroke="#a9acaf" stroke-width="1.5"/>
+<rect x="49.09" y="11.65" width="444.29" height="227.97" rx="113.98" fill="none" stroke="#a9acaf" stroke-width="1.5"/>
+<rect x="62.4" y="25.79" width="417.66" height="200.51" rx="99.84" fill="none" stroke="#a9acaf" stroke-width="1.5"/>
+<path d="M162.24 25.79 L162.24 226.3 M380.22 25.79 L380.22 226.3" fill="none" stroke="#a9acaf" stroke-width="1.5"/>
+<rect x="205.5" y="54.91" width="130.62" height="52.42" rx="4.16" id="x-sense-xc01-m-front-screen" fill="#c9ccc6" stroke="#55585d" stroke-width="1"/>
+<text x="307.01" y="94.02" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" fill="#1b1d1c" text-anchor="middle">0</text>
+<rect x="241.28" y="139.78" width="59.9" height="7.49" rx="3.33" id="x-sense-xc01-m-front-led" fill="#d3d5d7" stroke="#55585d" stroke-width="1"/>
+<circle cx="110.66" cy="125.63" r="14.14" fill="#55595d"/>
+</svg>

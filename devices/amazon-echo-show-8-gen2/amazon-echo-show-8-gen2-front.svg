@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 808 548" width="202mm" height="137mm" role="img" aria-label="Amazon Echo Show 8 (2nd generation), front">
+<title>Amazon Echo Show 8 (2nd generation), front</title>
+<defs></defs>
+<rect x="0" y="0" width="800" height="540" rx="52" id="amazon-echo-show-8-gen2-front-case" fill="#f1f1ef" stroke="#a9aaa8" stroke-width="1.5"/>
+<rect x="5" y="5" width="790" height="530" rx="48" fill="#fafaf8" stroke="#dcdcd9"/>
+<rect x="56" y="62.1" width="688" height="410.4" id="amazon-echo-show-8-gen2-front-screen" fill="#1b2f3f" stroke="#000"/>
+<text x="400" y="304" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="110" fill="#e8eaed" text-anchor="middle">12:34</text>
+<g id="amazon-echo-show-8-gen2-front-camera"><rect x="664.4" y="23.4" width="36" height="18" rx="3" fill="#26282b"/><circle cx="682.4" cy="32.4" r="6" fill="#0b0c0e" stroke="#4a4d52"/></g>
+</svg>

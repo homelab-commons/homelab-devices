@@ -1,0 +1,48 @@
+{
+  "manufacturer": "X-Sense",
+  "model": "XC01-M",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 135,
+    "depth": 16.5,
+    "height": 63
+  },
+  "weight": 88,
+  "weight_unit": "g",
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's drawing",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Carbon monoxide alarm on a battery; it has no ports",
+    "The data sheet gives a depth of 16.5 mm, which looks too thin for this device",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "maker's manual, hosted by a retailer",
+      "url": "https://fireprotectiononline.co.uk/files/attachments/19215/XC01-M-User-Manual.pdf",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "data sheet by a retailer",
+      "url": "https://www.sitebox.ltd.uk/docs/RedArrow_XC01_M/Datasheet_%5BXC01-M%5D_(26-Jan-2024).pdf",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    }
+  ]
+}

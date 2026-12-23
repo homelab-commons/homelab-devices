@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Espressif",
+  "model": "ESP32-DevKitC V4",
+  "category": "single-board-computer",
+  "netbox": null,
+  "size_mm": {
+    "width": 27.94,
+    "depth": 54.3,
+    "height": null
+  },
+  "power-ports": [
+    {
+      "name": "usb",
+      "type": "usb-micro-b",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "description": "also USB serial port"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "header-left",
+      "type": "header",
+      "description": "19 pins, 2.54 mm pitch"
+    },
+    {
+      "name": "header-right",
+      "type": "header",
+      "description": "19 pins, 2.54 mm pitch"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top, antenna at the rear",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "header-left",
+        "header-right",
+        "usb"
+      ],
+      "basis": "maker's dimension drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "the drawing shows the solder pads; the look of the radio module, chips, buttons and pins is guessed"
+      ]
+    }
+  },
+  "missing": [
+    "Front edge with the micro USB socket seen head-on"
+  ],
+  "missing_sides": [
+    "front"
+  ],
+  "notes": [
+    "Generic WLED controller: the board actually used is not confirmed, this is the usual maker's board",
+    "The depth is the board of 48.26 mm plus 6.04 mm antenna; the drawing gives no thickness"
+  ],
+  "sources": [
+    {
+      "what": "Espressif dimension drawing",
+      "url": "https://dl.espressif.com/dl/schematics/esp32_devkitc_v4_dimensions.pdf",
+      "used_for": "size, layout, labels",
+      "seen": "2026-12-23"
+    }
+  ]
+}

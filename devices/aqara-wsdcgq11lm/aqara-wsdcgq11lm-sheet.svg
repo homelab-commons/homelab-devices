@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 172 202" width="43mm" height="50.5mm" role="img" aria-label="Aqara temperature and humidity sensor WSDCGQ11LM, all views">
+<title>Aqara temperature and humidity sensor WSDCGQ11LM, all views</title>
+<svg x="0" y="0" width="152" height="152" viewBox="-4 -4 152 152"><defs></defs><rect x="0" y="0" width="144" height="144" rx="34" id="aqara-wsdcgq11lm-front-case" fill="#fbfbfb" stroke="#b9bcc0" stroke-width="1.2"/><path d="M67 70V47a5 5 0 0 1 10 0V70a10 10 0 1 1-10 0Z" fill="none" stroke="#8d9298" stroke-width="2.4"/><circle cx="72" cy="78" r="5" fill="#8d9298"/><path d="M72 78V55" stroke="#8d9298" stroke-width="3" fill="none"/><path d="M80 48h5" stroke="#8d9298" stroke-width="1.6" fill="none"/><path d="M80 54h5" stroke="#8d9298" stroke-width="1.6" fill="none"/><path d="M80 60h5" stroke="#8d9298" stroke-width="1.6" fill="none"/><circle cx="72" cy="114" r="1.8" fill="#5fd0c8"/></svg>
+<text x="76" y="172" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="middle">front</text>
+</svg>

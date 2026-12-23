@@ -1,0 +1,78 @@
+{
+  "manufacturer": "Shelly",
+  "model": "Presence Gen4",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 41,
+    "depth": 37,
+    "height": 73
+  },
+  "weight": 85,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 1
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front, on the stand",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "shop picture at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the light sensor and the light, after a picture taken at an angle",
+        "width and shape of the stand"
+      ]
+    },
+    "rear": {
+      "title": "rear, without stand and mounting plate",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "drawing at an angle in the maker's guide",
+      "accuracy": "approximate",
+      "estimated": [
+        "size of the recess and positions of the socket and the button, after a drawing at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The size includes the stand; without it 41 x 26 x 64 mm and 42 g",
+    "The guide gives 70 mm height with the stand, the knowledge base 73 mm",
+    "The logo is only hinted at as a circle"
+  ],
+  "sources": [
+    {
+      "what": "Shelly knowledge base",
+      "url": "https://kb.shelly.cloud/knowledge-base/shelly-presence-gen4",
+      "used_for": "size, weight, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Shelly guide",
+      "url": "https://kb.shelly.cloud/__attachments/a_b4e51fe8b8a846bb82c5ef14f3b895fa8aa0368bd4d4fecdfea5755e878d0c23/Shelly%20Presence%20Gen4%20multilingual%20printed%20user%20and%20safety%20guide.pdf",
+      "used_for": "rear, parts",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Shop picture",
+      "url": "https://ameridroid.com/cdn/shop/files/Shelly-Presence-Gen4_Plug_Play_White_main_image_01_1610706a-7eac-4150-84f7-bab82fa48ce4.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

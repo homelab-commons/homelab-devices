@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -26 1260 1276" width="315mm" height="319mm" role="img" aria-label="Xiaomi Smart Tower Fan BPTS01DM, top">
+<title>Xiaomi Smart Tower Fan BPTS01DM, top</title>
+<defs></defs>
+<rect x="613" y="-20" width="14" height="60" id="xiaomi-bpts01dm-top-cord" fill="#c9ccd1"/>
+<circle cx="620" cy="620" r="620" id="xiaomi-bpts01dm-top-base" fill="#e4e4e3" stroke="#b4b6b8" stroke-width="4"/>
+<circle cx="620" cy="620" r="324" id="xiaomi-bpts01dm-top-tower" fill="#f4f4f3" stroke="#b4b6b8" stroke-width="4"/>
+<path d="M0 620.0 H296.0 M944.0 620.0 H1240" stroke="#b4b6b8" stroke-width="3"/>
+<g id="xiaomi-bpts01dm-top-buttons"><circle cx="477.44" cy="548.72" r="18" fill="#f8f8f7" stroke="#8d9298" stroke-width="4"/><circle cx="762.56" cy="548.72" r="18" fill="#f8f8f7" stroke="#8d9298" stroke-width="4"/><circle cx="477.44" cy="691.28" r="18" fill="#f8f8f7" stroke="#8d9298" stroke-width="4"/><circle cx="762.56" cy="691.28" r="18" fill="#f8f8f7" stroke="#8d9298" stroke-width="4"/><circle cx="620" cy="769.04" r="18" fill="#f8f8f7" stroke="#8d9298" stroke-width="4"/></g>
+</svg>

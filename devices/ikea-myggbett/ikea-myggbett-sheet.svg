@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 180 386" width="45mm" height="96.5mm" role="img" aria-label="IKEA MYGGBETT door/window sensor, all views">
+<title>IKEA MYGGBETT door/window sensor, all views</title>
+<svg x="0" y="0" width="160" height="336" viewBox="-4 -4 160 336"><defs></defs><rect x="0" y="0" width="68" height="328" rx="34" id="ikea-myggbett-front-sensor" fill="#f1f1ed" stroke="#b9bcbf" stroke-width="1.5"/><rect x="84" y="0" width="68" height="328" rx="34" id="ikea-myggbett-front-magnet" fill="#f1f1ed" stroke="#b9bcbf" stroke-width="1.5"/><path d="M0 252.56 h68" stroke="#c4c7ca" stroke-width="2"/><path d="M84 252.56 h68" stroke="#c4c7ca" stroke-width="2"/><circle cx="34" cy="36.08" r="4" fill="#3a3d41"/><circle cx="34" cy="68.88" r="13.6" fill="#f7f7f4" stroke="#aeb1b4" stroke-width="1.5"/></svg>
+<text x="80" y="356" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="middle">front</text>
+</svg>

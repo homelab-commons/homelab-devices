@@ -1,0 +1,55 @@
+{
+  "manufacturer": "Aqara",
+  "model": "door and window sensor MCCGQ11LM",
+  "part_number": "MCCGQ11LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 22,
+    "depth": 11,
+    "height": 41
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's line drawing and product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "size of the magnet, about 11 x 22 mm, measured on the drawing"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "The size is that of the sensor; the maker gives no size for the magnet",
+    "Only the front is drawn; there is no straight picture of the other sides"
+  ],
+  "sources": [
+    {
+      "what": "maker's manual",
+      "url": "https://www.aqara.com/wp-content/uploads/2023/06/Door-and-Window-Sensor_Manuals_EU.pdf",
+      "used_for": "front, magnet",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Blakadder device picture",
+      "url": "https://zigbee.blakadder.com/assets/images/devices/Aqara_MCCGQ11LM.webp",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker specifications",
+      "url": "https://www.aqara.com/eu/product/door-and-window-sensor/specs/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    }
+  ]
+}

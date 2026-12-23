@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 108 292" width="27mm" height="73mm" role="img" aria-label="Tuya temperature and humidity sensor ZY-ZTH02, front">
+<title>Tuya temperature and humidity sensor ZY-ZTH02, front</title>
+<defs></defs>
+<rect x="0" y="0" width="100" height="284" rx="30" id="tuya-zy-zth02-front-case" fill="#fbfbfb" stroke="#b9bcc0" stroke-width="1.2"/>
+<path d="M43 172V122a7 7 0 0 1 14 0v50a15 15 0 1 1-14 0Z" fill="none" stroke="#a9acb1" stroke-width="2.4"/>
+<path d="M50 185V142" fill="none" stroke="#a9acb1" stroke-width="4"/>
+<circle cx="50" cy="185" r="7" fill="#a9acb1"/>
+<path d="M68 124q10 14 0 17q-10-3 0-17Z" fill="none" stroke="#a9acb1" stroke-width="1.8"/>
+<circle cx="50" cy="252" r="2.4" fill="#d8352c"/>
+</svg>

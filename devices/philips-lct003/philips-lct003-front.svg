@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 208 297" width="52mm" height="74.25mm" role="img" aria-label="Philips Hue White and color ambiance GU10, front">
+<title>Philips Hue White and color ambiance GU10, front</title>
+<defs></defs>
+<rect x="74" y="270" width="12" height="14" fill="#b4b8bd" stroke="#6b7076"/>
+<rect x="70" y="280" width="20" height="9" rx="2" fill="#b4b8bd" stroke="#6b7076"/>
+<rect x="114" y="270" width="12" height="14" fill="#b4b8bd" stroke="#6b7076"/>
+<rect x="110" y="280" width="20" height="9" rx="2" fill="#b4b8bd" stroke="#6b7076"/>
+<rect x="54" y="185" width="92" height="87" rx="6" id="philips-lct003-front-base" fill="#f1f1ed" stroke="#b9bcbf" stroke-width="1.5"/>
+<path d="M6 40 H194 C192 110 150.0 140 146.0 188 H54.0 C50.0 140 8 110 6 40 Z" id="philips-lct003-front-case" fill="#f1f1ed" stroke="#b9bcbf" stroke-width="1.5"/>
+<rect x="0" y="14" width="200" height="28" rx="12" id="philips-lct003-front-rim" fill="#f1f1ed" stroke="#b9bcbf" stroke-width="1.5"/>
+<path d="M50 14 Q100.0 -8 150 14 Z" fill="#e3e5e7" stroke="#b9bcbf"/>
+<text x="100" y="80" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#8d9298" text-anchor="middle" font-weight="bold">PHILIPS</text>
+</svg>

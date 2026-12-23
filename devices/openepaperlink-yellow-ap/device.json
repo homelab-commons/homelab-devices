@@ -1,0 +1,60 @@
+{
+  "manufacturer": "OpenEPaperLink",
+  "model": "Yellow AP",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 70,
+    "depth": 19,
+    "height": 44
+  },
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "project's picture, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the screen and buttons, after a picture taken at an angle",
+        "content of the screen"
+      ]
+    }
+  },
+  "missing": [
+    "Left side with the USB-C socket; a cable hides it in the pictures"
+  ],
+  "missing_sides": [
+    "left"
+  ],
+  "notes": [
+    "Home-made device: the size is that of the ATC1441 case file, other cases differ",
+    "Left side not drawn, no straight picture"
+  ],
+  "sources": [
+    {
+      "what": "Case file by ATC1441",
+      "url": "https://raw.githubusercontent.com/OpenEPaperLink/Hardware/main/Yellow%20AP%20by%20ATC1441/3D_Case/YellowAP_Case_main.stl",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Picture of the device in its case",
+      "url": "https://raw.githubusercontent.com/OpenEPaperLink/Hardware/main/Yellow%20AP%20by%20ATC1441/case_complete.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

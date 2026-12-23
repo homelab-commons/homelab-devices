@@ -1,0 +1,100 @@
+{
+  "manufacturer": "Teltonika",
+  "model": "FMC003",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 49.6,
+    "depth": 25,
+    "height": 67.2
+  },
+  "power-ports": [
+    {
+      "name": "obd",
+      "type": "other",
+      "supply": "dc",
+      "voltage_min": 10,
+      "voltage_max": 30,
+      "connector": "obd-ii",
+      "description": "16-pin plug, also the data lines of the vehicle"
+    }
+  ],
+  "console-ports": [
+    {
+      "name": "usb",
+      "type": "usb-micro-b",
+      "drawn": false,
+      "description": "USB 2.0, under the cover"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front, plug at the top",
+      "roles": [
+        "ports",
+        "face"
+      ],
+      "ports": [
+        "obd"
+      ],
+      "basis": "maker's data sheet",
+      "accuracy": "exact",
+      "estimated": [
+        "the label is shortened"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "obd"
+      ],
+      "basis": "maker's data sheet",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "top": {
+      "title": "top, view onto the plug",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "obd"
+      ],
+      "basis": "pin drawing in the maker's quick manual",
+      "accuracy": "partial",
+      "estimated": [
+        "which long side carries the label",
+        "depth of the plug opening"
+      ]
+    }
+  },
+  "missing": [
+    "Micro USB socket under the cover"
+  ],
+  "notes": [
+    "The micro SIM slot and the battery are under the cover too"
+  ],
+  "sources": [
+    {
+      "what": "Teltonika data sheet",
+      "url": "https://wiki.teltonika-gps.com/images/e/e3/FMC003_Datasheet_V1.5.pdf",
+      "used_for": "size, front, side, voltage",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Teltonika quick manual",
+      "url": "https://wiki.teltonika-gps.com/images/9/9e/QM-FMC003.pdf",
+      "used_for": "plug, pins, parts under the cover",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Teltonika product picture",
+      "url": "https://wiki.teltonika-gps.com/images/5/53/FMC003-MCIBO-side-2025-02-21_v2.png",
+      "used_for": "colours, label",
+      "seen": "2026-12-23"
+    }
+  ]
+}

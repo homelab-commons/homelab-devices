@@ -1,0 +1,111 @@
+{
+  "manufacturer": "Nanoleaf",
+  "model": "Shapes Hexagons (NL42)",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 230,
+    "depth": 6,
+    "height": 200
+  },
+  "weight": 208,
+  "weight_unit": "g",
+  "other-ports": [
+    {
+      "name": "linker-1",
+      "type": "other",
+      "description": "linker slot for the next panel, power supply or controller"
+    },
+    {
+      "name": "linker-2",
+      "type": "other",
+      "description": "linker slot for the next panel, power supply or controller"
+    },
+    {
+      "name": "linker-3",
+      "type": "other",
+      "description": "linker slot for the next panel, power supply or controller"
+    },
+    {
+      "name": "linker-4",
+      "type": "other",
+      "description": "linker slot for the next panel, power supply or controller"
+    },
+    {
+      "name": "linker-5",
+      "type": "other",
+      "description": "linker slot for the next panel, power supply or controller"
+    },
+    {
+      "name": "linker-6",
+      "type": "other",
+      "description": "linker slot for the next panel, power supply or controller"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "spec sheet size and a wall picture",
+      "accuracy": "partial",
+      "estimated": [
+        "corner rounding"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "linker-1",
+        "linker-2",
+        "linker-3",
+        "linker-4",
+        "linker-5",
+        "linker-6"
+      ],
+      "basis": "review pictures taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "positions of the linker slots and the mounting plate, after pictures taken at an angle"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The panel is 6 mm thick, 10 mm when mounted",
+    "The power supply (100 to 240 V, 42 W) and the controller clip into any linker slot; their connector size and voltage are not given",
+    "No straight picture of front or rear"
+  ],
+  "sources": [
+    {
+      "what": "Nanoleaf spec sheet",
+      "url": "https://cdn.shopify.com/s/files/1/0573/3207/2636/files/Nanoleaf_Shapes_-_Hexagons_-_SKUs_spec_sheet_EN.pdf",
+      "used_for": "size, weight, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "review picture",
+      "url": "https://images.macrumors.com/t/JhDRK8KHWpBoFXgX29tNKXBdIcQ=/800x0/article-new/2020/05/nanoleafhexagons3.jpg?lossy",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "review picture",
+      "url": "https://images.macrumors.com/t/005OCp2i9u7rHKTDM1plOUNLBa4=/800x0/article-new/2020/08/nanoleafconnectors2.jpg?lossy",
+      "used_for": "rear, linker slots",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "review picture",
+      "url": "https://images2026.mobilesyrup.com/uploads/2020/07/nanolead-shapes-hex-backer-plate-1536x1152.jpg",
+      "used_for": "mounting plate",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 122 360" width="30.5mm" height="90mm" role="img" aria-label="Aeotec Z-Stick Gen5, top, plug at the rear">
+<title>Aeotec Z-Stick Gen5, top, plug at the rear</title>
+<defs></defs>
+<g id="aeotec-z-stick-gen5-top-port-usb" class="port" data-port="usb" data-type="usb-a" data-voltage="4.75-5.25 V DC"><title>usb, usb-a, 4.75-5.25 V DC</title><rect x="33" y="0" width="48" height="58" rx="1" fill="#c9ccd0" stroke="#6b7076"/><rect x="41.5" y="24.36" width="9" height="9" rx="1" fill="#2a2d31" stroke="#7d8186" stroke-width="0.6"/><rect x="63.5" y="24.36" width="9" height="9" rx="1" fill="#2a2d31" stroke="#7d8186" stroke-width="0.6"/><rect x="33" y="0" width="48" height="58" rx="2.5" id="aeotec-z-stick-gen5-top-port-usb-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<path d="M0 78 C0 63 24 56 57.0 56 S114.0 63 114.0 78 V330 C114.0 345 90.0 352 57.0 352 S0 345 0 330 Z" id="aeotec-z-stick-gen5-top-case" fill="#ececed" stroke="#b4b8bd" stroke-width="1.2"/>
+<path d="M40.78 135.5 A31.5 31.5 0 1 0 73.22 135.5" id="aeotec-z-stick-gen5-top-button" fill="none" stroke="#12bfe6" stroke-width="8.5" stroke-linecap="round"/>
+<text x="63.5" y="287" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#6b7076" text-anchor="middle" transform="rotate(-90 63.5 287)" textLength="74">AEOTEC</text>
+</svg>

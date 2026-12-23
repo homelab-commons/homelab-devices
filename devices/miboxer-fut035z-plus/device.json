@@ -1,0 +1,184 @@
+{
+  "manufacturer": "MiBoxer",
+  "model": "FUT035Z+",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 74.5,
+    "depth": 36,
+    "height": 17
+  },
+  "power-ports": [
+    {
+      "name": "dc",
+      "type": "other",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 24,
+      "description": "DC jack"
+    },
+    {
+      "name": "v-plus-in",
+      "type": "hardwired",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 24,
+      "description": "screw terminal V+"
+    },
+    {
+      "name": "v-minus-in",
+      "type": "hardwired",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 24,
+      "description": "screw terminal V-"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "v-plus-1",
+      "type": "hardwired",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 24,
+      "amperage": 12,
+      "description": "screw terminal, 12 A in total for all channels"
+    },
+    {
+      "name": "v-plus-2",
+      "type": "hardwired",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 24,
+      "amperage": 12,
+      "description": "screw terminal, 12 A in total for all channels"
+    },
+    {
+      "name": "cw",
+      "type": "hardwired",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 24,
+      "amperage": 12,
+      "description": "screw terminal, 12 A in total for all channels"
+    },
+    {
+      "name": "ww",
+      "type": "hardwired",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 24,
+      "amperage": 12,
+      "description": "screw terminal, 12 A in total for all channels"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "push",
+      "type": "other",
+      "description": "screw terminal for a dimming push button"
+    },
+    {
+      "name": "gnd",
+      "type": "other",
+      "description": "screw terminal, ground of the push button"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face",
+        "ports"
+      ],
+      "ports": [
+        "v-plus-in",
+        "v-minus-in",
+        "v-plus-1",
+        "v-plus-2",
+        "cw",
+        "ww",
+        "push",
+        "gnd"
+      ],
+      "basis": "dealer's straight picture and dimension drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "places of screws, button and print, after the picture"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "v-plus-in",
+        "v-minus-in",
+        "dc"
+      ],
+      "basis": "maker's picture of the older FUT035Z, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "positions of the ports, after a picture taken at an angle of the older model"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "gnd",
+        "push",
+        "ww",
+        "cw",
+        "v-plus-2",
+        "v-plus-1"
+      ],
+      "basis": "maker's picture of the older FUT035Z, taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "six wire openings derived from the six screws; the older model in the picture has four"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The outputs read W and W for single colour, CW and WW for dual white",
+    "No straight picture of the two ends",
+    "The radio is Zigbee and 2.4 GHz"
+  ],
+  "sources": [
+    {
+      "what": "dealer's manual",
+      "url": "https://www.superlightingled.com/PDF/Mi-light/FUT035Z-FUT039Z.pdf",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "dealer's picture",
+      "url": "https://www.superlightingled.com/images/LED%20Lights%20Images/FUT035Z%2B%202%20in%201%20Dual%20White%20LED%20Strip%20Controller-4.jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "dealer's picture",
+      "url": "https://www.superlightingled.com/images/LED%20Lights%20Images/FUT035Z%2B%202%20in%201%20Dual%20White%20LED%20Strip%20Controller-2.jpg",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "MiBoxer picture",
+      "url": "https://miboxer.com/wp-content/uploads/5.jpg",
+      "used_for": "ends",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "dealer's manual",
+      "url": "https://www.superlightingled.com/PDF/Mi-light/FUT035Z-FUT039Z.pdf",
+      "used_for": "wiring",
+      "seen": "2026-12-23"
+    }
+  ]
+}
