@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 364 364" width="91mm" height="91mm" role="img" aria-label="LILYGO T-Panel S3 (4 inch), front">
+<title>LILYGO T-Panel S3 (4 inch), front</title>
+<defs><linearGradient id="lilygo-t-panel-s3-front-screen-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39424d"/><stop offset="1" stop-color="#1b2027"/></linearGradient></defs>
+<rect x="0" y="0" width="356" height="356" rx="26" id="lilygo-t-panel-s3-front-case" fill="#2a2d2f" stroke="#0b0c0e" stroke-width="1.2"/>
+<rect x="9" y="9" width="338" height="338" rx="19" fill="#08090a" stroke="#3a3d41"/>
+<rect x="34.03" y="36.65" width="288.81" height="285.32" id="lilygo-t-panel-s3-front-screen" fill="url(#lilygo-t-panel-s3-front-screen-fill)"/>
+</svg>

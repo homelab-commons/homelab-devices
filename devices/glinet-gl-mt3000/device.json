@@ -1,0 +1,126 @@
+{
+  "manufacturer": "GL.iNet",
+  "model": "Beryl AX (GL-MT3000)",
+  "category": "router",
+  "netbox": null,
+  "size_mm": {
+    "width": 120,
+    "depth": 83,
+    "height": 34
+  },
+  "weight": 196,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wan",
+      "type": "2.5gbase-t",
+      "speed_mbps": 2500,
+      "connector": "rj45",
+      "label": "2.5G WAN"
+    },
+    {
+      "name": "lan",
+      "type": "1000base-t",
+      "speed_mbps": 1000,
+      "connector": "rj45",
+      "label": "LAN"
+    },
+    {
+      "name": "wlan",
+      "type": "ieee802.11ax",
+      "drawn": false,
+      "description": "Wi-Fi 6"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "usb-c",
+      "label": "5V 3A",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 3
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "usb-a",
+      "type": "usb-a",
+      "speed_mbps": 5000,
+      "label": "USB3.0",
+      "description": "USB 3.0"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "width of the case without the antennas",
+        "length of the antennas"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "wan",
+        "lan",
+        "usb-a"
+      ],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "width of the case without the antennas",
+        "length of the antennas"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker's manual says 120 x 83 x 34 mm; an older catalogue says 106 x 83 x 33 mm and another table 118 x 85 x 30 mm. The manual's size is used",
+    "The photos fit a case about 107 mm wide and 120 mm with the antennas at its sides, so the sources may measure different things",
+    "The antennas are fixed and fold; the reset button and the mode switch are on the left side"
+  ],
+  "sources": [
+    {
+      "what": "GL.iNet manual",
+      "url": "https://static.gl-inet.com/docs/router/en/4/user_manual/gl-mt3000_user_manual.pdf",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "GL.iNet catalogue, 2023",
+      "url": "https://static.gl-inet.com/www/images/products/glinet_product-catalog_20231212.pdf",
+      "used_for": "comparison",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "GL.iNet data sheet, dealer copy",
+      "url": "https://cdn.allnet.de/media/24/2b/ce/1737110970/de508fbf2b34d3febe554d47c7b78dd0.pdf",
+      "used_for": "comparison",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "ServeTheHome, photo of the rear",
+      "url": "https://www.servethehome.com/wp-content/uploads/2026/01/GL.iNet-Beryl-AX-GL-MT3000-Rear-1.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "ServeTheHome, photo of the front",
+      "url": "https://www.servethehome.com/wp-content/uploads/2026/01/GL.iNet-Beryl-AX-GL-MT3000-Front-1.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    }
+  ]
+}

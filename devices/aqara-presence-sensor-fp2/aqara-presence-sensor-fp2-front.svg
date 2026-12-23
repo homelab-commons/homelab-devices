@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 264 264" width="66mm" height="66mm" role="img" aria-label="Aqara Presence Sensor FP2, front">
+<title>Aqara Presence Sensor FP2, front</title>
+<defs><linearGradient id="aqara-presence-sensor-fp2-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f8f8"/><stop offset="1" stop-color="#e4e7e7"/></linearGradient></defs>
+<circle cx="128" cy="128" r="128" id="aqara-presence-sensor-fp2-front-case" fill="#dfe2e2" stroke="#b9bdbd"/>
+<circle cx="128" cy="128" r="121" fill="url(#aqara-presence-sensor-fp2-front-body)"/>
+<path d="M115.06 1.5 V22.29 A12.94 12.94 0 0 0 140.94 22.29 V1.5 Q128 -0.5 115.06 1.5 Z" id="aqara-presence-sensor-fp2-front-window" fill="#ccd8da" stroke="#b3bfc1" stroke-width="0.8"/>
+<text x="128" y="136" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#c5c9c9" text-anchor="middle">Aqara</text>
+</svg>

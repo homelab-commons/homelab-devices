@@ -1,0 +1,57 @@
+{
+  "manufacturer": "IKEA",
+  "model": "TRADFRI shortcut button",
+  "part_number": "E1812",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 45,
+    "depth": 13,
+    "height": 45
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product pictures",
+      "accuracy": "partial",
+      "estimated": [
+        "corner curve and edge are estimated from pictures"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Drawn without one of the optional stickers",
+    "Battery powered (CR2032), no ports; the radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "IKEA product page",
+      "url": "https://www.ikea.com.tr/en/p40356381",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA picture from above",
+      "url": "https://image-ikea.mncdn.com/urunler/2000_2000/PE878502.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://image-ikea.mncdn.com/urunler/2000_2000/PE818100.jpg",
+      "used_for": "front, edge",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.is/static/web/ikea4/pdfs/advice/is/525/AA-2197525-3_pub.pdf",
+      "used_for": "battery",
+      "seen": "2026-12-23"
+    }
+  ]
+}

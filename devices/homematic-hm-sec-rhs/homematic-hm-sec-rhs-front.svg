@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 136 488" width="34mm" height="122mm" role="img" aria-label="HomeMatic HM-Sec-RHS, front">
+<title>HomeMatic HM-Sec-RHS, front</title>
+<defs></defs>
+<rect x="0" y="0" width="128" height="274.93" rx="4" id="homematic-hm-sec-rhs-front-plate" fill="#f3f3f1" stroke="#a9acaf"/>
+<rect x="17.75" y="453.69" width="92.5" height="26.31" rx="3" fill="#f3f3f1" stroke="#a9acaf"/>
+<rect x="0" y="274.93" width="127.07" height="198.71" rx="5" id="homematic-hm-sec-rhs-front-case" fill="#f3f3f1" stroke="#a9acaf"/>
+<circle cx="64.47" cy="55.35" r="20.55" fill="#fff" stroke="#a9acaf"/>
+<circle cx="64.47" cy="225.94" r="19.62" fill="#fff" stroke="#a9acaf"/>
+<circle cx="64.47" cy="139.74" r="27.09" fill="#f3f3f1" stroke="#a9acaf"/>
+<rect x="50.45" y="125.72" width="28.03" height="28.03" fill="#fff" stroke="#a9acaf" transform="rotate(35 64.47 139.74)"/>
+<text x="64.47" y="107.07" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#9a9da0" text-anchor="middle">R</text>
+<text x="64.47" y="184.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#9a9da0" text-anchor="middle">L</text>
+<path d="M0 378.37 H128 M0 412.85 H128 M95.3 299.43 Q109.31 335.73 109.31 378.37" fill="none" stroke="#a9acaf"/>
+<rect x="109.31" y="380.19" width="14.95" height="7.26" fill="#17181a"/>
+</svg>

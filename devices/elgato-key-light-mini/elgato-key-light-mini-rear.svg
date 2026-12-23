@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 596 408" width="149mm" height="102mm" role="img" aria-label="Elgato Key Light Mini, rear">
+<title>Elgato Key Light Mini, rear</title>
+<defs></defs>
+<rect x="0" y="0" width="588" height="400" rx="41.37" id="elgato-key-light-mini-rear-case" fill="#2b2d30" stroke="#141517" stroke-width="1.5"/>
+<text x="294" y="206" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#77797d" text-anchor="middle" font-weight="bold">elgato</text>
+<rect x="22.16" y="59.1" width="22.16" height="42.84" rx="10.34" fill="#1c1d20" stroke="#4a4d52"/>
+<rect x="22.16" y="190.58" width="22.16" height="132.96" rx="10.34" fill="#1c1d20" stroke="#4a4d52"/>
+<g id="elgato-key-light-mini-rear-leds"><circle cx="33.24" cy="69.44" r="1.8" fill="#e8eaed" stroke="#0b0c0e" stroke-width="0.6" id="elgato-key-light-mini-rear-led-wifi-1"/><circle cx="33.24" cy="200.92" r="1.8" fill="#e8eaed" stroke="#0b0c0e" stroke-width="0.6" id="elgato-key-light-mini-rear-led-battery-1"/><circle cx="33.24" cy="221.61" r="1.8" fill="#e8eaed" stroke="#0b0c0e" stroke-width="0.6" id="elgato-key-light-mini-rear-led-battery-2"/><circle cx="33.24" cy="242.29" r="1.8" fill="#e8eaed" stroke="#0b0c0e" stroke-width="0.6" id="elgato-key-light-mini-rear-led-battery-3"/><circle cx="33.24" cy="262.97" r="1.8" fill="#e8eaed" stroke="#0b0c0e" stroke-width="0.6" id="elgato-key-light-mini-rear-led-battery-4"/><circle cx="33.24" cy="283.66" r="1.8" fill="#e8eaed" stroke="#0b0c0e" stroke-width="0.6" id="elgato-key-light-mini-rear-led-battery-5"/></g>
+<rect x="29.55" y="299.91" width="7.39" height="13.3" fill="none" stroke="#c9ccd1" stroke-width="0.8"/>
+<text x="33.24" y="96.03" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#c9ccd1" text-anchor="middle">≈</text>
+</svg>

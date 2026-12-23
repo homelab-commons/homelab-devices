@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 772 716" width="193mm" height="179mm" role="img" aria-label="Xiaomi Smart Pet Fountain, front">
+<title>Xiaomi Smart Pet Fountain, front</title>
+<defs><linearGradient id="xiaomi-smart-pet-fountain-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfb"/><stop offset="1" stop-color="#ececec"/></linearGradient></defs>
+<rect x="40" y="10" width="684" height="60" rx="20" id="xiaomi-smart-pet-fountain-front-lid" fill="#f6f6f6" stroke="#c9ccd1"/>
+<path d="M0 24 Q0 0 24 0 H740 Q764 0 764 24 V144 H0 Z" id="xiaomi-smart-pet-fountain-front-tank" fill="#dfe4e7" fill-opacity="0.75" stroke="#a9adb2" stroke-width="2"/>
+<path d="M4 144 H760 L738 658 Q732 700 684 700 H80 Q32 700 26 658 Z" id="xiaomi-smart-pet-fountain-front-case" fill="url(#xiaomi-smart-pet-fountain-front-body)" stroke="#a9adb2" stroke-width="1.5"/>
+<rect x="90" y="700" width="110" height="8" rx="2" fill="#6b7076"/><rect x="564" y="700" width="110" height="8" rx="2" fill="#6b7076"/>
+<rect x="4" y="141" width="756" height="8" fill="#4a4547"/>
+<rect x="354" y="217.32" width="56" height="259.44" rx="28" id="xiaomi-smart-pet-fountain-front-window" fill="#5f5a5b" stroke="#3a3638"/>
+<circle cx="382" cy="623.4" r="30" id="xiaomi-smart-pet-fountain-front-button" fill="#f6f6f6" stroke="#d5d8dc" stroke-width="2"/>
+<g id="xiaomi-smart-pet-fountain-front-leds"><circle cx="310" cy="623.4" r="5" fill="#c9ccd1"/><circle cx="328" cy="623.4" r="5" fill="#3a3d41"/><circle cx="438" cy="623.4" r="5" fill="#7fb4ea"/><circle cx="456" cy="623.4" r="5" fill="#c9ccd1"/></g>
+</svg>

@@ -1,0 +1,137 @@
+{
+  "manufacturer": "SONOFF",
+  "model": "TX Ultimate T5-86",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 86,
+    "depth": 39,
+    "height": 86
+  },
+  "weight": 181,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wlan",
+      "label": "Wi-Fi",
+      "type": "other-wireless",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "l",
+      "label": "L",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "description": "live",
+      "connector": "screw terminal"
+    },
+    {
+      "name": "n",
+      "label": "N",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "description": "neutral",
+      "connector": "screw terminal"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "l4",
+      "label": "L4",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "amperage": 5,
+      "description": "switched output",
+      "connector": "screw terminal"
+    },
+    {
+      "name": "l3",
+      "label": "L3",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "amperage": 5,
+      "description": "switched output",
+      "connector": "screw terminal"
+    },
+    {
+      "name": "l2",
+      "label": "L2",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "amperage": 5,
+      "description": "switched output",
+      "connector": "screw terminal"
+    },
+    {
+      "name": "l1",
+      "label": "L1",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "amperage": 5,
+      "description": "switched output",
+      "connector": "screw terminal"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's drawing",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "l4",
+        "l3",
+        "l2",
+        "l1",
+        "l",
+        "n"
+      ],
+      "basis": "maker's drawing",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The four gang version (4C) is drawn; 1C to 3C have fewer outputs and another front",
+    "Weight: 164 g (1C) to 181 g (4C)"
+  ],
+  "sources": [
+    {
+      "what": "SONOFF T5 documentation",
+      "url": "https://help.sonoff.tech/docs/t5/",
+      "used_for": "size, weight, load",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "SONOFF front and rear drawing",
+      "url": "https://resource-wangsu.helplook.net/docker_production/a4j0b0/article/8bdfXmDM/6855010bd121d.webp",
+      "used_for": "front, rear, terminals",
+      "seen": "2026-12-23"
+    }
+  ]
+}

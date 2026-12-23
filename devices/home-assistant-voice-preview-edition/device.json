@@ -1,0 +1,151 @@
+{
+  "manufacturer": "Nabu Casa",
+  "model": "Home Assistant Voice Preview Edition",
+  "part_number": "NC-VK-9727",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 84,
+    "depth": 84,
+    "height": 21
+  },
+  "weight": 96,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "other-wireless",
+      "description": "2.4 GHz",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "label": "USB-C",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 2,
+      "description": "also carries USB data"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "audio-out",
+      "label": "AUDIO OUT",
+      "type": "audio-3.5mm",
+      "description": "headphones or speaker"
+    },
+    {
+      "name": "grove",
+      "label": "GROVE PORT",
+      "type": "other",
+      "connector": "grove",
+      "description": "sensors and accessories"
+    }
+  ],
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "front": {
+      "title": "front",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c",
+        "audio-out"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "bottom": {
+      "title": "bottom",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "grove"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "look of the Grove socket behind its opening"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker does not name the sides; here the side with the speaker holes is the front, so the mute switch is on the right",
+    "Also has Bluetooth 5.0"
+  ],
+  "sources": [
+    {
+      "what": "Home Assistant Voice product page",
+      "url": "https://www.home-assistant.io/voice-pe/",
+      "used_for": "size, weight, ports, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Home Assistant picture, top",
+      "url": "https://www.home-assistant.io/images/voice-pe/specs/top.webp",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Home Assistant picture, front",
+      "url": "https://www.home-assistant.io/images/voice-pe/specs/side4.webp",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Home Assistant picture, rear",
+      "url": "https://www.home-assistant.io/images/voice-pe/specs/side1.webp",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Home Assistant picture, right side",
+      "url": "https://www.home-assistant.io/images/voice-pe/specs/side2.webp",
+      "used_for": "right side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Home Assistant picture, bottom",
+      "url": "https://www.home-assistant.io/images/voice-pe/specs/back.webp",
+      "used_for": "bottom",
+      "seen": "2026-12-23"
+    }
+  ]
+}

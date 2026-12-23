@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 140.35 315.46" width="35.09mm" height="78.87mm" role="img" aria-label="Aqara Motion Sensor P1, front, on the stand">
+<title>Aqara Motion Sensor P1, front, on the stand</title>
+<defs><linearGradient id="aqara-rtcgq14lm-front-lens" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9ccd0"/><stop offset="1" stop-color="#eef0f1"/></linearGradient></defs>
+<g id="aqara-rtcgq14lm-front-stand"><rect x="57.11" y="187.65" width="17.78" height="37.12" fill="#f4f5f6" stroke="#9a9da2" stroke-width="1.2" rx="5"/><rect x="51.98" y="173.48" width="28.39" height="16.88" fill="#f4f5f6" stroke="#9a9da2" stroke-width="1.2" rx="4"/><path d="M40.36 232.2 L92.34 232.2 L111.49 285.53 L20.52 285.53 Z" fill="#f4f5f6" stroke="#9a9da2" stroke-width="1.2"/><rect x="49.93" y="219.71" width="19.15" height="38.81" fill="#f4f5f6" stroke="#9a9da2" stroke-width="1.2" rx="9"/><rect x="1.37" y="283.84" width="129.62" height="23.62" fill="#f4f5f6" stroke="#9a9da2" stroke-width="1.2" rx="6"/></g>
+<rect x="14.36" y="164.03" width="103.63" height="9.11" fill="#cfd2d5" stroke="#9a9da2" stroke-width="1.2" rx="3"/>
+<rect x="0" y="0" width="132.35" height="166.39" fill="#f4f5f6" stroke="#9a9da2" stroke-width="1.2" rx="14" id="aqara-rtcgq14lm-front-case"/>
+<path d="M0 17.55 Q66.01 23.96 132.35 17.55" fill="none" stroke="#9a9da2" stroke-width="1.2"/>
+<rect x="7.52" y="22.28" width="117.31" height="86.06" fill="url(#aqara-rtcgq14lm-front-lens)" stroke="#9a9da2" stroke-width="1.2" rx="8" id="aqara-rtcgq14lm-front-lens-window"/>
+<rect x="34.88" y="12.15" width="13.34" height="6.75" fill="#e1e3e5" stroke="#9a9da2" stroke-width="1.2" rx="3.4" id="aqara-rtcgq14lm-front-light-sensor"/>
+<text x="42.75" y="139.73" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#9a9da2" text-anchor="middle">Aqara</text>
+</svg>

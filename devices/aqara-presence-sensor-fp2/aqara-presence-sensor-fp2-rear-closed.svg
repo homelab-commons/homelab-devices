@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 264 264" width="66mm" height="66mm" role="img" aria-label="Aqara Presence Sensor FP2, rear, base folded in">
+<title>Aqara Presence Sensor FP2, rear, base folded in</title>
+<defs></defs>
+<circle cx="128" cy="128" r="128" id="aqara-presence-sensor-fp2-rear-closed-case" fill="#f1f3f3" stroke="#b9bdbd"/>
+<circle cx="128" cy="128" r="124" fill="#dfe3e2" stroke="#b9bdbd" stroke-width="0.8"/>
+<g id="aqara-presence-sensor-fp2-rear-closed-pads"><circle cx="51.2" cy="55.04" r="11" fill="#d5dad9" stroke="#b9bdbd" stroke-width="0.8"/><circle cx="51.2" cy="200.96" r="11" fill="#d5dad9" stroke="#b9bdbd" stroke-width="0.8"/><circle cx="204.8" cy="55.04" r="11" fill="#d5dad9" stroke="#b9bdbd" stroke-width="0.8"/><circle cx="204.8" cy="200.96" r="11" fill="#d5dad9" stroke="#b9bdbd" stroke-width="0.8"/></g>
+<path d="M68 208 V224 Q128 254 188 224 V208 Z" id="aqara-presence-sensor-fp2-rear-closed-cable-notch" fill="#6b7271"/>
+<g id="aqara-presence-sensor-fp2-rear-closed-base"><circle cx="128" cy="128" r="104.66" fill="#d3d8d7" stroke="#b9bdbd"/><circle cx="128" cy="128" r="78.31" fill="#e4e8e8" stroke="#8f9594" stroke-width="1.5"/><circle cx="128" cy="128" r="6.78" fill="#5a605f"/><text x="128" y="100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#8f9594" text-anchor="middle">Aqara</text></g>
+</svg>

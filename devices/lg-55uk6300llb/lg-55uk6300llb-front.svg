@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 5004 3156" width="1251mm" height="789mm" role="img" aria-label="LG 55UK6300LLB, front">
+<title>LG 55UK6300LLB, front</title>
+<defs><linearGradient id="lg-55uk6300llb-front-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2d30"/><stop offset="1" stop-color="#17181a"/></linearGradient></defs>
+<g id="lg-55uk6300llb-front-feet"><path d="M159.86 2910 L249.86 2910 L249.86 3060 L209.86 3060 Z" fill="#1d1e20" stroke="#0b0c0e"/><path d="M129.86 2910 L209.86 2910 L99.86 3140 L59.86 3140 Z" fill="#3f4042" stroke="#0b0c0e" stroke-width="2"/><path d="M4828.14 2910 L4738.14 2910 L4738.14 3060 L4778.14 3060 Z" fill="#1d1e20" stroke="#0b0c0e"/><path d="M4858.14 2910 L4778.14 2910 L4888.14 3140 L4928.14 3140 Z" fill="#3f4042" stroke="#0b0c0e" stroke-width="2"/></g>
+<rect x="0" y="0" width="4988" height="2916" rx="14" id="lg-55uk6300llb-front-case" fill="#2c2c2e" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="48" y="48" width="4892" height="2788" id="lg-55uk6300llb-front-screen" fill="url(#lg-55uk6300llb-front-glass)" stroke="#000" stroke-width="2"/>
+<rect x="2442" y="2912" width="104" height="20" rx="5" fill="#1d1e20"/>
+<text x="2494" y="2890" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" fill="#aeb3b9" text-anchor="middle" font-weight="bold">LG</text>
+</svg>

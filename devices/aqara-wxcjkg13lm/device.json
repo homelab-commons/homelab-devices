@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Aqara",
+  "model": "Opple wireless switch WXCJKG13LM",
+  "part_number": "WXCJKG13LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 86,
+    "depth": 15,
+    "height": 86
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "product picture",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "depth of the steps between frame and rockers"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a CR2032 battery and talks Zigbee 3.0; it has no ports",
+    "The size is that of the box label of the triple rocker model; all three share the case"
+  ],
+  "sources": [
+    {
+      "what": "Zigbee2MQTT device picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/WXCJKG13LM.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "HomeKit News photo of the side",
+      "url": "https://homekitnews.com/wp-content/uploads/2019/12/opple-switchplate-profile.jpg",
+      "used_for": "left side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "HomeKit News photo of the box label",
+      "url": "https://homekitnews.com/wp-content/uploads/2019/12/opple-box-rear.jpg",
+      "used_for": "size, battery, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "HomeKit News review",
+      "url": "https://homekitnews.com/2019/12/04/aqara-opple-smart-switch-review/",
+      "used_for": "thickness, same case",
+      "seen": "2026-12-23"
+    }
+  ]
+}

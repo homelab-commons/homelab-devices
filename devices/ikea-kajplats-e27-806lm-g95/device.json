@@ -1,0 +1,47 @@
+{
+  "manufacturer": "IKEA",
+  "model": "KAJPLATS E27 806 lm G95, clear",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 95,
+    "depth": 95,
+    "height": 138
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Screws into an E27 socket, no cable ports"
+  ],
+  "sources": [
+    {
+      "what": "EPREL database entry",
+      "url": "https://eprel.ec.europa.eu/api/products/lightsources/2320945",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/de/en/images/products/kajplats-led-bulb-e27-806-lumen-smart-white-spectrum-clear-globe__1464428_pe994716_s5.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/de/en/manuals/kajplats-led-bulb-e27-470-lumen-smart-white-spectrum-globe-opal-white__AA-2672138-1-100.pdf",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    }
+  ]
+}

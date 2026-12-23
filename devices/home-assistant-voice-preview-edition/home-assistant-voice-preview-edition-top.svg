@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 344 344" width="86mm" height="86mm" role="img" aria-label="Nabu Casa Home Assistant Voice Preview Edition, top">
+<title>Nabu Casa Home Assistant Voice Preview Edition, top</title>
+<defs><linearGradient id="home-assistant-voice-preview-edition-top-ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a3abbc"/><stop offset="1" stop-color="#8f98aa"/></linearGradient></defs>
+<rect x="330" y="225.12" width="8" height="12.32" rx="2" fill="#fff" stroke="#8f97a6" stroke-width="0.6"/>
+<rect x="0" y="0" width="336" height="336" rx="26.88" id="home-assistant-voice-preview-edition-top-case" fill="#cfd5e2" stroke="#8f97a6"/>
+<rect x="5.04" y="5.04" width="325.92" height="325.92" rx="22.4" fill="#f2f3f8"/>
+<circle cx="168" cy="168" r="100.8" id="home-assistant-voice-preview-edition-top-led-ring" fill="none" stroke="url(#home-assistant-voice-preview-edition-top-ring)" stroke-width="7.84"/>
+<circle cx="168" cy="168" r="36.96" id="home-assistant-voice-preview-edition-top-button" fill="#f4f5f9" stroke="#c9ccd4" stroke-width="1.2"/>
+<g id="home-assistant-voice-preview-edition-top-microphones"><circle cx="24.64" cy="168" r="2.97" fill="#0b0c0e"/><circle cx="311.36" cy="168" r="2.97" fill="#0b0c0e"/></g>
+</svg>

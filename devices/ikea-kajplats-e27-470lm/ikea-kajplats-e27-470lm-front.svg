@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 248 448" width="62mm" height="112mm" role="img" aria-label="IKEA KAJPLATS E27 470 lm, opal white, front">
+<title>IKEA KAJPLATS E27 470 lm, opal white, front</title>
+<defs></defs>
+<path d="M120 0 C186.74 0 240 50.03 240 113.32 C240 146.47 230.6 166.96 219.32 183.84 H20.68 C9.4 166.96 0 146.47 0 113.32 C0 50.03 53.26 0 120 0 Z" id="ikea-kajplats-e27-470lm-front-glass" fill="#f7f7f4" stroke="#b9bcbf" stroke-width="1.5"/>
+<path d="M20.68 183.84 H219.32 C195.51 220 186.74 253.15 177.96 311.62 H62.04 C53.26 253.15 44.49 220 20.68 183.84 Z" id="ikea-kajplats-e27-470lm-front-case" fill="#eef0f0" stroke="#b9bcbf" stroke-width="1.5"/>
+<rect x="97.75" y="268.82" width="48.25" height="17.48" fill="#aeb1b4"/>
+<text x="121.88" y="282.08" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.5" fill="#fff" text-anchor="middle" font-weight="bold">IKEA</text>
+<rect x="66.42" y="311.62" width="107.15" height="90.41" id="ikea-kajplats-e27-470lm-front-base" fill="#b9bcc0" stroke="#6b7076"/>
+<path d="M63.92 330.9 L176.08 322.47" stroke="#6b7076" stroke-width="3" stroke-linecap="round"/>
+<path d="M63.92 350.79 L176.08 342.36" stroke="#6b7076" stroke-width="3" stroke-linecap="round"/>
+<path d="M63.92 370.68 L176.08 362.25" stroke="#6b7076" stroke-width="3" stroke-linecap="round"/>
+<path d="M63.92 390.58 L176.08 382.14" stroke="#6b7076" stroke-width="3" stroke-linecap="round"/>
+<path d="M68.93 402.03 H171.07 L144.13 425.53 Q142.87 440 120 440 Q97.13 440 95.87 425.53 Z" fill="#e6e7e5" stroke="#8d9298"/>
+</svg>

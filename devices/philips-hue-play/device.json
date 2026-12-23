@@ -1,0 +1,53 @@
+{
+  "manufacturer": "Philips",
+  "model": "Hue Play light bar",
+  "category": "other",
+  "netbox": null,
+  "size_mm": {
+    "width": 44,
+    "depth": 36,
+    "height": 253
+  },
+  "weight": 420,
+  "weight_unit": "g",
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's dimension drawing and product pictures",
+      "accuracy": "partial",
+      "estimated": [
+        "the ends and the width of the black rim are estimated, no picture is straight on"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The product page gives a height of 360 mm, the drawing 252 x 44 x 36 mm; 253 mm is used",
+    "The fixed 2 m cable ends in a barrel plug for the adapter, which feeds up to three bars; no voltage is given, so no port is listed",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "Philips product page",
+      "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambience-play-light-bar-single-pack/7820130P7",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips dimension drawing",
+      "url": "https://www.assets.signify.com/is/image/Signify/7820130P7-carousel-APP_05?wid=1500&fmt=jpg",
+      "used_for": "size, form",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Philips product picture, lying",
+      "url": "https://www.assets.signify.com/is/image/Signify/18080202w6_a2_?wid=1500&fmt=jpg",
+      "used_for": "form, cable",
+      "seen": "2026-12-23"
+    }
+  ]
+}

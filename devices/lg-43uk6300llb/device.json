@@ -1,0 +1,229 @@
+{
+  "manufacturer": "LG",
+  "model": "43UK6300LLB",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 977,
+    "depth": 81,
+    "height": 575
+  },
+  "weight": 8.3,
+  "weight_unit": "kg",
+  "interfaces": [
+    {
+      "name": "lan",
+      "label": "LAN",
+      "type": "other",
+      "connector": "rj45"
+    },
+    {
+      "name": "wifi",
+      "type": "ieee802.11ac",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "iec-60320-c8",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "hdmi-1",
+      "label": "HDMI IN 1",
+      "type": "hdmi",
+      "description": "HDMI 2.0"
+    },
+    {
+      "name": "hdmi-2",
+      "label": "HDMI IN 2 (ARC)",
+      "type": "hdmi",
+      "description": "HDMI 2.0, ARC"
+    },
+    {
+      "name": "usb-1",
+      "label": "USB IN 1",
+      "type": "usb-a",
+      "description": "USB 2.0"
+    },
+    {
+      "name": "optical",
+      "label": "OPTICAL DIGITAL AUDIO OUT",
+      "type": "other",
+      "connector": "toslink",
+      "description": "optical audio output"
+    },
+    {
+      "name": "usb-2",
+      "label": "USB IN 2",
+      "type": "usb-a",
+      "description": "USB 2.0"
+    },
+    {
+      "name": "hdmi-3",
+      "label": "HDMI IN 3",
+      "type": "hdmi",
+      "description": "HDMI 2.0"
+    },
+    {
+      "name": "video-y",
+      "label": "VIDEO / Y",
+      "type": "other",
+      "connector": "rca",
+      "description": "component or composite video input"
+    },
+    {
+      "name": "pb",
+      "label": "PB",
+      "type": "other",
+      "connector": "rca",
+      "description": "component video input"
+    },
+    {
+      "name": "pr",
+      "label": "PR",
+      "type": "other",
+      "connector": "rca",
+      "description": "component video input"
+    },
+    {
+      "name": "audio-l",
+      "label": "L/MONO",
+      "type": "other",
+      "connector": "rca",
+      "description": "audio input"
+    },
+    {
+      "name": "audio-r",
+      "label": "AUDIO R",
+      "type": "other",
+      "connector": "rca",
+      "description": "audio input"
+    },
+    {
+      "name": "antenna",
+      "label": "ANTENNA / CABLE IN",
+      "type": "other",
+      "description": "antenna or cable TV"
+    },
+    {
+      "name": "satellite",
+      "type": "other",
+      "description": "satellite dish",
+      "drawn": false
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": [
+        "shape of the feet"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "optical",
+        "lan",
+        "usb-2",
+        "hdmi-3",
+        "video-y",
+        "pb",
+        "pr",
+        "audio-l",
+        "audio-r",
+        "antenna"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "small port details: the close-up shows the sockets at a slight angle"
+      ]
+    },
+    "left": {
+      "title": "left side",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "hdmi-1",
+        "hdmi-2",
+        "usb-1"
+      ],
+      "basis": "maker's product picture and close-up at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "distances between front and rear",
+        "heights: after the labels in the rear view"
+      ]
+    }
+  },
+  "missing": [
+    "Satellite input: the specifications name it, no picture shows it"
+  ],
+  "notes": [
+    "The pictures and most data are of the 43UK6300PLB sold in the United Kingdom; no page of the maker for the LLB was found",
+    "The size is without the feet; with them it is 977 x 216 x 629 mm (W x D x H)",
+    "HDMI 1, HDMI 2, USB 1 and the CI slot are in the side wall of a recess and show only in the left view",
+    "No source gives the speed of the LAN port"
+  ],
+  "sources": [
+    {
+      "what": "size table for the LLB",
+      "url": "https://devicebeast.com/display/lg-43uk6300llb-425",
+      "used_for": "size, weight",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LG page of the 43UK6300PLB",
+      "url": "https://www.lg.com/uk/tvs-soundbars/4k-uhd-tvs/43uk6300plb/",
+      "used_for": "ports, power, size with feet",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LG picture, front",
+      "url": "https://www.lg.com/content/dam/channel/wcms/uk/images/tvs/43UK6300PLB_AEK_EEUK_UK_C/gallery/medium02.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LG picture, rear",
+      "url": "https://www.lg.com/content/dam/channel/wcms/uk/images/tvs/43UK6300PLB_AEK_EEUK_UK_C/gallery/medium08.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LG picture, side",
+      "url": "https://www.lg.com/content/dam/channel/wcms/uk/images/tvs/43UK6300PLB_AEK_EEUK_UK_C/gallery/medium05.jpg",
+      "used_for": "left side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LG close-up of the rear ports (43 inch)",
+      "url": "https://www.lg.com/content/dam/channel/wcms/uk/images/tvs/43UK6300PLB_AEK_EEUK_UK_C/gallery/medium13.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "LG close-up of the side ports (43 inch)",
+      "url": "https://www.lg.com/content/dam/channel/wcms/uk/images/tvs/43UK6300PLB_AEK_EEUK_UK_C/gallery/medium14.jpg",
+      "used_for": "left side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

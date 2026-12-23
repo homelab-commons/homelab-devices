@@ -1,0 +1,93 @@
+{
+  "manufacturer": "Sonos",
+  "model": "Ray",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 557,
+    "depth": 93,
+    "height": 70
+  },
+  "weight": 1900,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "ethernet",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "iec-60320-c8",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "optical",
+      "type": "other",
+      "connector": "toslink",
+      "description": "optical audio input"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "heights: the pictures look down a little, corrected with the size"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "optical",
+        "ethernet"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "heights: the pictures look down a little, corrected with the size",
+        "width of the rear face"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Other listings are said to give 559 x 95 x 71 mm (not checked); the maker's figures are used here"
+  ],
+  "sources": [
+    {
+      "what": "Sonos product page",
+      "url": "https://www.sonos.com/en-us/shop/ray",
+      "used_for": "size, weight, ports, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture, front",
+      "url": "https://media.sonos.com/images/znqtjj88/production/377ebc1db4f8e29b273ba946ef77dce060a10774-2480x2480.png?w=1600&fm=png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture, rear",
+      "url": "https://media.sonos.com/images/znqtjj88/production/4010230ee9737f712b462a7c729d9647c14d3a2a-2480x2480.png?w=1600&fm=png",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    }
+  ]
+}

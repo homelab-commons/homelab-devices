@@ -1,0 +1,107 @@
+{
+  "manufacturer": "Sonos",
+  "model": "Beam (Gen 1)",
+  "category": "audio-video",
+  "netbox": null,
+  "size_mm": {
+    "width": 651,
+    "depth": 100,
+    "height": 68
+  },
+  "weight": 2880,
+  "weight_unit": "g",
+  "interfaces": [
+    {
+      "name": "ethernet",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "iec-60320-c8",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "hdmi",
+      "type": "hdmi",
+      "description": "HDMI ARC, audio from the TV"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "heights: the pictures look down a little, corrected with the size"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "ethernet",
+        "hdmi"
+      ],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "heights: the pictures look down a little, corrected with the size"
+      ]
+    },
+    "top": {
+      "title": "top",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The supplied adapter connects the HDMI port to an optical output"
+  ],
+  "sources": [
+    {
+      "what": "Sonos product page",
+      "url": "https://www.sonos.com/en-us/shop/beam-b-stock-shadow",
+      "used_for": "size, weight, ports, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture, front",
+      "url": "https://media.sonos.com/images/znqtjj88/production/f01e915c71ff861f408e614a151a32c3d7789afc-4000x551.png?w=1600&fm=png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture, rear",
+      "url": "https://media.sonos.com/images/znqtjj88/production/5e2bd5e5f621f229c43229b5729fad83fd41d788-3992x553.png?w=1600&fm=png",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sonos picture, top",
+      "url": "https://media.sonos.com/images/znqtjj88/production/e0f40fb2eaf51ab0805de2baa5d57c3d03d9a78c-3996x573.png?w=1600&fm=png",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    }
+  ]
+}

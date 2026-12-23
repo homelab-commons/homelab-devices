@@ -1,0 +1,91 @@
+{
+  "manufacturer": "Aqara",
+  "model": "Presence Sensor FP2",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 64,
+    "depth": 29.5,
+    "height": 64
+  },
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "amperage": 1
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear, base swung out",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "photo taken at an angle",
+      "accuracy": "approximate",
+      "estimated": [
+        "all distances",
+        "the swivel base is left out; it covers the socket",
+        "the socket is seen edge-on in the wall of the recess"
+      ]
+    },
+    "rear-closed": {
+      "title": "rear, base folded in",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "distances: read from a photo with slight perspective"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "No source gives the weight"
+  ],
+  "sources": [
+    {
+      "what": "Aqara specifications",
+      "url": "https://www.aqara.com/en/product/presence-sensor-fp2/specs/",
+      "used_for": "size, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in a review by Lester Chan",
+      "url": "https://static.lesterchan.net/img/flickr/65535/52841626724_12b4a0681e_c.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in a review by Lester Chan",
+      "url": "https://static.lesterchan.net/img/flickr/65535/52840864022_9c282ab2ef_c.jpg",
+      "used_for": "rear, base folded in",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in a review by Lester Chan",
+      "url": "https://static.lesterchan.net/img/flickr/65535/52841626629_f41a3469ef_c.jpg",
+      "used_for": "rear, base swung out",
+      "seen": "2026-12-23"
+    }
+  ]
+}

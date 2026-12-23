@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 380 380" width="95mm" height="95mm" role="img" aria-label="Apple TV 4K (3rd generation, Wi-Fi + Ethernet), top">
+<title>Apple TV 4K (3rd generation, Wi-Fi + Ethernet), top</title>
+<defs><linearGradient id="apple-tv-4k-3rd-gen-ethernet-top-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#434343"/><stop offset="1" stop-color="#171717"/></linearGradient></defs>
+<path d="M0 186.0 V96 Q0 0 96 0 H276 Q372 0 372 96 V276 Q372 372 276 372 H96 Q0 372 0 276 Z" id="apple-tv-4k-3rd-gen-ethernet-top-case" fill="url(#apple-tv-4k-3rd-gen-ethernet-top-body)" stroke="#0b0c0e" stroke-width="1"/>
+</svg>

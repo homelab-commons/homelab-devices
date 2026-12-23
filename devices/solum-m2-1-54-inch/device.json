@@ -1,0 +1,67 @@
+{
+  "manufacturer": "SoluM",
+  "model": "M2 1.54 inch electronic shelf label",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 43,
+    "depth": 12,
+    "height": 36
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's drawing",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's drawing",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "shape of the steps at the back"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on batteries and has a radio link for its content; it has no ports",
+    "The manual is for ST-GM16XX2; ST-GR16000, ST-GR160BN and ST-GR1600N look like the same case outside"
+  ],
+  "sources": [
+    {
+      "what": "SoluM manual, hosted by OpenEPaperLink",
+      "url": "https://github.com/jjwbruijn/OpenEPaperLink/files/11585504/User-manual-2816118.pdf",
+      "used_for": "size, front, rear, right side",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "OpenEPaperLink photo",
+      "url": "https://github.com/jjwbruijn/OpenEPaperLink/assets/2544995/f5207629-35f4-4f1c-898f-f7439e296d8a",
+      "used_for": "colour",
+      "seen": "2026-12-23"
+    }
+  ]
+}

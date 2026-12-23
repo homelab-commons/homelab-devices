@@ -1,0 +1,52 @@
+{
+  "manufacturer": "Xiaomi",
+  "model": "Mi Motion Sensor RTCGQ01LM",
+  "part_number": "RTCGQ01LM",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 30,
+    "depth": 30,
+    "height": 32.8
+  },
+  "interfaces": [],
+  "power-ports": [],
+  "other-ports": [],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Runs on a battery and talks Zigbee; it has no ports",
+    "Xiaomi's specification gives a height of 32.8 mm, the manual says 15 mm, which does not fit the shape"
+  ],
+  "sources": [
+    {
+      "what": "Xiaomi product picture",
+      "url": "https://i01.appmifile.com/webfile/globalimg/products/m/mi-motion-sensor/specs-01.png",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi specifications",
+      "url": "https://www.mi.com/tr/product/mi-motion-sensor/specs/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "manual",
+      "url": "https://data.vandenborre.be/manual/XIAOM/XIAOMI_M_FR_MI%20MOTION%20SENSOR.pdf",
+      "used_for": "comparison",
+      "seen": "2026-12-23"
+    }
+  ]
+}

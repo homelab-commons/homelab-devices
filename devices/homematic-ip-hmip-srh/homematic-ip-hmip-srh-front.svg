@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 136 580" width="34mm" height="145mm" role="img" aria-label="Homematic IP HmIP-SRH, front">
+<title>Homematic IP HmIP-SRH, front</title>
+<defs></defs>
+<rect x="0" y="0" width="128" height="295.16" rx="3" id="homematic-ip-hmip-srh-front-plate" fill="#f3f3f1" stroke="#a9acaf"/>
+<rect x="0" y="299.02" width="127.03" height="272.98" rx="10" id="homematic-ip-hmip-srh-front-case" fill="#f3f3f1" stroke="#a9acaf"/>
+<rect x="1.94" y="318.31" width="54.3" height="230.54" rx="8" id="homematic-ip-hmip-srh-front-battery-lid" fill="#ededeb" stroke="#a9acaf"/>
+<circle cx="63.03" cy="51.12" r="20.36" fill="#fff" stroke="#a9acaf"/>
+<circle cx="63.03" cy="225.71" r="20.36" fill="#fff" stroke="#a9acaf"/>
+<circle cx="63.03" cy="137.94" r="27.15" fill="#f3f3f1" stroke="#a9acaf"/>
+<rect x="48.48" y="123.47" width="30.06" height="29.9" fill="#fff" stroke="#a9acaf"/>
+<text x="63.03" y="103.21" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#9a9da0" text-anchor="middle">R</text>
+<text x="63.03" y="181.34" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#9a9da0" text-anchor="middle">L</text>
+<rect x="23.27" y="416.7" width="3.88" height="43.41" rx="1" fill="#d0d2d3"/>
+<rect x="39.76" y="424.42" width="3.88" height="28.94" rx="1" fill="#d0d2d3"/>
+<rect x="70.79" y="493.87" width="24.24" height="24.11" rx="5" fill="#fff" stroke="#55585c" stroke-width="1.5"/>
+<rect x="76.61" y="499.66" width="12.61" height="12.54" rx="2" fill="none" stroke="#2f5f88" stroke-width="1.5"/>
+</svg>

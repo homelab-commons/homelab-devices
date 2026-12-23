@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 352 352" width="88mm" height="88mm" role="img" aria-label="Aqara Opple wireless switch WXCJKG11LM, front">
+<title>Aqara Opple wireless switch WXCJKG11LM, front</title>
+<defs><linearGradient id="aqara-wxcjkg11lm-front-frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfb"/><stop offset="1" stop-color="#eceded"/></linearGradient></defs>
+<rect x="0" y="0" width="344" height="344" rx="7" id="aqara-wxcjkg11lm-front-case" fill="url(#aqara-wxcjkg11lm-front-frame)" stroke="#b9bcc0" stroke-width="1.5"/>
+<rect x="35" y="36" width="274" height="269" rx="5" fill="#e9eaeb" stroke="#c3c6c9" stroke-width="1.5"/>
+<g id="aqara-wxcjkg11lm-front-rockers"><rect x="43" y="44" width="258" height="254" rx="2" fill="#fbfbfb" stroke="#7d8085" stroke-width="1.2"/><circle cx="109" cy="172" r="8.8" fill="none" stroke="#b4b7bb" stroke-width="1.8"/><circle cx="235" cy="172" r="8.8" fill="none" stroke="#b4b7bb" stroke-width="1.8"/></g>
+<circle cx="72" cy="66" r="2" fill="#55585d" stroke="#0b0c0e" stroke-width="0.6" id="aqara-wxcjkg11lm-front-led"/>
+<text x="172" y="330" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#a9acb1" text-anchor="middle">Aqara | OPPLE</text>
+</svg>

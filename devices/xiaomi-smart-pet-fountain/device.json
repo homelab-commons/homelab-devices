@@ -1,0 +1,77 @@
+{
+  "manufacturer": "Xiaomi",
+  "model": "Smart Pet Fountain",
+  "part_number": "XWWF01MG",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 191,
+    "depth": 191,
+    "height": 177
+  },
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 5.9,
+      "voltage_max": 5.9,
+      "amperage": 1
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "approximate",
+      "estimated": [
+        "heights: the picture looks down on the device",
+        "lid: a hand covers it in the picture"
+      ]
+    },
+    "bottom": {
+      "title": "bottom",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power"
+      ],
+      "basis": "maker's manual drawing",
+      "accuracy": "approximate",
+      "estimated": [
+        "the drawing is small; look and exact place of the power socket",
+        "the socket is taken to be at the rear, after the overview in the manual"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Model XWWF01MG, taken to be the first generation; not the Fountain 2",
+    "No source gives the weight"
+  ],
+  "sources": [
+    {
+      "what": "Xiaomi specifications",
+      "url": "https://www.mi.com/uk/product/xiaomi-smart-pet-fountain/specs/",
+      "used_for": "size, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi picture, front",
+      "url": "https://i02.appmifile.com/mi-com-product/fly-birds/pc/pet-fountain/23e6d610f969a70c2e7d4d3b67ebb82f.png?f=png&w=1600",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Xiaomi manual (Russian)",
+      "url": "https://www.mi.by:443/upload/iblock/501/7suowh4btill4ru5nnkkd1e612gxp77k.pdf",
+      "used_for": "bottom, power",
+      "seen": "2026-12-23"
+    }
+  ]
+}

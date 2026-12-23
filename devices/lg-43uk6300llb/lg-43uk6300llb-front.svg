@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 3924 2532" width="981mm" height="633mm" role="img" aria-label="LG 43UK6300LLB, front">
+<title>LG 43UK6300LLB, front</title>
+<defs><linearGradient id="lg-43uk6300llb-front-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2d30"/><stop offset="1" stop-color="#17181a"/></linearGradient></defs>
+<g id="lg-43uk6300llb-front-feet"><path d="M244.6 2294 L334.6 2294 L334.6 2444 L294.6 2444 Z" fill="#1d1e20" stroke="#0b0c0e"/><path d="M214.6 2294 L294.6 2294 L184.6 2516 L144.6 2516 Z" fill="#3f4042" stroke="#0b0c0e" stroke-width="2"/><path d="M3663.4 2294 L3573.4 2294 L3573.4 2444 L3613.4 2444 Z" fill="#1d1e20" stroke="#0b0c0e"/><path d="M3693.4 2294 L3613.4 2294 L3723.4 2516 L3763.4 2516 Z" fill="#3f4042" stroke="#0b0c0e" stroke-width="2"/></g>
+<rect x="0" y="0" width="3908" height="2300" rx="14" id="lg-43uk6300llb-front-case" fill="#2c2c2e" stroke="#0b0c0e" stroke-width="3"/>
+<rect x="48" y="48" width="3812" height="2172" id="lg-43uk6300llb-front-screen" fill="url(#lg-43uk6300llb-front-glass)" stroke="#000" stroke-width="2"/>
+<rect x="1902" y="2296" width="104" height="20" rx="5" fill="#1d1e20"/>
+<text x="1954" y="2274" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" fill="#aeb3b9" text-anchor="middle" font-weight="bold">LG</text>
+</svg>

@@ -1,0 +1,50 @@
+{
+  "manufacturer": "IKEA",
+  "model": "SYMFONISK sound remote gen 2",
+  "part_number": "E2123",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 73,
+    "depth": 20,
+    "height": 73
+  },
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture is taken at a slight angle; button and symbol positions are estimated"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "Battery powered, no ports; the radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "IKEA product page",
+      "url": "https://www.ikea.com/ma/en/p/symfonisk-sound-remote-gen-2-90524607/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA product picture",
+      "url": "https://www.ikea.com/ma/en/images/products/symfonisk-sound-remote-gen-2__1112597_pe871228_s5.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "IKEA manual",
+      "url": "https://www.ikea.com/ma/en/manuals/symfonisk-sound-remote-gen-2__AA-2356375-3-100.pdf",
+      "used_for": "device",
+      "seen": "2026-12-23"
+    }
+  ]
+}

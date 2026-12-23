@@ -1,0 +1,116 @@
+{
+  "manufacturer": "SONOFF",
+  "model": "ZBMINI",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 42.6,
+    "depth": 20,
+    "height": 42.6
+  },
+  "power-ports": [
+    {
+      "name": "n-in-left",
+      "label": "N In",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "description": "neutral",
+      "connector": "screw terminal"
+    },
+    {
+      "name": "n-in-right",
+      "label": "N In",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "description": "neutral",
+      "connector": "screw terminal"
+    },
+    {
+      "name": "l-in",
+      "label": "L In",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "description": "live",
+      "connector": "screw terminal"
+    }
+  ],
+  "power-outlets": [
+    {
+      "name": "l-out",
+      "label": "L Out",
+      "type": "hardwired",
+      "supply": "ac",
+      "voltage_min": 100,
+      "voltage_max": 240,
+      "description": "switched live",
+      "connector": "screw terminal"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "s1",
+      "label": "S1",
+      "type": "other",
+      "connector": "screw terminal",
+      "description": "external switch"
+    },
+    {
+      "name": "s2",
+      "label": "S2",
+      "type": "other",
+      "connector": "screw terminal",
+      "description": "external switch"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face",
+        "ports"
+      ],
+      "ports": [
+        "n-in-left",
+        "n-in-right",
+        "l-in",
+        "l-out",
+        "s1",
+        "s2"
+      ],
+      "basis": "maker's manual",
+      "accuracy": "exact",
+      "estimated": []
+    }
+  },
+  "missing": [],
+  "notes": [
+    "First generation ZBMINI, not ZBMINI-R2 or Extreme",
+    "The radio is Zigbee"
+  ],
+  "sources": [
+    {
+      "what": "Blakadder device page",
+      "url": "https://blakadder.com/sonoff-zbmini/",
+      "used_for": "size",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "SONOFF manual",
+      "url": "https://dwn.alza.cz/manual/102331",
+      "used_for": "front, terminals, voltage",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "zigbee2mqtt picture",
+      "url": "https://www.zigbee2mqtt.io/images/devices/ZBMINI.png",
+      "used_for": "colours",
+      "seen": "2026-12-23"
+    }
+  ]
+}

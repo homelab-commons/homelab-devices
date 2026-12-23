@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 600 352" width="150mm" height="88mm" role="img" aria-label="Amazon Echo Show 5 (1st generation), front">
+<title>Amazon Echo Show 5 (1st generation), front</title>
+<defs></defs>
+<rect x="0" y="0" width="592" height="344" rx="44" id="amazon-echo-show-5-gen1-front-case" fill="#1d1f21" stroke="#0b0c0e" stroke-width="1.5"/>
+<rect x="5" y="5" width="582" height="334" rx="40" fill="#0f1011"/>
+<rect x="45.32" y="46.58" width="497.77" height="252.27" id="amazon-echo-show-5-gen1-front-screen" fill="#1b2f3f" stroke="#000"/>
+<text x="296" y="196" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="76" fill="#e8eaed" text-anchor="middle">12:34</text>
+<g id="amazon-echo-show-5-gen1-front-camera"><circle cx="504.24" cy="28.67" r="7" fill="#26282b" stroke="#3a3d41"/><circle cx="504.24" cy="28.67" r="3" fill="#0b0c0e"/></g>
+</svg>

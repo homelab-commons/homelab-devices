@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 476 386" width="119mm" height="96.5mm" role="img" aria-label="Homematic IP HmIP-STHO, all views">
+<title>Homematic IP HmIP-STHO, all views</title>
+<svg x="0" y="0" width="244" height="336" viewBox="-4 -4 244 336"><defs></defs><path d="M9.03 18.35 Q122.21 -11.12 234.19 18.35 L236 300.76 L190.85 328 H48.16 L0 300.76 Z" id="homematic-ip-hmip-stho-front-case" fill="#f6f6f4" stroke="#b4b7ba" stroke-width="1.2"/><path d="M9.03 18.35 Q122.21 33.36 234.19 18.35 M52.38 25.02 L48.16 327.44 M190.85 25.02 L192.05 327.44" fill="none" stroke="#d3d5d7" stroke-width="1.2"/><text x="123.42" y="264.62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" fill="#55595d" text-anchor="middle">homematic IP</text></svg>
+<text x="122" y="356" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="middle">front</text>
+<svg x="284" y="0" width="172" height="336" viewBox="-4 -4 172 336"><defs></defs><path d="M16.51 10.93 L42.93 1.64 L130.98 0 L141.99 9.84 L151.89 326.91 L1.1 326.91 Z" id="homematic-ip-hmip-stho-right-case" fill="#f6f6f4" stroke="#b4b7ba" stroke-width="1.2"/><path d="M96.86 17.49 L91.36 326.91" fill="none" stroke="#d3d5d7" stroke-width="1.2"/><path d="M113.37 251.47 H164 V326.36 H113.37 Z" id="homematic-ip-hmip-stho-right-mount" fill="#ececea" stroke="#b4b7ba"/></svg>
+<text x="370" y="356" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="middle">right side</text>
+</svg>

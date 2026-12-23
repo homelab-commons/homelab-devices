@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 240 292" width="60mm" height="73mm" role="img" aria-label="Homematic IP HmIP-eTRV-2, front">
+<title>Homematic IP HmIP-eTRV-2, front</title>
+<defs></defs>
+<path d="M19.54 14.13 Q116.24 -5.65 214.91 14.13 L232 141.29 V178.97 C227.12 244.91 173.39 283.53 116.24 283.53 C58.61 283.53 4.88 244.91 0 178.97 V141.29 Z" id="homematic-ip-hmip-etrv-2-front-case" fill="#f6f6f4" stroke="#b4b7ba" stroke-width="1.2"/>
+<rect x="41.52" y="0" width="148.97" height="21.19" rx="4" fill="#d9dbdc" stroke="#b4b7ba"/>
+<rect x="103.06" y="3.77" width="25.4" height="14.13" rx="3" fill="#fff" stroke="#2f86a8" stroke-width="1.5"/>
+<text x="116.24" y="33.91" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#85898d" text-anchor="middle">homematic IP</text>
+<circle cx="116.24" cy="174.26" r="104.03" id="homematic-ip-hmip-etrv-2-front-wheel" fill="#f9f9f8" stroke="#b4b7ba" stroke-width="1.5"/>
+<rect x="101.1" y="52.75" width="27.84" height="3.3" rx="2" fill="#2a2d31"/>
+<rect x="106.48" y="58.87" width="17.09" height="2.83" rx="2" fill="#2a2d31"/>
+</svg>

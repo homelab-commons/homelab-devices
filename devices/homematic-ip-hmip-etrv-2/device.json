@@ -1,0 +1,83 @@
+{
+  "manufacturer": "Homematic IP",
+  "model": "HmIP-eTRV-2",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 58,
+    "depth": 97,
+    "height": 71
+  },
+  "weight": 205,
+  "weight_unit": "g",
+  "views": {
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "the picture's proportions differ by up to 8 % from the data sheet; stretched to the maker's size"
+      ]
+    },
+    "front": {
+      "title": "front",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "picture cut off at the top; corners and curves estimated"
+      ]
+    },
+    "right": {
+      "title": "right side",
+      "roles": [
+        "side"
+      ],
+      "ports": [],
+      "basis": "maker's product picture",
+      "accuracy": "partial",
+      "estimated": [
+        "corners and curves estimated"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The depth of 97 mm runs along the valve axis; valve connection M30 x 1.5",
+    "Weight with batteries; two AA batteries (LR6)",
+    "Radio: Homematic IP, 868 MHz"
+  ],
+  "sources": [
+    {
+      "what": "maker's data sheet",
+      "url": "https://homematic-ip.com/sites/default/files/downloads/140280a0_hmip-etrv-2_datasheet_g.pdf",
+      "used_for": "size, weight, batteries, radio",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Heizk_rperthermostat__HmIP_eTRV_2___Heizungsthermostat@@lhih00_1.jpg",
+      "used_for": "top",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Heizk_rperthermostat__HmIP_eTRV_2___Heizungsthermostat@@lhih00_6.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "maker's product picture at a retailer",
+      "url": "https://www.alternate.de/p/600x600/l/Homematic_IP_Smart_Home_Heizk_rperthermostat__HmIP_eTRV_2___Heizungsthermostat@@lhih00_4.jpg",
+      "used_for": "right side",
+      "seen": "2026-12-23"
+    }
+  ]
+}

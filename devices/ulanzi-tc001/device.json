@@ -1,0 +1,83 @@
+{
+  "manufacturer": "Ulanzi",
+  "model": "TC001",
+  "category": "smart-home",
+  "netbox": null,
+  "size_mm": {
+    "width": 200.58,
+    "depth": 31.86,
+    "height": 70.25
+  },
+  "weight": 283,
+  "weight_unit": "g",
+  "power-ports": [
+    {
+      "name": "usb-c",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "description": "charges the battery, also carries USB data"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "photo",
+      "accuracy": "partial",
+      "estimated": [
+        "content of the screen",
+        "distances: read from a photo with slight perspective"
+      ]
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "usb-c"
+      ],
+      "basis": "photo",
+      "accuracy": "approximate",
+      "estimated": [
+        "heights: the photo looks down on the device",
+        "number of slots in the grille"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The three buttons and the light sensor on the top are not drawn: there is no straight picture of them"
+  ],
+  "sources": [
+    {
+      "what": "maker's specification graphic",
+      "url": "https://github.com/rroels/ulanzi_tc001_hardware/raw/main/images/ulanzi_specs.jpg",
+      "used_for": "size, weight, names of the parts",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo in the ulanzi_tc001_hardware repository",
+      "url": "https://github.com/rroels/ulanzi_tc001_hardware/raw/main/images/hello.jpg",
+      "used_for": "front",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "photo by blakadder",
+      "url": "https://blakadder.com/assets/images/ulanzi-tc001/back.jpg",
+      "used_for": "rear",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "article by blakadder",
+      "url": "https://blakadder.com/ulanzi-pixel-clock/",
+      "used_for": "supply voltage",
+      "seen": "2026-12-23"
+    }
+  ]
+}
