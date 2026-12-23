@@ -1,0 +1,105 @@
+{
+  "manufacturer": "AVM",
+  "model": "FRITZ!Box 7412",
+  "category": "router",
+  "netbox": null,
+  "size_mm": {
+    "width": 113,
+    "depth": 60,
+    "height": 150
+  },
+  "interfaces": [
+    {
+      "name": "dsl",
+      "label": "DSL",
+      "type": "xdsl",
+      "connector": "rj45",
+      "description": "ADSL2+ and VDSL2"
+    },
+    {
+      "name": "lan",
+      "label": "LAN",
+      "type": "100base-tx",
+      "speed_mbps": 100,
+      "connector": "rj45"
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "label": "Power",
+      "type": "dc-terminal",
+      "supply": "dc",
+      "voltage_min": 12,
+      "voltage_max": 12,
+      "amperage": 1,
+      "maximum_draw": 10.3,
+      "connector": "barrel"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "fon",
+      "label": "FON",
+      "type": "other",
+      "connector": "rj11",
+      "description": "analogue phone"
+    },
+    {
+      "name": "fon-tae",
+      "label": "FON",
+      "type": "other",
+      "connector": "tae",
+      "description": "analogue phone, same line as the RJ11 socket; opens upwards"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's manual",
+      "accuracy": "exact",
+      "estimated": []
+    },
+    "rear": {
+      "title": "rear",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "dsl",
+        "lan",
+        "fon",
+        "fon-tae",
+        "power"
+      ],
+      "basis": "maker's manual",
+      "accuracy": "exact",
+      "estimated": [
+        "the TAE socket is seen from its side"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The manual shows the version sold by 1&1; its logo is left out",
+    "A data sheet by 1&1 also names 1 Gbit/s for the LAN port; the manual says 100 Mbit/s"
+  ],
+  "sources": [
+    {
+      "what": "AVM manual",
+      "url": "https://assets.avm.de/files/docs/fritzbox/fritzbox-7412/fritzbox-7412_man_de_DE.pdf",
+      "used_for": "size, front, rear, ports, power",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "1&1 data sheet",
+      "url": "https://content.1und1.de/pdfs/PDB_Kabel-Modem-7412.pdf",
+      "used_for": "comparison",
+      "seen": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 188 72.59" width="47mm" height="18.15mm" role="img" aria-label="Sipeed NanoKVM Go+, front">
+<title>Sipeed NanoKVM Go+, front</title>
+<defs><linearGradient id="sipeed-nanokvm-go-plus-front-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3c3f"/><stop offset="1" stop-color="#26282a"/></linearGradient></defs>
+<path d="M3.66 5.6 Q8.61 0 19.81 0 H160.19 Q171.39 0 176.34 5.6 Z" fill="#101112" stroke="#0b0c0e"/>
+<rect x="0" y="5.17" width="180" height="59.43" rx="3" id="sipeed-nanokvm-go-plus-front-case" fill="url(#sipeed-nanokvm-go-plus-front-body)" stroke="#0b0c0e" stroke-width="1"/>
+<g id="sipeed-nanokvm-go-plus-front-port-power" class="port" data-port="power" data-type="usb-c" data-voltage="5 V DC"><title>power, usb-c, 5 V DC</title><rect x="39.27" y="21.42" width="36" height="14" rx="7" fill="#0b0c0e" stroke="#8d9298" stroke-width="1.5"/><rect x="47.27" y="27.12" width="20" height="2.6" fill="#8d9298"/><rect x="38.27" y="20.42" width="38" height="16" rx="2.5" id="sipeed-nanokvm-go-plus-front-port-power-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<path d="M57.74 46.08 L57.02 51.48 L60.98 51.48 L53.42 61.83 L55.76 54.72 L51.08 54.72 Z" fill="#d5d8dc"/>
+<g id="sipeed-nanokvm-go-plus-front-port-data" class="port" data-port="data" data-type="usb-c"><title>data, usb-c</title><rect x="104.73" y="20.99" width="36" height="14" rx="7" fill="#0b0c0e" stroke="#8d9298" stroke-width="1.5"/><rect x="112.73" y="26.69" width="20" height="2.6" fill="#8d9298"/><rect x="103.73" y="19.99" width="38" height="16" rx="2.5" id="sipeed-nanokvm-go-plus-front-port-data-mark" fill="none" stroke="none" stroke-width="3"/></g>
+<rect x="118.85" y="46.72" width="7.75" height="6.03" rx="1.2" fill="none" stroke="#d5d8dc" stroke-width="1.2"/><rect x="120.57" y="53.83" width="4.31" height="1.2" fill="#d5d8dc"/><rect x="122.13" y="52.54" width="1.2" height="1.5" fill="#d5d8dc"/>
+<circle cx="90" cy="43.49" r="2.5" id="sipeed-nanokvm-go-plus-front-hole" fill="#0b0c0e" stroke="#6b7076" stroke-width="0.6"/>
+</svg>

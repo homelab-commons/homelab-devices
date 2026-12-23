@@ -1,0 +1,83 @@
+{
+  "manufacturer": "Sipeed",
+  "model": "NanoKVM Go+",
+  "category": "kvm",
+  "netbox": null,
+  "size_mm": {
+    "width": 45,
+    "depth": 40,
+    "height": 15
+  },
+  "interfaces": [
+    {
+      "name": "wifi",
+      "type": "ieee802.11ax",
+      "description": "2.4 GHz and 5 GHz, up to 286 Mbit/s",
+      "drawn": false
+    }
+  ],
+  "power-ports": [
+    {
+      "name": "power",
+      "type": "usb-c",
+      "supply": "dc",
+      "voltage_min": 5,
+      "voltage_max": 5,
+      "description": "USB PD, passed through to the connected device; the maker does not state the higher voltages. Also carries the expansion IO"
+    }
+  ],
+  "other-ports": [
+    {
+      "name": "data",
+      "type": "usb-c",
+      "description": "video input (DisplayPort Alt Mode), USB keyboard, mouse, drive and network"
+    }
+  ],
+  "views": {
+    "front": {
+      "title": "front",
+      "roles": [
+        "ports"
+      ],
+      "ports": [
+        "power",
+        "data"
+      ],
+      "basis": "maker's mechanical drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "the drawing is of the NanoKVM Go; the maker gives the same size for both"
+      ]
+    },
+    "top": {
+      "title": "top",
+      "roles": [
+        "face"
+      ],
+      "ports": [],
+      "basis": "maker's mechanical drawing",
+      "accuracy": "partial",
+      "estimated": [
+        "the drawing is of the NanoKVM Go; the maker gives the same size for both"
+      ]
+    }
+  },
+  "missing": [],
+  "notes": [
+    "The maker gives 45 x 40 x 15 mm as approximate; scaled to 45 mm width, the drawing is 38 mm deep and 16 mm high"
+  ],
+  "sources": [
+    {
+      "what": "Sipeed wiki",
+      "url": "https://en.wiki.sipeed.com/hardware/en/kvm/NanoKVM_Go/introduction.html",
+      "used_for": "size, ports",
+      "seen": "2026-12-23"
+    },
+    {
+      "what": "Sipeed three-view drawing",
+      "url": "https://en.wiki.sipeed.com/hardware/assets/NanoKVM/go/introduction/nanokvm-go-three-view-en.svg",
+      "used_for": "front and top",
+      "seen": "2026-12-23"
+    }
+  ]
+}
