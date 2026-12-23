@@ -89,7 +89,7 @@ To-scale SVG drawings of network and home lab devices, with ports you can addres
 | [Zyxel NWA50AX Pro](devices/zyxel-nwa50ax-pro/device.json) |  |  |  |  | [◐](devices/zyxel-nwa50ax-pro/zyxel-nwa50ax-pro-top.svg) | [○](devices/zyxel-nwa50ax-pro/zyxel-nwa50ax-pro-bottom.svg) |  | [sheet](devices/zyxel-nwa50ax-pro/zyxel-nwa50ax-pro-sheet.svg) | complete |
 <!-- devices:end -->
 
-● to scale: outline and ports follow measurements or a straight-on original · ◐ partly estimated: single measures or distances are uncertain · ○ approximate: the distances are estimated · missing: a side with ports that is not drawn yet. An empty cell means that the side is not drawn. `estimated` in `device.json` says what is uncertain.
+✓ manually reviewed: a person compared the drawing with the real device · ● to scale: outline and ports follow measurements or a straight-on original · ◐ partly estimated: single measures or distances are uncertain · ○ approximate: the distances are estimated · missing: a side with ports that is not drawn yet. An empty cell means that the side is not drawn. `estimated` in `device.json` says what is uncertain.
 
 Status: `complete` has every side with ports and a face; `basic` has every side with ports but no face; `incomplete` lacks a port or a side, listed under `missing` in the device's `device.json`.
 
