@@ -52,6 +52,7 @@ One side per file, seen straight on. `sheet` (all views of a device) is built au
 
 | `accuracy` | Use it when |
 |---|---|
+| `reviewed` | A person compared outline, ports and labels with the real device and corrected what was off. Never set it after pictures alone |
 | `exact` | Outline and ports follow measurements, the maker's drawing or a straight-on picture. Colours or a corner curve may be estimated |
 | `partial` | Single measures or distances are uncertain; `estimated` says which |
 | `approximate` | The distances are estimated, for example after a photo taken at an angle; `estimated` says so |

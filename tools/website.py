@@ -88,11 +88,13 @@ STATUS = {
     "de": {"complete": "Vollständig", "basic": "Nur Ports", "incomplete": "Unvollständig"},
 }
 ACCURACY = {
-    "en": {"exact": ("To scale", "Outline and ports follow measurements or a straight-on original."),
+    "en": {"reviewed": ("Manually reviewed", "A person compared the drawing with the real device."),
+           "exact": ("To scale", "Outline and ports follow measurements or a straight-on original."),
            "partial": ("Partly estimated", "Single measures or distances are uncertain."),
            "approximate": ("Approximate", "The distances are estimated."),
            "missing": ("Missing", "A side with ports that is not drawn yet.")},
-    "de": {"exact": ("Maßstäblich", "Umriss und Ports folgen Maßen oder einer geraden Vorlage."),
+    "de": {"reviewed": ("Manuell geprüft", "Ein Mensch hat die Zeichnung mit dem echten Gerät verglichen."),
+           "exact": ("Maßstäblich", "Umriss und Ports folgen Maßen oder einer geraden Vorlage."),
            "partial": ("Teils geschätzt", "Einzelne Maße oder Abstände sind unsicher."),
            "approximate": ("Angenähert", "Die Abstände sind geschätzt."),
            "missing": ("Fehlt", "Eine Seite mit Ports ist noch nicht gezeichnet.")},

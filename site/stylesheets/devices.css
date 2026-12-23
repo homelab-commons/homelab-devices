@@ -64,9 +64,11 @@ body:has(.dl-filters) .md-search, body:has(.dl-filters) .md-header [for="__searc
 @media print { .dl-filters, .dl-bar { display: none; } }
 .md-typeset table:not([class]) th { border-top: .05rem solid var(--md-typeset-table-color); }
 
-/* Accuracy: a full, half or empty circle, so it does not depend on colour. */
+/* Accuracy: a full circle with a tick, then a full, half or empty one, so it does not depend on colour. */
 .dl-mark { display: inline-block; box-sizing: border-box; width: .7rem; height: .7rem; border: .1rem solid currentcolor; border-radius: 50%; vertical-align: -.08rem; }
-.dl-mark--exact { background: currentcolor; }
+.dl-mark--exact, .dl-mark--reviewed { background: currentcolor; }
+.dl-mark--reviewed { position: relative; width: .9rem; height: .9rem; vertical-align: -.16rem; }
+.dl-mark--reviewed::after { content: ""; position: absolute; left: .24rem; top: .08rem; width: .16rem; height: .32rem; border: solid var(--md-default-bg-color); border-width: 0 .09rem .09rem 0; transform: rotate(45deg); }
 .dl-mark--partial { background: linear-gradient(90deg, currentcolor 50%, transparent 50%); }
 .dl-mark--missing { border-style: dashed; }
 .md-typeset ul.dl-legend { list-style: none; margin-left: 0; }

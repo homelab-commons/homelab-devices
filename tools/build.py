@@ -25,7 +25,7 @@ INK = "#59636e"
 PORT_LISTS = ("interfaces", "power-ports", "power-outlets", "console-ports", "other-ports")
 SIDES = ("front", "rear", "left", "right", "top", "bottom")
 # How far a view can be trusted, with its mark in the README.
-ACCURACY = {"exact": "●", "partial": "◐", "approximate": "○"}
+ACCURACY = {"reviewed": "✓", "exact": "●", "partial": "◐", "approximate": "○"}
 
 
 def port_specs(record):

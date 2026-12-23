@@ -54,7 +54,7 @@ def check_record(record):
             yield f"{view}: basis is empty"
         if info.get("accuracy") not in build.ACCURACY:
             yield f"{view}: accuracy must be one of {', '.join(build.ACCURACY)}"
-        elif info["accuracy"] != "exact" and not info["estimated"]:
+        elif info["accuracy"] not in ("reviewed", "exact") and not info["estimated"]:
             yield f"{view}: accuracy is {info['accuracy']}, but estimated does not say why"
     for side in record.get("missing_sides", []):
         if side not in SIDES or side in record["views"]:
